@@ -12320,7 +12320,7 @@ Object.assign(photosDossiersJustes, {
    "legende": "Marie Cazenave"
   },
   {
-   "image": "https://yadvashem-france.org/wp-content/uploads/2023/09/Pierre-et-Lalie-Frydman-et-leurs-fils-Rene-et-Guy-1.jpg",
+   "image": "https://yadvashem-france.org/wp-content/uploads/2023/09/Pierre-et-Lalie-Frydman-et-leurs-fils-Rene-et-Guy.jpg",
    "legende": "Pierre et Lalie Frydman et leurs fils René et Guy"
   }
  ],
@@ -14427,10 +14427,6 @@ Object.assign(photosDossiersJustes, {
   {
    "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Rene-BERNARD-2.jpg",
    "legende": "René BERNARD"
-  },
-  {
-   "image": "https://yadvashem-france.org/wp-content/uploads/2024/04/Roger-Gerschel-alias-Rene-Leprun-400x536.jpg",
-   "legende": "Roger Gerschel alias René Leprun"
   }
  ],
  "12351": [
