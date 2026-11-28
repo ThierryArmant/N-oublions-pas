@@ -10957,7 +10957,7 @@ Object.assign(portraitsJustes, {
   "legende": "Gabrielle Fisse et Jeanne Monacelli",
   "groupe": true,
   "credit": "Gabrielle Fisse et Jeanne Monacelli · Comité français pour Yad Vashem",
-  "url": "https://yadvashem-france.org/dossier/nom/12446a/"
+  "url": "https://yadvashem-france.org/dossier/nom/12446/"
  },
  "gau-albert": {
   "image": "https://yadvashem-france.org/wp-content/uploads/2020/07/66f8e90290a591ac88536f5cb810fcf2.jpg",
