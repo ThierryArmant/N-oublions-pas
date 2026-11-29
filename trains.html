@@ -42,7 +42,7 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 #panneau .boutons{display:flex;gap:8px;margin-top:8px}
 #panneau button{padding:5px 10px;border:1px solid #8e1b2c;border-radius:5px;background:#fff;color:#8e1b2c;font:600 .85rem system-ui;cursor:pointer}
 .camp-marque{background:none;border:0}
-.camp-marque span{display:block;width:13px;height:13px;border:2px solid #f4ead2;transform:rotate(45deg);box-shadow:0 1px 3px #0008;cursor:pointer}
+.camp-marque span{display:block;box-sizing:border-box;width:12px;height:12px;margin:2px auto;border:1.5px solid #f4ead2;transform:rotate(45deg);box-shadow:0 1px 3px #0008;cursor:pointer}
 .camp-concentration span{background:#1b1b1b}
 .camp-concentration-mise-a-mort span{background:#b3202a;border-color:#1b1b1b;outline:2px solid #f4ead2}
 .camp-mise-a-mort span{background:#b3202a;transform:none;border-radius:2px}
@@ -51,7 +51,7 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 #panneau .type{display:inline-block;margin:2px 0 6px;padding:2px 8px;border-radius:4px;color:#fff;font-size:.8rem;font-weight:700}
 #panneau dl{margin:6px 0;font-size:.9rem}#panneau dt{font-weight:700;margin-top:6px}#panneau dd{margin:0}
 #panneau .convois button{display:block;width:100%;margin:4px 0;text-align:left}
-.camp-nom{background:#1b1b1bd9;color:#fff;border:0;box-shadow:none;font:600 11px system-ui;padding:1px 5px}
+.camp-nom{background:#1b1b1bd9;color:#fff;border:0;box-shadow:none;font:600 10px system-ui;padding:2px 5px}
 .camp-nom:before{display:none}
 .depart-marque{background:none;border:0}
 .depart-marque span{display:block;box-sizing:border-box;width:8px;height:8px;margin:3px;border-radius:50%;background:#fff;border:1.5px solid #333}
@@ -436,9 +436,8 @@ function construire(){
   const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=1100;d.innerHTML='<summary>Les camps</summary><div class="legende-lignes">'+Object.entries(donnees.types).map(([k,l])=>'<div><span class="t" style="'+styleType[k]+'"></span>'+l+'</div>').join('')+'</div><p class="legende-note">Zones : Reich, Pologne occupée, pays baltes occupés.</p>';L.DomEvent.disableClickPropagation(d);return d;}});
   new Legende({position:'topright'}).addTo(carte);
   for(const c of donnees.camps){
-    const n = donnees.trains.filter(t=>(t.destinations||[]).includes(c.id)).length;
-    const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque camp-'+c.type,iconSize:[16,16],html:'<span></span>'}),title:c.nom+' — '+donnees.types[c.type],zIndexOffset:300}).addTo(carte);
-    m.bindTooltip(c.nom,{permanent:n>0,direction:'right',className:'camp-nom',offset:[8,0]});
+    const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque camp-'+c.type,iconSize:[16,16],html:'<span></span>'}),alt:c.nom+' — '+donnees.types[c.type],riseOnHover:true,zIndexOffset:300}).addTo(carte);
+    m.bindTooltip(c.nom,{direction:'top',className:'camp-nom',offset:[0,-8]});
     m.on('click',()=>ficheCamp(c));
   }
   groupeTrajets = L.layerGroup().addTo(carte);
