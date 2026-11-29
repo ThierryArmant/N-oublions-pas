@@ -462,6 +462,20 @@ html:not(.vue-justes) #justes{display:none}
 .justes-carte-bloc>summary small{font:400 .85rem system-ui;color:#5d5444}
 #justes-carte{height:clamp(380px,68vh,640px);background:#efe6d2}
 #justes-carte .leaflet-tile-pane{filter:grayscale(.55) sepia(.65) saturate(.7) contrast(.92) brightness(1.03)}
+.justes-carte-temps{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 16px 4px;background:#f2e9d4}
+#justes-carte-lecture{padding:7px 14px;border:1px solid #7a1f1f;border-radius:6px;background:#b3202a;color:#fff;font:700 14px system-ui;cursor:pointer;min-width:105px}
+#justes-carte-lecture[aria-pressed="true"]{background:#fff;color:#7a1f1f}
+.justes-carte-curseur{flex:1 1 260px;display:grid;gap:2px}
+.justes-carte-curseur label{font:600 .8rem system-ui;color:#5d5444}
+.justes-carte-curseur input{width:100%;accent-color:#b3202a}
+.justes-carte-graduations{display:flex;justify-content:space-between;font:600 .75rem system-ui;color:#5d5444;padding:0 2px}
+#justes-carte-annee-texte{min-width:9ch;font:700 clamp(20px,2.6vw,28px) Georgia,serif;color:#7a1f1f}
+.justes-carte-contexte{margin:0;padding:4px 16px 10px;background:#f2e9d4;font:.9rem/1.45 Georgia,serif;color:#3a2f22;min-height:2.9em}
+.justes-legende{background:#fffaf0e8;border:1px solid #bdb9a9;border-radius:6px;padding:6px 10px;font:12px/1.35 system-ui;max-width:230px;box-shadow:0 1px 4px #0003}
+.justes-legende summary{cursor:pointer;font-weight:700}
+.justes-legende label{display:flex;align-items:center;gap:5px;margin-top:5px;cursor:pointer}
+.justes-legende i{flex:none;display:inline-block;width:12px;height:12px;border:1px solid #555}
+.justes-legende-inactive{opacity:.45;text-decoration:line-through}
 .justes-carte-bloc .note{margin:0;padding:9px 16px 12px;font-size:.8rem;line-height:1.45}
 .justes-punaise{background:none;border:0}
 .justes-punaise svg{filter:drop-shadow(1px 2px 1.5px #0006)}
@@ -876,14 +890,20 @@ window.addEventListener("message", (event) => {
 
 <details id="justes-carte-bloc" class="justes-carte-bloc" open>
 <summary>Carte des sauvetages · la France de 1940 à 1944<small>Une punaise par commune où vivaient des Justes reconnus</small></summary>
+<div class="justes-carte-temps">
+<button type="button" id="justes-carte-lecture" aria-pressed="false">▶ Lecture</button>
+<div class="justes-carte-curseur"><label for="justes-carte-annee">Année</label><input type="range" id="justes-carte-annee" min="1939" max="1944" step="1" value="1939"><div class="justes-carte-graduations" aria-hidden="true"><span>Tout</span><span>1940</span><span>1941</span><span>1942</span><span>1943</span><span>1944</span></div></div>
+<output id="justes-carte-annee-texte" for="justes-carte-annee">Toute la période</output>
+</div>
+<p id="justes-carte-contexte" class="justes-carte-contexte" aria-live="polite"></p>
 <div id="justes-carte" role="region" aria-label="Carte des lieux de sauvetage en France"></div>
-<p class="note"><span id="justes-carte-compte"></span>Cliquez sur une punaise pour voir les Justes du lieu, puis sur un nom pour ouvrir sa fiche. La commune est celle de la notice : il s’agit le plus souvent du lieu du sauvetage, parfois du lieu de résidence du Juste. Le tracé des zones est simplifié et donné à titre indicatif : ligne de démarcation (juin 1940 – mars 1943), zone d’occupation italienne (novembre 1942 – septembre 1943), Alsace-Moselle annexée de fait, Nord et Pas-de-Calais rattachés au commandement militaire de Bruxelles.</p>
+<p class="note"><span id="justes-carte-compte"></span>Le curseur montre les sauvetages en cours l’année choisie, d’après la période indiquée dans chaque fiche. Cliquez sur une punaise pour voir les Justes du lieu, puis sur un nom pour ouvrir sa fiche. La commune est celle de la notice : il s’agit le plus souvent du lieu du sauvetage, parfois du lieu de résidence du Juste. Le tracé des zones est simplifié et donné à titre indicatif : ligne de démarcation (juin 1940 – mars 1943), zone d’occupation italienne (novembre 1942 – septembre 1943), Alsace-Moselle annexée de fait, Nord et Pas-de-Calais rattachés au commandement militaire de Bruxelles.</p>
 </details>
 <p class="intro">Recherchez les Justes de France par nom ou département. Les fiches accompagnées d’un récit précisent qui a été aidé, où et comment.</p>
 <div class="justes-filtres" role="search" aria-label="Rechercher dans la galerie des Justes">
-<div><label for="justes-departement">Département</label>
-<select id="justes-departement" aria-describedby="justes-aide-departement"><option value="">Tous les départements</option></select>
-<small id="justes-aide-departement">Département indiqué dans la notice</small></div>
+<div><label for="justes-departement">Région ou département</label>
+<select id="justes-departement" aria-describedby="justes-aide-departement"><option value="">Toute la France</option></select>
+<small id="justes-aide-departement">La carte zoome sur le territoire choisi</small></div>
 <div><label for="justes-reseau">Réseau ou contexte</label>
 <select id="justes-reseau" aria-describedby="justes-aide-reseau"><option value="">Tous les réseaux et contextes</option></select>
 <small id="justes-aide-reseau">Repéré dans les récits des fiches</small></div>
@@ -2056,12 +2076,47 @@ hquery.addEventListener('input',()=>{menPage=0;renderHommes()});document.getElem
    ['suisse','Passages vers la Suisse',/vers la Suisse|en Suisse|frontière suisse|la frontière helvétique/],
    ['espagne','Passages vers l’Espagne',/vers l.Espagne|en Espagne|Pyrénées/]
  ];
+ const regionsFrance = {
+   ara:['Auvergne-Rhône-Alpes','01 03 07 15 26 38 42 43 63 69 73 74'],
+   bfc:['Bourgogne-Franche-Comté','21 25 39 58 70 71 89 90'],
+   bre:['Bretagne','22 29 35 56'],
+   cvl:['Centre-Val de Loire','18 28 36 37 41 45'],
+   cor:['Corse','20 2A 2B'],
+   ges:['Grand Est','08 10 51 52 54 55 57 67 68 88'],
+   hdf:['Hauts-de-France','02 59 60 62 80'],
+   idf:['Île-de-France','75 77 78 91 92 93 94 95'],
+   nor:['Normandie','14 27 50 61 76'],
+   naq:['Nouvelle-Aquitaine','16 17 19 23 24 33 40 47 64 79 86 87'],
+   occ:['Occitanie','09 11 12 30 31 32 34 46 48 65 66 81 82'],
+   pdl:['Pays de la Loire','44 49 53 72 85'],
+   paca:['Provence-Alpes-Côte d’Azur','04 05 06 13 83 84']
+ };
+ function correspondTerritoire(p){
+   const v = departement.value;
+   if(!v) return true;
+   if(v.startsWith('region:')) return (regionsFrance[v.slice(7)]?.[1] || '').split(' ').includes(p.departement);
+   return p.territoire === v || p.departement === v;
+ }
  function reseauxFiche(p){
    if(!p.reseaux){
      const texte = [p.histoire,p.aide,p.geste,p.commune].filter(Boolean).join(' ')+' '+(apercusSauvetages[p.id||p.dossier]||'');
      p.reseaux = reseauxConnus.filter(([,,motif])=>motif.test(texte)).map(([cle])=>cle);
    }
    return p.reseaux;
+ }
+ function remplirRegions(){
+   const valeur = departement.value;
+   const departements = [...departement.options].slice(1).map(o=>new Option(o.text,o.value));
+   const regions = Object.entries(regionsFrance).filter(([,[,codes]])=>fiches.some(p=>codes.split(' ').includes(p.departement)));
+   const groupeR = document.createElement('optgroup');
+   groupeR.label = 'Régions';
+   groupeR.append(...regions.map(([cle,[nom]])=>new Option(nom,'region:'+cle)));
+   const groupeD = document.createElement('optgroup');
+   groupeD.label = 'Départements';
+   groupeD.append(...departements);
+   departement.replaceChildren(new Option('Toute la France',''),groupeR,groupeD);
+   const demande = parametresFiches.get('region');
+   departement.value = demande && regionsFrance[demande] ? 'region:'+demande : valeur;
  }
  function remplirReseaux(){
    const valeur = reseau.value || parametresFiches.get('reseau') || '';
@@ -2229,7 +2284,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      (!lieuFiltre || p.lieuCarte === lieuFiltre) &&
      (!dossierFiltre || numeroDossier(p) === dossierFiltre) &&
      (!dossiersIllustres.checked || (p.histoire && portraitJuste(p))) &&
-     (!departement.value || p.territoire === departement.value || p.departement === departement.value) &&
+     correspondTerritoire(p) &&
      (!reseau.value || reseauxFiche(p).includes(reseau.value)) &&
      norm([p.nom, p.prenom, p.prenom+' '+p.nom, p.alias, p.aide, p.commune, p.territoire, p.departement, p.dossier, dansRecits.checked ? [p.histoire,p.geste].join(' ') : ''].join(' ')).includes(filtre)
    );
@@ -2418,10 +2473,10 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  function reprendreRecherche(){page=0;renderJustes()}
  function allerPage(delta){page+=delta;renderJustes();compteur.scrollIntoView({block:'start'})}
  recherche.addEventListener('input',reprendreRecherche);
- departement.addEventListener('change',reprendreRecherche);
+ departement.addEventListener('change',()=>{reprendreRecherche();carteAPI?.zoomTerritoire()});
  taillePage.addEventListener('change',reprendreRecherche);
  dossiersIllustres.addEventListener('change',reprendreRecherche);
- reseau.addEventListener('change',reprendreRecherche);
+ reseau.addEventListener('change',()=>{reprendreRecherche();carteAPI?.majPunaises()});
  dansRecits.addEventListener('change',reprendreRecherche);
  precedentes.onclick=()=>allerPage(-1);
  suivantes.onclick=()=>allerPage(1);
@@ -2554,28 +2609,52 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  const zoneItalienne = [...zonesPeriode.rhone,...zonesPeriode.cote.filter(([la,lo])=>lo>5.7),...zonesPeriode.frontiereEst];
  const punaise = n => L.divIcon({className:'justes-punaise',iconSize:[24,34],iconAnchor:[12,33],popupAnchor:[0,-28],
    html:'<svg viewBox="0 0 24 34" width="24" height="34" aria-hidden="true"><path d="M12 33V17" stroke="#4b4033" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="10" r="8" fill="#b3202a" stroke="#5f1015" stroke-width="1.4"/><circle cx="9.2" cy="7.2" r="2.6" fill="#fff" opacity=".55"/></svg>'+(n>1?'<b>'+n+'</b>':'')});
- function contenuPopup(lieu){
+ const contextesAnnees = {
+   1940:'Juin 1940 : armistice. La ligne de démarcation coupe le pays en deux et l’Alsace-Moselle est annexée de fait. En octobre, le régime de Vichy publie un premier statut des Juifs.',
+   1941:'Un second statut des Juifs durcit les exclusions. À Paris, les premières rafles visent des Juifs étrangers, puis des Juifs français ; le camp de Drancy ouvre en août.',
+   1942:'Le premier convoi part vers Auschwitz en mars. La rafle du Vél d’Hiv a lieu les 16 et 17 juillet, puis Vichy livre des Juifs étrangers de la zone libre en août. Le 11 novembre, Allemands et Italiens envahissent la zone libre.',
+   1943:'La ligne de démarcation disparaît en mars. Après la capitulation italienne, le 8 septembre, les Allemands occupent l’ancienne zone italienne et lancent de grandes rafles à Nice.',
+   1944:'Les arrestations continuent jusqu’à l’été. Débarquements en Normandie (6 juin) et en Provence (15 août) ; le dernier grand convoi quitte Drancy le 17 août. La plus grande partie du pays est libérée à l’automne.'
+ };
+ let anneeCarte = 0;
+ function anneesFiche(p){
+   if(p.annees !== undefined) return p.annees;
+   const repere = reperesSauvetages[p.id];
+   const texte = String((repere && repere[0]) || p.periode || '');
+   const annees = (texte.match(/19[34]\d/g) || []).map(Number);
+   if(/Libération/.test(texte)) annees.push(1944);
+   p.annees = annees.length ? [Math.min(1944,Math.max(1940,Math.min(...annees))),Math.min(1944,Math.max(1940,Math.max(...annees)))] : null;
+   return p.annees;
+ }
+ function ficheVisibleCarte(p){
+   if(reseau.value && !reseauxFiche(p).includes(reseau.value)) return false;
+   if(!anneeCarte) return true;
+   const a = anneesFiche(p);
+   return !!a && a[0] <= anneeCarte && anneeCarte <= a[1];
+ }
+ function contenuPopup(lieu,liste){
    const div = document.createElement('div');
    div.className = 'justes-popup';
-   const n = lieu.fiches.length;
-   div.append(el('strong',lieu.commune+(lieu.territoire ? ' · '+lieu.territoire : '')),el('span',n+(n>1 ? ' Justes' : ' Juste')));
-   const liste = document.createElement('ul');
-   for(const p of lieu.fiches.slice(0,12)){
+   const n = liste.length;
+   div.append(el('strong',lieu.commune+(lieu.territoire ? ' · '+lieu.territoire : '')),el('span',n+(n>1 ? ' Justes' : ' Juste')+(anneeCarte ? ' en '+anneeCarte : '')));
+   const ul = document.createElement('ul');
+   for(const p of liste.slice(0,12)){
      const li = document.createElement('li');
      const b = el('button',nomPrenomFiche(p));
      b.type = 'button';
      b.onclick = () => montrerLieu(lieu.cle,p);
      li.append(b);
-     liste.append(li);
+     ul.append(li);
    }
-   div.append(liste);
-   const tout = el('button',n>12 ? 'Voir les '+n+' fiches de ce lieu' : 'Afficher ces fiches sous la carte');
+   div.append(ul);
+   const tout = el('button',n>12 ? 'Voir les '+n+' fiches de ce lieu' : 'Afficher les fiches de ce lieu');
    tout.type = 'button';
    tout.className = 'justes-popup-tout';
    tout.onclick = () => montrerLieu(lieu.cle);
    div.append(tout);
    return div;
  }
+ let carteAPI = null;
  async function construireCarte(){
    if(carteCreee || !carteZone || !lieuxCarte) return;
    carteCreee = true;
@@ -2586,44 +2665,122 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      carteZone.textContent = 'La carte n’a pas pu être chargée. Les fiches restent consultables ci-dessous.';
      return;
    }
-   const carte = L.map(carteZone,{center:[46.6,2.5],zoom:window.innerWidth<650 ? 5 : 6,minZoom:4,maxZoom:15,scrollWheelZoom:false,maxBounds:[[38,-12],[54,16]]});
+   const vueFrance = [[46.6,2.5],window.innerWidth<650 ? 5 : 6];
+   const carte = L.map(carteZone,{center:vueFrance[0],zoom:vueFrance[1],minZoom:4,maxZoom:15,scrollWheelZoom:false,maxBounds:[[38,-12],[54,16]]});
    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
    const infobulle = (couche,texte) => couche.bindTooltip(texte,{sticky:true,className:'justes-zone-bulle'});
-   const libre = L.layerGroup([
-     infobulle(L.polygon(zoneLibre,{stroke:false,fillColor:'#e2c77a',fillOpacity:.32}),'Zone dite « libre » (juin 1940 – novembre 1942), sous l’autorité du régime de Vichy, puis occupée à son tour'),
-     infobulle(L.polyline(zonesPeriode.demarcation,{color:'#7a1f1f',weight:3,dashArray:'7 5'}),'Ligne de démarcation (juin 1940 – mars 1943)')
-   ]);
-   const italienne = L.layerGroup([L.polygon(zoneItalienne,{color:'#3f6a28',weight:1.5,dashArray:'4 4',fillColor:'#6f9a4c',fillOpacity:.28}),L.polygon(zonesPeriode.corse,{color:'#3f6a28',weight:1.5,dashArray:'4 4',fillColor:'#6f9a4c',fillOpacity:.28})]);
-   italienne.eachLayer(c=>infobulle(c,'Zone d’occupation italienne (novembre 1942 – septembre 1943)'));
-   const annexee = infobulle(L.polygon(zonesPeriode.alsaceMoselle,{color:'#333',weight:1.5,fillColor:'#4d4d4d',fillOpacity:.32}),'Alsace et Moselle, annexées de fait au Reich');
-   const nord = infobulle(L.polygon(zonesPeriode.nord,{color:'#6b5327',weight:1.5,fillColor:'#a0824a',fillOpacity:.3}),'Nord et Pas-de-Calais, rattachés au commandement militaire allemand de Bruxelles');
-   const nordEst = infobulle(L.polyline(zonesPeriode.nordEst,{color:'#555',weight:2,dashArray:'2 6'}),'Ligne du Nord-Est : limite de la « zone interdite »');
-   [libre,italienne,annexee,nord,nordEst].forEach(c=>c.addTo(carte));
-   const pastille = c => '<i style="background:'+c+'"></i>';
-   L.control.layers(null,{
-     [pastille('#e2c77a')+'Zone « libre » et ligne de démarcation']:libre,
-     [pastille('#6f9a4c')+'Occupation italienne (1942–1943)']:italienne,
-     [pastille('#4d4d4d')+'Alsace-Moselle annexée']:annexee,
-     [pastille('#a0824a')+'Nord rattaché à Bruxelles']:nord,
-     [pastille('#888')+'Zone interdite (ligne du Nord-Est)']:nordEst
-   },{collapsed:true,position:'topright'}).addTo(carte);
+   const styleItalien = {color:'#3f6a28',weight:1.5,dashArray:'4 4',fillColor:'#6f9a4c',fillOpacity:.28};
+   const zonesCarte = [
+     {label:'Zone « libre » et ligne de démarcation',couleur:'#e2c77a',annees:[1940,1941,1942],couche:L.layerGroup([
+       infobulle(L.polygon(zoneLibre,{stroke:false,fillColor:'#e2c77a',fillOpacity:.32}),'Zone dite « libre » (juin 1940 – novembre 1942), sous l’autorité du régime de Vichy'),
+       infobulle(L.polyline(zonesPeriode.demarcation,{color:'#7a1f1f',weight:3,dashArray:'7 5'}),'Ligne de démarcation (juin 1940 – mars 1943)')])},
+     {label:'Occupation italienne (nov. 1942 – sept. 1943)',couleur:'#6f9a4c',annees:[1942,1943],couche:L.layerGroup([
+       infobulle(L.polygon(zoneItalienne,styleItalien),'Zone d’occupation italienne (novembre 1942 – septembre 1943)'),
+       infobulle(L.polygon(zonesPeriode.corse,styleItalien),'Corse occupée par l’Italie (novembre 1942 – septembre 1943)')])},
+     {label:'Alsace-Moselle annexée',couleur:'#4d4d4d',annees:[1940,1941,1942,1943,1944],couche:infobulle(L.polygon(zonesPeriode.alsaceMoselle,{color:'#333',weight:1.5,fillColor:'#4d4d4d',fillOpacity:.32}),'Alsace et Moselle, annexées de fait au Reich')},
+     {label:'Nord rattaché à Bruxelles',couleur:'#a0824a',annees:[1940,1941,1942,1943,1944],couche:infobulle(L.polygon(zonesPeriode.nord,{color:'#6b5327',weight:1.5,fillColor:'#a0824a',fillOpacity:.3}),'Nord et Pas-de-Calais, rattachés au commandement militaire allemand de Bruxelles')},
+     {label:'Zone interdite du Nord-Est (1940–1941)',couleur:'#888',annees:[1940,1941],couche:infobulle(L.polyline(zonesPeriode.nordEst,{color:'#555',weight:2,dashArray:'2 6'}),'Ligne du Nord-Est : limite de la « zone interdite »')}
+   ];
+   const Legende = L.Control.extend({onAdd(){
+     const boite = L.DomUtil.create('details','justes-legende');
+     boite.open = window.innerWidth >= 900;
+     boite.innerHTML = '<summary>Zones de l’époque</summary>';
+     for(const z of zonesCarte){
+       z.coche = true;
+       const label = document.createElement('label');
+       const case_ = document.createElement('input');
+       case_.type = 'checkbox';
+       case_.checked = true;
+       case_.onchange = () => {z.coche = case_.checked;majZones()};
+       const pastille = document.createElement('i');
+       pastille.style.background = z.couleur;
+       z.etiquette = label;
+       label.append(case_,pastille,z.label);
+       boite.append(label);
+     }
+     L.DomEvent.disableClickPropagation(boite);
+     L.DomEvent.disableScrollPropagation(boite);
+     return boite;
+   }});
+   new Legende({position:'topright'}).addTo(carte);
+   function majZones(){
+     for(const z of zonesCarte){
+       const active = !anneeCarte || z.annees.includes(anneeCarte);
+       z.etiquette.classList.toggle('justes-legende-inactive',!active);
+       z.etiquette.title = active ? '' : 'Cette zone n’existe pas en '+anneeCarte;
+       if(z.coche && active) z.couche.addTo(carte); else carte.removeLayer(z.couche);
+     }
+   }
    const groupes = L.markerClusterGroup({maxClusterRadius:42,showCoverageOnHover:false,spiderfyOnMaxZoom:true,
      iconCreateFunction:grappe=>{
        const total = grappe.getAllChildMarkers().reduce((s,m)=>s+m.options.nombre,0);
        const taille = total<20 ? 34 : total<100 ? 42 : 52;
        return L.divIcon({className:'justes-grappe',iconSize:[taille,taille],html:'<span>'+total+'</span>'});
      }});
-   let justesPlaces = 0;
-   for(const lieu of lieuxCarte.values()){
-     justesPlaces += lieu.fiches.length;
-     const m = L.marker(lieu.position,{icon:punaise(lieu.fiches.length),nombre:lieu.fiches.length,title:lieu.commune+' · '+lieu.fiches.length});
-     m.bindPopup(()=>contenuPopup(lieu),{maxWidth:280,autoPanPadding:[20,20]});
-     groupes.addLayer(m);
-   }
    carte.addLayer(groupes);
+   const sansAnnee = fiches.filter(p=>p.lieuCarte && !anneesFiche(p)).length;
+   function majPunaises(){
+     carte.closePopup();
+     const marqueurs = [];
+     let justes = 0;
+     for(const lieu of lieuxCarte.values()){
+       const visibles = lieu.fiches.filter(ficheVisibleCarte);
+       if(!visibles.length) continue;
+       justes += visibles.length;
+       const m = L.marker(lieu.position,{icon:punaise(visibles.length),nombre:visibles.length,title:lieu.commune+' · '+visibles.length});
+       m.bindPopup(()=>contenuPopup(lieu,visibles),{maxWidth:280,autoPanPadding:[20,20]});
+       marqueurs.push(m);
+     }
+     groupes.clearLayers();
+     groupes.addLayers(marqueurs);
+     if(carteNote) carteNote.textContent = justes.toLocaleString('fr-FR')+' Justes sur '+marqueurs.length.toLocaleString('fr-FR')+' lieux'+(anneeCarte ? ' en '+anneeCarte : '')+(reseau.value ? ' pour le filtre « '+reseau.selectedOptions[0].textContent.replace(/ \(\d+\)$/,'')+' »' : '')+'. '+(anneeCarte && sansAnnee ? 'Les '+sansAnnee+' fiches sans année précise n’apparaissent que dans la vue « Toute la période ». ' : '');
+   }
+   function zoomTerritoire(){
+     if(!departement.value){carte.setView(...vueFrance);return}
+     const points = [...lieuxCarte.values()].filter(l=>l.fiches.some(correspondTerritoire)).map(l=>l.position);
+     if(!points.length) return;
+     carteBloc.open = true;
+     carte.invalidateSize();
+     carte.fitBounds(points,{padding:[36,36],maxZoom:11});
+     carteZone.scrollIntoView({block:'nearest',behavior:'smooth'});
+   }
+   const curseur = document.getElementById('justes-carte-annee');
+   const texteAnnee = document.getElementById('justes-carte-annee-texte');
+   const contexte = document.getElementById('justes-carte-contexte');
+   const lecture = document.getElementById('justes-carte-lecture');
+   let minuterie = null;
+   function choisirAnnee(valeur){
+     anneeCarte = valeur >= 1940 ? valeur : 0;
+     curseur.value = anneeCarte || 1939;
+     const libelle = anneeCarte ? String(anneeCarte) : 'Toute la période';
+     texteAnnee.textContent = libelle;
+     curseur.setAttribute('aria-valuetext',libelle);
+     contexte.textContent = anneeCarte ? contextesAnnees[anneeCarte] : 'Faites glisser le curseur ou lancez la lecture pour suivre les sauvetages année par année.';
+     majZones();
+     majPunaises();
+   }
+   function arreterLecture(){
+     clearInterval(minuterie);
+     minuterie = null;
+     lecture.textContent = '▶ Lecture';
+     lecture.setAttribute('aria-pressed','false');
+   }
+   curseur.addEventListener('input',()=>{arreterLecture();choisirAnnee(Number(curseur.value))});
+   lecture.addEventListener('click',()=>{
+     if(minuterie){arreterLecture();return}
+     lecture.textContent = '⏸ Pause';
+     lecture.setAttribute('aria-pressed','true');
+     choisirAnnee(anneeCarte && anneeCarte < 1944 ? anneeCarte+1 : 1940);
+     minuterie = setInterval(()=>{
+       if(anneeCarte >= 1944){arreterLecture();return}
+       choisirAnnee(anneeCarte+1);
+     },2600);
+   });
+   choisirAnnee(0);
    carteZone.addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
-   if(carteNote) carteNote.textContent = justesPlaces.toLocaleString('fr-FR')+' Justes répartis sur '+lieuxCarte.size.toLocaleString('fr-FR')+' lieux. ';
    carteBloc.addEventListener('toggle',()=>{if(carteBloc.open) carte.invalidateSize()});
+   carteAPI = {majPunaises,zoomTerritoire};
+   if(departement.value) zoomTerritoire();
  }
  function preparerCarte(){
    if(!carteZone) return;
@@ -2644,6 +2801,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  }).then(installerIndex).catch(()=>{
    chargement='Index national indisponible. Les fiches locales restent consultables.';
  }).finally(()=>{
+   remplirRegions();
    remplirReseaux();
    reprendreRecherche();
    preparerCarte();
