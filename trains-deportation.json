@@ -3257,6 +3257,94 @@
       ]
     },
     {
+      "id": "transport-i-172-1944",
+      "famille": "repression",
+      "numero": "Transport I.172 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-22",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 2006,
+      "survivants": 994,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-01-22",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le transport part de Compiègne vers Buchenwald. Le Livre-Mémorial recense 2 006 personnes et documente 994 retours de déportation. Le Livre-Mémorial documente quinze évasions pendant le transport ou la déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.172",
+          "url": "https://www.bddm.org/liv/details.php?id=I.172."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-173-1944",
+      "famille": "repression",
+      "numero": "Transport I.173 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-27",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 1585,
+      "survivants": 867,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-01-27",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le transport part de Compiègne vers Buchenwald. Le Livre-Mémorial recense 1 585 personnes et documente 867 retours de déportation. Ce départ suit de cinq jours le transport I.172, également dirigé vers Buchenwald.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.173",
+          "url": "https://www.bddm.org/liv/details.php?id=I.173."
+        }
+      ]
+    },
+    {
       "id": "convoi-67-1944",
       "famille": "juifs",
       "numero": "Convoi n° 67",
@@ -3570,6 +3658,50 @@
       ]
     },
     {
+      "id": "transport-i-211-1944",
+      "famille": "repression",
+      "numero": "Transport I.211 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-05-12",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 2074,
+      "survivants": 1142,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-05-12",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le transport part de Compiègne vers Buchenwald. Le Livre-Mémorial recense 2 074 personnes et documente 1 142 retours de déportation. Ce départ de Compiègne est distinct du transfert d’Auschwitz à Buchenwald des prisonniers du convoi des tatoués, également parti le 12 mai.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.211",
+          "url": "https://www.bddm.org/liv/details.php?id=I.211."
+        }
+      ]
+    },
+    {
       "id": "convoi-74-1944",
       "famille": "juifs",
       "numero": "Convoi n° 74",
@@ -3652,6 +3784,50 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-223-1944",
+      "famille": "repression",
+      "numero": "Transport I.223 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-04",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "neuengamme"
+      ],
+      "deportes": 2062,
+      "survivants": 962,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-06-04",
+          "note": "départ"
+        },
+        {
+          "lieu": "Neuengamme",
+          "position": [
+            53.43,
+            10.227
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le transport part de Compiègne vers Neuengamme. Le Livre-Mémorial recense 2 062 personnes et documente 962 retours de déportation. La notice du Livre-Mémorial donne accès aux enregistrements de William Labrouillère et de Pierre Rivoalen.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.223",
+          "url": "https://www.bddm.org/liv/details.php?id=I.223."
         }
       ]
     },
@@ -4128,6 +4304,50 @@
         {
           "titre": "Archives départementales de Vaucluse — La marche du Train fantôme",
           "url": "https://archives.vaucluse.fr/informations-transversales/toutes-les-actualites-1209/la-marche-du-train-fantome-8524/pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-247-1944",
+      "famille": "repression",
+      "numero": "Transport I.247 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-15",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "neuengamme"
+      ],
+      "deportes": 1522,
+      "survivants": 663,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-07-15",
+          "note": "départ"
+        },
+        {
+          "lieu": "Neuengamme",
+          "position": [
+            53.43,
+            10.227
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le transport part de Compiègne vers Neuengamme. Le Livre-Mémorial recense 1 522 personnes et documente 663 retours de déportation. Ce départ constitue un autre transport de Compiègne vers Neuengamme après celui du 4 juin.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.247",
+          "url": "https://www.bddm.org/liv/details.php?id=I.247."
         }
       ]
     },
