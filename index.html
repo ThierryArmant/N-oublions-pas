@@ -2508,7 +2508,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  }
  function recitAvecRenvois(texte,courant){
    const para = document.createElement('p');
-   if(!dossiersConnus) dossiersConnus = new Set(fiches.map(numeroDossier));
+   if(!dossiersConnus || dossiersConnus.source !== fiches){dossiersConnus = new Set(fiches.map(numeroDossier));dossiersConnus.source = fiches;}
    const mentionne = /dossier/i.test(texte);
    const lien = num => {
      const a = el('a',num);
