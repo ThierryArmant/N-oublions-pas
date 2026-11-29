@@ -98,9 +98,29 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
   .train-hero .lead{font-size:1rem}
 }
 
+.navigation-galeries{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1rem}
+.navigation-galeries a{display:inline-flex;align-items:center;padding:.45rem .65rem;border:1px solid #c9b99c;border-radius:4px;background:#fff8e9;color:#152c42;font:600 .82rem/1.25 system-ui,sans-serif;text-decoration:none}
+.navigation-galeries a:hover,.navigation-galeries a[aria-current=page]{background:#152c42;color:#fff8e9}
+.navigation-galeries a:focus-visible{outline:2px solid #8e1b2c;outline-offset:2px}
 </style></head><body>
-<header><a href="index.html">← N’oublions pas ! · Accueil</a><a href="rafles.html">Rafles et villages martyrs</a></header>
+<header><a href="index.html#home">N’oublions pas !</a></header>
 <main>
+<nav class="navigation-galeries" aria-label="Rubriques de N’oublions pas !">
+<a href="index.html#home">Accueil</a>
+<a href="index.html#histoire">Le parcours</a>
+<a href="index.html#temoignages">Témoignages</a>
+<a href="index.html?vue=femmes#personnes">Femmes du convoi</a>
+<a href="index.html?vue=portraits#personnes">Autres femmes engagées</a>
+<a href="index.html?vue=region#personnes">Résistantes locales</a>
+<a href="index.html#hommes">Hommes du convoi</a>
+<a href="index.html?vue=justes#justes">Les Justes</a>
+<a href="index.html#camps">Les camps</a>
+<a href="index.html#archives">Archives</a>
+<a href="index.html#projet">Le projet</a>
+<a href="bleuet.html">Le Bleuet</a>
+<a href="rafles.html">Rafles et villages martyrs</a>
+<a href="trains.html" aria-current="page">Les trains</a>
+</nav>
 <section class="train-hero" aria-labelledby="titre-trains">
 <div class="eyebrow">Au départ de France, 1942–1944</div>
 <h1 id="titre-trains">Les trains de la déportation</h1>

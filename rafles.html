@@ -66,9 +66,29 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .fiche:target{box-shadow:0 0 0 3px #e2b45a}
 footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 @media(max-width:600px){main{padding:20px 14px}.filtres select,.filtres input{min-width:0;width:100%}.filtres>div{flex:1 1 100%}}
+.navigation-galeries{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1rem}
+.navigation-galeries a{display:inline-flex;align-items:center;padding:.45rem .65rem;border:1px solid #c9b99c;border-radius:4px;background:#fff8e9;color:#152c42;font:600 .82rem/1.25 system-ui,sans-serif;text-decoration:none}
+.navigation-galeries a:hover,.navigation-galeries a[aria-current=page]{background:#152c42;color:#fff8e9}
+.navigation-galeries a:focus-visible{outline:2px solid #8e1b2c;outline-offset:2px}
 </style></head><body>
-<header><a href="index.html">← N’oublions pas ! · Accueil</a></header>
+<header><a href="index.html#home">N’oublions pas !</a></header>
 <main>
+<nav class="navigation-galeries" aria-label="Rubriques de N’oublions pas !">
+<a href="index.html#home">Accueil</a>
+<a href="index.html#histoire">Le parcours</a>
+<a href="index.html#temoignages">Témoignages</a>
+<a href="index.html?vue=femmes#personnes">Femmes du convoi</a>
+<a href="index.html?vue=portraits#personnes">Autres femmes engagées</a>
+<a href="index.html?vue=region#personnes">Résistantes locales</a>
+<a href="index.html#hommes">Hommes du convoi</a>
+<a href="index.html?vue=justes#justes">Les Justes</a>
+<a href="index.html#camps">Les camps</a>
+<a href="index.html#archives">Archives</a>
+<a href="index.html#projet">Le projet</a>
+<a href="bleuet.html">Le Bleuet</a>
+<a href="rafles.html" aria-current="page">Rafles et villages martyrs</a>
+<a href="trains.html">Les trains</a>
+</nav>
 <div class="eyebrow">France, 1940–1944</div>
 <h1>Rafles et villages martyrs</h1>
 <p class="lead">Les grandes rafles de Juifs, les massacres de civils, les exécutions d’otages et les rafles de représailles, placés sur la carte de la France de l’Occupation. Chaque fiche donne les chiffres de ses sources et, quand une liste est publiée, les noms des victimes. Seules des sources de référence sont retenues (mémoriaux, musées, services de l’État, communes, historiens) : un événement n’apparaît qu’une fois vérifié auprès de l’une d’elles.</p>
