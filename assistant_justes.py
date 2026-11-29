@@ -558,6 +558,11 @@ def notices_cartes():
                        link=SITE + page + "#" + quote(item["id"]))
 
 
+def patronyme_demande(question):
+    match = re.search(r"\b(?:nomm[ée]e?s?|appel[ée]e?s?|du nom de|nom de famille)\s+[«\"']?([\w’'-]+)", question, re.IGNORECASE)
+    return tokens(match[1]) if match else set()
+
+
 def rechercher(question, limit=6):
     temoignage_demande = bool(tokens(question) & {"temoignage", "temoignages"})
     query = concepts(tokens(question) - RECHERCHE_STOP - {"france", "temoignage", "temoignages"})
@@ -566,11 +571,14 @@ def rechercher(question, limit=6):
     if len(query) == 1 and len(next(iter(query))) < 3:
         return []
     results = []
+    patronyme = patronyme_demande(question)
     justes_demandes = bool(re.search(r"\bjustes?\b", question, re.IGNORECASE))
     for item in notices():
         if justes_demandes and not item.get("reconnu"):
             continue
         if not item["facts"]:
+            continue
+        if patronyme and not patronyme <= tokens(item["surname"]):
             continue
         name = tokens(item["label"])
         if temoignage_demande and item["rubrique"] == "Témoignages":
@@ -581,7 +589,7 @@ def rechercher(question, limit=6):
         facts = concepts(tokens(item["facts"] + " " + item["terms"]))
         matches = query & (name | place | facts)
         strong = query & (name | facts)
-        if not matches or (len(query) > 1 and len(matches) < 2) or (not strong and matches != query):
+        if not patronyme and (not matches or (len(query) > 1 and len(matches) < 2) or (not strong and matches != query)):
             continue
         exact_name = len(name) >= 2 and name <= query
         if temoignage_demande and item["rubrique"] == "Témoignages" and query <= name:
@@ -850,7 +858,9 @@ def repondre(question, question_initiale, emettre, st, setting):
             references = [(index, item) for index, item in enumerate(results, start=1)
                           if index in decision["citations"]]
         else:
-            if decision and decision["status"] in {"insufficient_evidence", "clarify"}:
+            if patronyme_demande(question_initiale) and len(notices_locales) == 1:
+                emettre("write", f"Une fiche correspond au nom recherché : {notices_locales[0]['label']}. Vérifiez le prénom ou les repères biographiques pour confirmer l’identité.")
+            elif decision and decision["status"] in {"insufficient_evidence", "clarify"}:
                 emettre("info", decision["message"])
             else:
                 emettre("info", "La synthèse automatique est indisponible. Ces extraits sont des pistes de recherche.")
