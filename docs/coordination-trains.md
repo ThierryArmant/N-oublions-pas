@@ -86,3 +86,4 @@ Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une
 ## Journal
 
 - 29/11/2026 — Lancement de la page des trains au départ de France. Format des données fixé ci-dessus. Le poste A peut commencer par les convois liés aux fiches déjà en ligne.
+- 29/11/2026 — Poste A (Codex) : convois 66 et 71 documentés et rattachés aux fiches Bordeaux et Izieu. Écarts des décomptes de survivants signalés (tableau de Bobigny et tableau diffusé par le Mémorial de la Shoah). Trajets indicatifs, dates d’arrivée et nombre total d’enfants à confirmer. Prochain lot : Vél d’Hiv et Lille par Malines.

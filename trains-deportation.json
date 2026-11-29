@@ -150,5 +150,114 @@
       ]
     }
   ],
-  "trains": []
+  "trains": [
+    {
+      "id": "convoi-66-1944",
+      "famille": "juifs",
+      "numero": "Convoi n° 66",
+      "nom": "",
+      "dateDepart": "1944-01-20",
+      "dateArrivee": null,
+      "depart": "Bobigny (internement à Drancy)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1155,
+      "survivants": 72,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1944-01-20",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Des personnes raflées à Bordeaux figurent sur la liste de ce transport. Internées à Drancy, elles ont été déportées avec d’autres personnes depuis Bobigny à destination d’Auschwitz-Birkenau. Le tableau de la gare de Bobigny recense 72 survivants en 1945, celui diffusé par le Mémorial de la Shoah en indique 47.",
+      "liens": [
+        "bordeaux-1944"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois de déportation des Juifs de France",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Tableau des convois",
+          "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/medias/2010/expo_bourdonniere.pdf"
+        },
+        {
+          "titre": "United States Holocaust Memorial Museum — Liste nominative du convoi 66",
+          "url": "https://www.ushmm.org/media/images/vlpnamelist/AA0467/AA0467.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-71-1944",
+      "famille": "juifs",
+      "numero": "Convoi n° 71",
+      "nom": "",
+      "dateDepart": "1944-04-13",
+      "dateArrivee": null,
+      "depart": "Bobigny (internement à Drancy)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1500,
+      "survivants": 130,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1944-04-13",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce train emporte 1 500 personnes depuis la gare de Bobigny à destination d’Auschwitz-Birkenau. Parmi elles figurent 34 enfants arrêtés à Izieu le 6 avril. Le tableau de la gare de Bobigny recense 130 survivants en 1945, celui diffusé par le Mémorial de la Shoah en indique 105.",
+      "liens": [
+        "izieu-1944"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois de déportation des Juifs de France",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Tableau des convois",
+          "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/medias/2010/expo_bourdonniere.pdf"
+        },
+        {
+          "titre": "MahJ et Maison d’Izieu — Dossier « Les enfants d’Izieu »",
+          "url": "https://www.mahj.org/sites/default/files/2023-10/DP%20Izieu%20d%C3%A9f.pdf"
+        }
+      ]
+    }
+  ]
 }
