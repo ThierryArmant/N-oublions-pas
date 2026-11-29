@@ -52,7 +52,14 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .num-etape{background:none;border:0}.num-etape span{display:grid;place-items:center;box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:#fffaf0;border:2px solid var(--c,#333);color:#111;font:700 10px/1 system-ui;box-shadow:0 1px 3px #0006;cursor:pointer}.num-etape.actuelle span{background:var(--c,#333);color:#fff;transform:scale(1.25)}
 #panneau li{cursor:pointer;border-radius:4px;padding:3px 4px}#panneau li:hover{background:#f3ead6}#panneau li a{color:#163754;font-weight:600}
 .train-mobile{background:none;border:0;font-size:22px;line-height:1;filter:drop-shadow(0 1px 2px #000a)}
-.bulle-zone{font-size:12px;max-width:240px;white-space:normal}
+#carte{container-type:inline-size}
+#carte .bulle-zone{
+  box-sizing:border-box;
+  width:min(320px,calc(100cqw - 32px));
+  font-size:12px;
+  line-height:1.4;
+  white-space:normal;
+}
 .legende{background:#fffaf0e8;border:1px solid #bdb9a9;border-radius:6px;padding:6px 10px;font:12px/1.4 system-ui;max-width:min(440px,calc(100vw - 90px))}
 .legende summary{cursor:pointer;font-weight:700}
 .legende-lignes{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:5px}
