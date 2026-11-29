@@ -4,35 +4,19 @@ Fiches du Comité français pour Yad Vashem dont le contenu en ligne pose probl�
 
 Les dossiers qui partagent simplement un même récit (dossiers A, B, C…) ne figurent pas ici : c’est le fonctionnement normal de la base.
 
-Mise à jour : 28/11/2026. Liste établie à partir des remarques des lots (`docs/recherches/lot_*.json`).
+Mise à jour : 29/11/2026. Liste établie à partir des remarques des lots (`docs/recherches/lot_*.json`).
 
-## Récit repris d’un autre dossier (7)
-
-| Dossier | Justes | Département | Problème | Fiche CFYV |
-|---|---|---|---|---|
-| 1288 | Pasteur André Morel | Pyrénées-Atlantiques | Ce récit figure aussi, par erreur, sur la fiche 1293 (Péraud, Charente). | [fiche](https://yadvashem-france.org/dossier/nom/1288/) |
-| 1293 | Jean et Blanche Péraud | Charente | Récit de la fiche sans rapport avec les Justes du dossier (copie du dossier du pasteur Morel) : à vérifier auprès du Comité. | [fiche](https://yadvashem-france.org/dossier/nom/1293/) |
-| 1294 | Charles et Charlotte Fuller (née Duclos) | Loire-Atlantique | Le texte affiché sur la fiche concerne un autre sauvetage : il retrace l’action du pasteur André Morel, de la CIMADE, à Gurs, à la frontière suisse et au Chambon-sur-Lignon, sans rapport avec le dossier. | [fiche](https://yadvashem-france.org/dossier/nom/1294/) |
-| 4795A | Cécile, Thérèse et Marie-Anne Legars (née Le Noac’h) | Paris | La fiche reprend le récit du dossier 4795 (Granger, Val-de-Marne). | [fiche](https://yadvashem-france.org/dossier/nom/4795a/) |
-| 9787 | Alphonse Parent ; Lisa Parent née Bocquet | Yonne | Sur la fiche, le récit 9787 concerne l’abbé Robert Bengel ; l’action des Parent est décrite au dossier 9787A. | [fiche](https://yadvashem-france.org/dossier/nom/9787/) |
-| 10027 | Jean et Marguerite Beyrand (née Boissou) | Haute-Vienne | La partie « témoignage » de la fiche reprend un récit sans rapport avec le dossier (une jeune femme nommée Eva sauvée par des cheminots). | [fiche](https://yadvashem-france.org/dossier/nom/10027/) |
-| 11125 | Claudia My (née Bardet) | Allier | La fiche ne comporte en ligne aucun récit du sauvetage de Georges Weill par Claudia My ; le texte affiché concerne un autre sauvetage, celui de la famille Lévy par Léah Dauga dans le Gers, sans rapport avec le dossier. | [fiche](https://yadvashem-france.org/dossier/nom/11125/) |
-
-## Fiche sans récit ou récit incomplet (28)
+## Récit repris d’un autre dossier (0)
 
 | Dossier | Justes | Département | Problème | Fiche CFYV |
 |---|---|---|---|---|
-| 298 | Colonel Eugène Van der Meersch | Hauts-de-Seine | La fiche ne détaille pas les sauvetages. | [fiche](https://yadvashem-france.org/dossier/nom/298/) |
-| 909D | Alphonse et Jeanne Pattyn | Nord | Récit commun avec le dossier 909 ; la fiche 909D ne porte pas les noms, repris du relevé. | [fiche](https://yadvashem-france.org/dossier/nom/909d/) |
-| 909E | Jean Lecanuet | Nord | La fiche 909E ne donne qu’une biographie, sans détail sur le sauvetage. | [fiche](https://yadvashem-france.org/dossier/nom/909e/) |
-| 3099 | Père Jacques (Lucien Bunel) | Seine-et-Marne | La fiche ne détaille pas, dans sa partie lisible, l’arrestation de janvier 1944. | [fiche](https://yadvashem-france.org/dossier/nom/3099/) |
-| 4685C | France Neubert | Nord | Récit commun avec le dossier 4685A ; la fiche ne détaille pas son rôle propre. | [fiche](https://yadvashem-france.org/dossier/nom/4685c/) |
-| 8408 | Clovis et Clémentine Macouin | Deux-Sèvres | Le récit de la fiche retrace surtout la carrière politique de Clovis Macouin et ne détaille pas le sauvetage. | [fiche](https://yadvashem-france.org/dossier/nom/8408/) |
-| 8419B | René Fournier | Gard | La fiche 8419B ne contient pas de récit ; repris du dossier 8419. | [fiche](https://yadvashem-france.org/dossier/nom/8419b/) |
+
+## Fiche sans récit ou récit incomplet (19)
+
+| Dossier | Justes | Département | Problème | Fiche CFYV |
+|---|---|---|---|---|
 | 9297 | Henri et Marie Martin (née Aubin) | Haute-Vienne | La partie « témoignage » de la fiche concerne un autre sauvetage (familles Dworkin et Raymond Martin). | [fiche](https://yadvashem-france.org/dossier/nom/9297/) |
 | 9530E | Mathilde Fabre | Hérault | Récit commun avec le dossier 9530 ; la fiche ne détaille pas son rôle propre. | [fiche](https://yadvashem-france.org/dossier/nom/9530e/) |
-| 10403 | Lucien et Gabrielle Béguin (née Prouvost) | Haute-Vienne | La partie « témoignage » de la fiche concerne un autre sauvetage (deux frères en Haute-Savoie). | [fiche](https://yadvashem-france.org/dossier/nom/10403/) |
-| 11893 | Abbé Antoine Corriger | Val-d’Oise | La fiche consacre surtout une longue biographie à l’abbé. | [fiche](https://yadvashem-france.org/dossier/nom/11893/) |
 | 12435A | Juliette Boudou (née Roqueirol) | Vaucluse | Voir aussi le dossier 12435 (Landi). La fiche ne détaille pas son action dans sa partie lisible. | [fiche](https://yadvashem-france.org/dossier/nom/12435a/) |
 | 12701 | Monseigneur Jean Delay | Bouches-du-Rhône | La fiche ne nomme pas de personne sauvée. | [fiche](https://yadvashem-france.org/dossier/nom/12701/) |
 | 13102 | Émile et Germaine Charpentier (née Fouque) | Yvelines | La fiche consacre l’essentiel de sa partie lisible à l’histoire de la famille Konsens. | [fiche](https://yadvashem-france.org/dossier/nom/13102/) |
@@ -147,6 +131,29 @@ Mise à jour : 28/11/2026. Liste établie à partir des remarques des lots (`doc
 | 13825 | Charles Schneider ; Lilian Schneider née Volpert | Doubs | Prénoms des enfants incohérents entre la liste et le récit (Émile, Lionel / Samuel, Joseph, « Léon »). | [fiche](https://yadvashem-france.org/dossier/nom/13825/) |
 | 14025 | André et Georgette Volral (née Grosjean), Lilly Matichard (née Mambré) | Loire | La fiche écrit le nom « Volral » et « Voral ». | [fiche](https://yadvashem-france.org/dossier/nom/14025/) |
 | 14238D | Jules Délidais ; Reine Délidais née Caseaux | Jura | Graphie « Délidais » sur la fiche, « Delidais » dans la base. Titre du 11/07/2022. | [fiche](https://yadvashem-france.org/dossier/nom/14238d/) |
+
+## Cas résolus (16)
+
+Dossiers signalés puis éclaircis grâce à d’autres sources, principalement la base des Justes de Yad Vashem (Jérusalem). La fiche du site a été corrigée en conséquence.
+
+| Dossier | Justes | Département | Résolution | Source |
+|---|---|---|---|---|
+| 298 | Colonel Eugène Van der Meersch | Hauts-de-Seine | Vérifié : la fiche de Yad Vashem n’en dit pas davantage (au moins 52 familles juives sauvées) ; aucun complément disponible. | [source](https://collections.yadvashem.org/en/righteous/4018009) |
+| 909D | Alphonse et Jeanne Pattyn | Nord | Récit complété d’après la fiche de Yad Vashem (dossier collectif 909) ; les noms des Pattyn y figurent. | [source](https://collections.yadvashem.org/en/righteous/4022118) |
+| 909E | Jean Lecanuet | Nord | Rôle de Jean Lecanuet replacé dans le sauvetage d’Irène Kahn et des Ehrlich, d’après la fiche de Yad Vashem (dossier collectif 909). | [source](https://collections.yadvashem.org/en/righteous/4016046) |
+| 1288 | Pasteur André Morel | Pyrénées-Atlantiques | Le récit du pasteur Morel est bien celui du dossier 1288 ; le doublon sur la fiche 1293 est corrigé sur le site (voir 1293). | [source](https://yadvashem-france.org/dossier/nom/1288/) |
+| 1293 | Jean et Blanche Péraud | Charente | Récit rétabli d’après la fiche de Yad Vashem : les Péraud ont caché Denis Erner, 2 ans, à Angoulême. | [source](https://collections.yadvashem.org/en/righteous/4022123) |
+| 1294 | Charles et Charlotte Fuller (née Duclos) | Loire-Atlantique | Récit rétabli d’après la fiche de Yad Vashem : les Fuller ont recueilli les trois enfants Naar et aidé la famille Silber. | [source](https://collections.yadvashem.org/en/righteous/4021975) |
+| 3099 | Père Jacques (Lucien Bunel) | Seine-et-Marne | Arrestation du 15 janvier 1944 et sort des élèves et du père Jacques ajoutés d’après la fiche de Yad Vashem. | [source](https://collections.yadvashem.org/en/righteous/4042782) |
+| 4685C | France Neubert | Nord | Rôle propre de France Neubert établi d’après Yad Vashem : c’est elle qui sort le bébé Michel Baran de la gare de Fives. | [source](https://collections.yadvashem.org/en/righteous/4016595) |
+| 4795A | Cécile, Thérèse et Marie-Anne Legars (née Le Noac’h) | Paris | Vérifié sur la fiche de Yad Vashem (dossier 4795) : les Legars ont caché Jacques Salon à Paris dans le même sauvetage que Lucien Granger ; le récit commun est donc normal et le site l’affiche correctement. | [source](https://collections.yadvashem.org/en/righteous/4044487) |
+| 8408 | Clovis et Clémentine Macouin | Deux-Sèvres | Sauvetage détaillé d’après Yad Vashem (libération d’Huguette Blum en 1943, cache et faux papiers en 1944) ; les deux fiches divergent sur l’attitude politique de Clovis Macouin, ce que signale le récit. | [source](https://collections.yadvashem.org/en/righteous/4442856) |
+| 8419B | René Fournier | Gard | Rôle de René Fournier établi d’après la fiche de Yad Vashem (dossier 8419) : il conduit les Weinberg chez le maire de Lasalle. | [source](https://collections.yadvashem.org/en/righteous/4014868) |
+| 9787 | Alphonse Parent ; Lisa Parent née Bocquet | Yonne | Vérifié sur la fiche de Yad Vashem : les Parent et les Roussy ont protégé Roger Haimovici ; le site affiche ce récit pour 9787 et 9787A, l’erreur reste propre à la fiche du Comité. | [source](https://collections.yadvashem.org/en/righteous/9586882) |
+| 10027 | Jean et Marguerite Beyrand (née Boissou) | Haute-Vienne | Vérifié sur la fiche de Yad Vashem : le récit du site (Jacqueline et Colette Zeif à Limoges) est le bon ; seule la partie « témoignage » de la fiche du Comité est erronée. | [source](https://collections.yadvashem.org/en/righteous/4071415) |
+| 10403 | Lucien et Gabrielle Béguin (née Prouvost) | Haute-Vienne | Vérifié : la fiche de Yad Vashem confirme l’accueil de Monique Spira par les Béguin à Saint-Junien ; la partie « témoignage » erronée reste propre à la fiche du Comité. | [source](https://collections.yadvashem.org/en/righteous/5219602) |
+| 11125 | Claudia My (née Bardet) | Allier | Récit rétabli d’après la fiche de Yad Vashem : Claudia My a caché Georges Weill dans son hôtel de Châtelus à partir de janvier 1944. | [source](https://collections.yadvashem.org/en/righteous/6563066) |
+| 11893 | Abbé Antoine Corriger | Val-d’Oise | Récit centré sur le sauvetage d’après la fiche de Yad Vashem : 14 membres d’une famille cachés au presbytère de Chaumontel. | [source](https://collections.yadvashem.org/en/righteous/7672925) |
 
 ## Pour signaler un nouveau cas
 
