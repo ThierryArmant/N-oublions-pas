@@ -462,6 +462,12 @@ html:not(.vue-justes) #justes{display:none}
 .justes-carte-bloc>summary small{font:400 .85rem system-ui;color:#5d5444}
 #justes-carte{height:clamp(380px,68vh,640px);background:#efe6d2}
 #justes-carte .leaflet-tile-pane{filter:grayscale(.55) sepia(.65) saturate(.7) contrast(.92) brightness(1.03)}
+.justes-info{display:inline-grid;place-items:center;position:relative;width:18px;height:18px;margin-left:6px;padding:0;border:1px solid currentColor;border-radius:50%;background:transparent;color:inherit;font:italic 700 12px/1 Georgia,serif;cursor:help;vertical-align:1px}
+.justes-info::after{content:attr(data-aide);position:absolute;z-index:40;left:50%;top:calc(100% + 8px);transform:translateX(-50%);width:min(270px,80vw);padding:9px 11px;border-radius:6px;background:#1b2a36;color:#fff;font:400 13px/1.45 system-ui;font-style:normal;text-align:left;box-shadow:0 4px 14px #0006;opacity:0;visibility:hidden;transition:opacity .15s;pointer-events:none}
+.justes-info.justes-info-gauche::after{left:-8px;transform:none}
+.justes-info:hover::after,.justes-info:focus-visible::after,.justes-info.ouvert::after{opacity:1;visibility:visible}
+.justes-info:focus-visible{outline:2px solid #9fd7ff;outline-offset:2px}
+#justes .justes-filtres label{display:inline-block}
 .justes-carte-temps{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:10px 16px 4px;background:#f2e9d4}
 #justes-carte-lecture{padding:7px 14px;border:1px solid #7a1f1f;border-radius:6px;background:#b3202a;color:#fff;font:700 14px system-ui;cursor:pointer;min-width:105px}
 #justes-carte-lecture[aria-pressed="true"]{background:#fff;color:#7a1f1f}
@@ -892,7 +898,7 @@ window.addEventListener("message", (event) => {
 <summary>Carte des sauvetages · la France de 1940 à 1944<small>Une punaise par commune où vivaient des Justes reconnus</small></summary>
 <div class="justes-carte-temps">
 <button type="button" id="justes-carte-lecture" aria-pressed="false">▶ Lecture</button>
-<div class="justes-carte-curseur"><label for="justes-carte-annee">Année</label><input type="range" id="justes-carte-annee" min="1939" max="1944" step="1" value="1939"><div class="justes-carte-graduations" aria-hidden="true"><span>Tout</span><span>1940</span><span>1941</span><span>1942</span><span>1943</span><span>1944</span></div></div>
+<div class="justes-carte-curseur"><label for="justes-carte-annee">Année</label><button type="button" class="justes-info justes-info-gauche" aria-label="Aide : Choisissez une année pour ne voir que les sauvetages qui ont commencé cette année-là. « Tout » montre l’ensemble ; « Lecture » fait défiler les années." data-aide="Choisissez une année pour ne voir que les sauvetages qui ont commencé cette année-là. « Tout » montre l’ensemble ; « Lecture » fait défiler les années.">i</button><input type="range" id="justes-carte-annee" min="1939" max="1944" step="1" value="1939"><div class="justes-carte-graduations" aria-hidden="true"><span>Tout</span><span>1940</span><span>1941</span><span>1942</span><span>1943</span><span>1944</span></div></div>
 <output id="justes-carte-annee-texte" for="justes-carte-annee">Toute la période</output>
 </div>
 <p id="justes-carte-contexte" class="justes-carte-contexte" aria-live="polite"></p>
@@ -901,17 +907,17 @@ window.addEventListener("message", (event) => {
 </details>
 <p class="intro">Recherchez les Justes de France par nom ou département. Les fiches accompagnées d’un récit précisent qui a été aidé, où et comment.</p>
 <div class="justes-filtres" role="search" aria-label="Rechercher dans la galerie des Justes">
-<div><label for="justes-departement">Région ou département</label>
+<div><label for="justes-departement">Région ou département</label><button type="button" class="justes-info justes-info-gauche" aria-label="Aide : Choisissez une région ou un département : la liste ne garde que ses Justes et la carte zoome dessus." data-aide="Choisissez une région ou un département : la liste ne garde que ses Justes et la carte zoome dessus.">i</button>
 <select id="justes-departement" aria-describedby="justes-aide-departement"><option value="">Toute la France</option></select>
 <small id="justes-aide-departement">La carte zoome sur le territoire choisi</small></div>
-<div><label for="justes-reseau">Réseau ou contexte</label>
+<div><label for="justes-reseau">Réseau ou contexte</label><button type="button" class="justes-info" aria-label="Aide : Réseaux d’entraide ou circonstances repérés dans les récits (OSE, Cimade, Vél d’Hiv…). Le choix s’applique aussi à la carte. Une fiche dont le récit ne nomme pas le réseau n’y figure pas." data-aide="Réseaux d’entraide ou circonstances repérés dans les récits (OSE, Cimade, Vél d’Hiv…). Le choix s’applique aussi à la carte. Une fiche dont le récit ne nomme pas le réseau n’y figure pas.">i</button>
 <select id="justes-reseau" aria-describedby="justes-aide-reseau"><option value="">Tous les réseaux et contextes</option></select>
 <small id="justes-aide-reseau">Repéré dans les récits des fiches</small></div>
-<div><label for="justes-recherche">Nom, personne aidée ou commune</label>
+<div><label for="justes-recherche">Nom, personne aidée ou commune</label><button type="button" class="justes-info" aria-label="Aide : Tapez le nom d’un Juste, d’une personne qu’il a aidée, une commune ou un numéro de dossier. Aucune case à cocher pour cela." data-aide="Tapez le nom d’un Juste, d’une personne qu’il a aidée, une commune ou un numéro de dossier. Aucune case à cocher pour cela.">i</button>
 <input class="search" id="justes-recherche" type="search"></div>
 <div><label for="justes-taille-page">Fiches par page</label><select id="justes-taille-page"><option value="25" selected>25</option><option value="50">50</option><option value="100">100</option><option value="500">500</option></select></div>
 </div>
-<p class="justes-options"><label for="justes-dossiers-illustres"><input type="checkbox" id="justes-dossiers-illustres"> Afficher seulement les fiches avec un récit et une photo identifiée</label><label for="justes-dans-recits"><input type="checkbox" id="justes-dans-recits"> Chercher aussi dans les récits de sauvetage</label></p>
+<p class="justes-options"><span><label for="justes-dossiers-illustres"><input type="checkbox" id="justes-dossiers-illustres"> Afficher seulement les fiches avec un récit et une photo identifiée</label><button type="button" class="justes-info justes-info-gauche" aria-label="Aide : Ne garde que les fiches qui ont à la fois un récit et une photographie identifiée du Juste." data-aide="Ne garde que les fiches qui ont à la fois un récit et une photographie identifiée du Juste.">i</button></span><span><label for="justes-dans-recits"><input type="checkbox" id="justes-dans-recits"> Chercher aussi un mot dans les récits (lieu, objet, événement…)</label><button type="button" class="justes-info" aria-label="Aide : Cochez pour trouver un mot qui n’apparaît que dans l’histoire du sauvetage : « grenier », « faux papiers », « couvent », « Trocmé »… Les noms des Justes et des personnes aidées sont trouvés sans cocher." data-aide="Cochez pour trouver un mot qui n’apparaît que dans l’histoire du sauvetage : « grenier », « faux papiers », « couvent », « Trocmé »… Les noms des Justes et des personnes aidées sont trouvés sans cocher.">i</button></span></p>
 <p id="justes-lieu-filtre" hidden><span>Lieu choisi sur la carte :</span> <strong></strong><button type="button">Retirer ce filtre</button></p>
 <p id="justes-compteur" role="status"></p>
 <div id="justes-resultats" class="results"></div>
@@ -2104,6 +2110,10 @@ hquery.addEventListener('input',()=>{menPage=0;renderHommes()});document.getElem
    }
    return p.reseaux;
  }
+ document.querySelectorAll('#justes .justes-info').forEach(b=>{
+   b.addEventListener('click',e=>{e.preventDefault();b.classList.toggle('ouvert')});
+   b.addEventListener('blur',()=>b.classList.remove('ouvert'));
+ });
  function remplirRegions(){
    const valeur = departement.value;
    const departements = [...departement.options].slice(1).map(o=>new Option(o.text,o.value));
