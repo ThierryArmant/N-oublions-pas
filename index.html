@@ -438,7 +438,7 @@ html:not(.vue-justes) #justes{display:none}
 .justes-duo img{display:block;max-width:100%;width:auto;height:145px;object-fit:contain}
 .justes-duo figcaption{font-size:.86rem;line-height:1.35;margin-top:4px}
 
-#justes .justes-filtres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(105px,.45fr);align-items:start;gap:16px;background:linear-gradient(125deg,#163754,#275779);color:#fff;padding:16px 20px;margin:18px 0 14px;border-radius:10px;box-shadow:0 5px 15px #1d3a5a33}
+#justes .justes-filtres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.35fr) minmax(105px,.45fr);align-items:start;gap:16px;background:linear-gradient(125deg,#163754,#275779);color:#fff;padding:16px 20px;margin:18px 0 14px;border-radius:10px;box-shadow:0 5px 15px #1d3a5a33}
 #justes .justes-filtres label{display:block;margin:0 0 4px;font-weight:700}
 #justes .justes-filtres input,#justes .justes-filtres select{width:100%;max-width:none;min-height:43px;font:inherit;border:1px solid #a7c4dd;border-radius:6px;padding:7px 10px;background:#fff;color:#1b344a}
 #justes .justes-filtres small{display:block;margin-top:4px;color:#edf4fb}
@@ -446,6 +446,7 @@ html:not(.vue-justes) #justes{display:none}
 #justes-resultats .portrait-card{display:flex;flex-direction:column}
 #justes-resultats .portrait-front{height:auto;flex:1;display:flex;flex-direction:column;align-items:stretch}
 #justes-resultats .justes-dossier-externe{margin-top:auto}
+@media(max-width:1000px){#justes .justes-filtres{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:650px){#justes .justes-filtres{grid-template-columns:1fr;gap:12px;padding:14px}}
 
 .justes-photo-zoom{display:flex;flex-direction:column;align-items:center;gap:4px;max-width:100%;padding:4px;border:1px solid #9bb0c1;border-radius:6px;background:#fff;color:#163754;cursor:zoom-in;font-size:.8rem}
@@ -475,8 +476,10 @@ html:not(.vue-justes) #justes{display:none}
 .justes-popup-tout{margin-top:4px;padding:6px 9px;border:1px solid #7a1f1f;border-radius:5px;background:#fff8ec;color:#7a1f1f;font:600 13px system-ui;cursor:pointer}
 .justes-zone-bulle{font-size:12px;max-width:240px;white-space:normal}
 .leaflet-control-layers-overlays i{display:inline-block;width:12px;height:12px;margin:0 6px 0 2px;border:1px solid #555;vertical-align:-1px}
+#justes .justes-options{display:flex;flex-wrap:wrap;gap:6px 22px}
 #justes-lieu-filtre{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0;padding:6px 10px;border-left:4px solid #b3202a;background:#fff8ec}
 #justes-lieu-filtre[hidden]{display:none}
+#justes .justes-renvoi{font-weight:650;color:#7a1f1f;text-decoration:underline dotted;text-underline-offset:3px}
 #justes-lieu-filtre button{padding:3px 9px;border:1px solid #7a1f1f;border-radius:5px;background:#fff;color:#7a1f1f;cursor:pointer}
 .memo-accueil{grid-column:1/-1;padding:14px 18px;border-radius:10px;background:#eaf1f7;color:#163754;border-left:4px solid #4778a8}
 .hero .memo-accueil p{margin:0 0 4px;font-size:inherit;max-width:none}
@@ -881,12 +884,15 @@ window.addEventListener("message", (event) => {
 <div><label for="justes-departement">Département</label>
 <select id="justes-departement" aria-describedby="justes-aide-departement"><option value="">Tous les départements</option></select>
 <small id="justes-aide-departement">Département indiqué dans la notice</small></div>
+<div><label for="justes-reseau">Réseau ou contexte</label>
+<select id="justes-reseau" aria-describedby="justes-aide-reseau"><option value="">Tous les réseaux et contextes</option></select>
+<small id="justes-aide-reseau">Repéré dans les récits des fiches</small></div>
 <div><label for="justes-recherche">Nom, personne aidée ou commune</label>
 <input class="search" id="justes-recherche" type="search"></div>
 <div><label for="justes-taille-page">Fiches par page</label><select id="justes-taille-page"><option value="25" selected>25</option><option value="50">50</option><option value="100">100</option><option value="500">500</option></select></div>
 </div>
-<p><label for="justes-dossiers-illustres"><input type="checkbox" id="justes-dossiers-illustres"> Afficher seulement les fiches avec un récit et une photo identifiée</label></p>
-<p id="justes-lieu-filtre" hidden>Lieu choisi sur la carte : <strong></strong><button type="button">Retirer ce filtre</button></p>
+<p class="justes-options"><label for="justes-dossiers-illustres"><input type="checkbox" id="justes-dossiers-illustres"> Afficher seulement les fiches avec un récit et une photo identifiée</label><label for="justes-dans-recits"><input type="checkbox" id="justes-dans-recits"> Chercher aussi dans le texte des récits</label></p>
+<p id="justes-lieu-filtre" hidden><span>Lieu choisi sur la carte :</span> <strong></strong><button type="button">Retirer ce filtre</button></p>
 <p id="justes-compteur" role="status"></p>
 <div id="justes-resultats" class="results"></div>
 <div class="men-pagination" aria-label="Pagination des Justes"><button type="button" id="justes-precedentes">← Précédentes</button><span id="justes-page"></span><button type="button" id="justes-suivantes">Suivantes →</button></div>
@@ -2028,6 +2034,41 @@ hquery.addEventListener('input',()=>{menPage=0;renderHommes()});document.getElem
  const pageLabel = document.getElementById('justes-page');
  const taillePage = document.getElementById('justes-taille-page');
  const dossiersIllustres = document.getElementById('justes-dossiers-illustres');
+ const reseau = document.getElementById('justes-reseau');
+ const dansRecits = document.getElementById('justes-dans-recits');
+ const reseauxConnus = [
+   ['ose','Œuvre de secours aux enfants (OSE)',/\bOSE\b|Œuvre de secours aux enfants/],
+   ['garel','Circuit Garel',/[Cc]ircuit Garel|[Rr]éseau Garel|Georges Garel/],
+   ['eif','Éclaireurs israélites (la Sixième)',/[ÉE]claireurs israélites|\bEIF\b|la Sixième/],
+   ['amitie','Amitié chrétienne',/Amitié chrétienne/],
+   ['cimade','Cimade',/Cimade|CIMADE/],
+   ['quakers','Quakers',/[Qq]uaker/],
+   ['marcel','Réseau Marcel (Nice)',/[Rr]éseau Marcel|Moussa Abadi|Odette Rosenstock/],
+   ['dutch','Dutch-Paris',/Dutch[- ]Paris|Weidner/],
+   ['marie-benoit','Père Marie-Benoît (Marseille, Nice, Rome)',/Marie-Benoît|DELASEM/],
+   ['venissieux','Enfants sauvés du camp de Vénissieux (août 1942)',/Vénissieux/],
+   ['chambon','Plateau du Chambon-sur-Lignon',/Chambon-sur-Lignon|Mazet-Saint-Voy|\bTence\b|Vivarais-Lignon|Trocmé|Fay-sur-Lignon/],
+   ['dieulefit','Dieulefit',/Dieulefit/],
+   ['moissac','Moissac',/Moissac/],
+   ['la-hille','Château de La Hille et Secours suisse',/La Hille|Secours suisse|Croix-Rouge suisse/],
+   ['religieux','Couvents et institutions religieuses',/couvent|religieuses|congrégation|pensionnat catholique/i],
+   ['vel-hiv','Rafle du Vél d’Hiv (juillet 1942)',/Vél(?:odrome)? d.Hiv|Vel d.Hiv|16 juillet 1942/],
+   ['suisse','Passages vers la Suisse',/vers la Suisse|en Suisse|frontière suisse|la frontière helvétique/],
+   ['espagne','Passages vers l’Espagne',/vers l.Espagne|en Espagne|Pyrénées/]
+ ];
+ function reseauxFiche(p){
+   if(!p.reseaux){
+     const texte = [p.histoire,p.aide,p.geste,p.commune].filter(Boolean).join(' ')+' '+(apercusSauvetages[p.id||p.dossier]||'');
+     p.reseaux = reseauxConnus.filter(([,,motif])=>motif.test(texte)).map(([cle])=>cle);
+   }
+   return p.reseaux;
+ }
+ function remplirReseaux(){
+   const valeur = reseau.value || parametresFiches.get('reseau') || '';
+   const options = reseauxConnus.map(([cle,label])=>[cle,label,fiches.filter(p=>reseauxFiche(p).includes(cle)).length]).filter(([,,n])=>n);
+   reseau.replaceChildren(new Option('Tous les réseaux et contextes',''),...options.map(([cle,label,n])=>new Option(label+' ('+n+')',cle)));
+   reseau.value = options.some(([cle])=>cle===valeur) ? valeur : '';
+ }
  dossiersIllustres.checked = parametresFiches.get('illustres') === '1';
  function portraitJuste(p) {
    if(typeof portraitsJustes === 'undefined') return null;
@@ -2186,9 +2227,11 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
    const filtre = norm(recherche.value.trim());
    const liste = fiches.filter(p =>
      (!lieuFiltre || p.lieuCarte === lieuFiltre) &&
+     (!dossierFiltre || numeroDossier(p) === dossierFiltre) &&
      (!dossiersIllustres.checked || (p.histoire && portraitJuste(p))) &&
      (!departement.value || p.territoire === departement.value || p.departement === departement.value) &&
-     norm([p.nom, p.prenom, p.prenom+' '+p.nom, p.alias, p.aide, p.commune, p.territoire, p.departement, p.dossier].join(' ')).includes(filtre)
+     (!reseau.value || reseauxFiche(p).includes(reseau.value)) &&
+     norm([p.nom, p.prenom, p.prenom+' '+p.nom, p.alias, p.aide, p.commune, p.territoire, p.departement, p.dossier, dansRecits.checked ? [p.histoire,p.geste].join(' ') : ''].join(' ')).includes(filtre)
    );
    compteur.textContent = chargement || (liste.length ? liste.length.toLocaleString('fr-FR') + ' fiches' : 'Aucune fiche pour cette recherche');
    const parPage = Number(taillePage.value) || 25;
@@ -2320,7 +2363,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
        creditDossier.href = dossierURL(p.registre || p.dossier);
        details.append(el('h3','Photographies du dossier'),grille,creditDossier);
      }
-     if(p.histoire) details.append(el('h3','Le geste de sauvetage'),el('p',periode+' · '+geste),el('p',p.histoire));
+     if(p.histoire) details.append(el('h3','Le geste de sauvetage'),el('p',periode+' · '+geste),recitAvecRenvois(p.histoire,numeroDossier(p)));
      if(p.dossier) details.append(el('h3','Reconnaissance'),el('p',[p.annee,'Dossier Yad Vashem '+p.dossier].filter(Boolean).join(' · ')));
      if(p.id === 'kokine') {
        const kokine = el('a','Ouvrir la fiche de Meyer Kokine');
@@ -2378,6 +2421,8 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  departement.addEventListener('change',reprendreRecherche);
  taillePage.addEventListener('change',reprendreRecherche);
  dossiersIllustres.addEventListener('change',reprendreRecherche);
+ reseau.addEventListener('change',reprendreRecherche);
+ dansRecits.addEventListener('change',reprendreRecherche);
  precedentes.onclick=()=>allerPage(-1);
  suivantes.onclick=()=>allerPage(1);
  const carteBloc = document.getElementById('justes-carte-bloc');
@@ -2416,17 +2461,21 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  }
  function afficherFiltreLieu(){
    if(!lieuFiltreBloc) return;
-   lieuFiltreBloc.hidden = !lieuFiltre;
-   if(lieuFiltre){
+   lieuFiltreBloc.hidden = !lieuFiltre && !dossierFiltre;
+   lieuFiltreBloc.querySelector('span').textContent = dossierFiltre ? 'Dossier Yad Vashem :' : 'Lieu choisi sur la carte :';
+   if(dossierFiltre) lieuFiltreBloc.querySelector('strong').textContent = dossierFiltre;
+   else if(lieuFiltre){
      const lieu = lieuxCarte && lieuxCarte.get(lieuFiltre);
      lieuFiltreBloc.querySelector('strong').textContent = lieu ? lieu.commune+(lieu.territoire ? ' ('+lieu.territoire+')' : '') : lieuFiltre.split('|')[0];
    }
  }
  function montrerLieu(cle,p){
    lieuFiltre = cle;
+   dossierFiltre = '';
    recherche.value = '';
    departement.value = '';
    dossiersIllustres.checked = false;
+   reseau.value = '';
    afficherFiltreLieu();
    page = 0;
    if(p){
@@ -2439,7 +2488,57 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
    if(carte){carte.click();carte.closest('.portrait-card').scrollIntoView({block:'center'})}
    else compteur.scrollIntoView({block:'start'});
  }
- lieuFiltreBloc?.querySelector('button').addEventListener('click',()=>{lieuFiltre='';afficherFiltreLieu();reprendreRecherche()});
+ lieuFiltreBloc?.querySelector('button').addEventListener('click',()=>{lieuFiltre='';dossierFiltre='';afficherFiltreLieu();reprendreRecherche()});
+ let dossierFiltre = '';
+ const numeroDossier = p => String(p.registre || p.dossier || '').toUpperCase();
+ let dossiersConnus = null;
+ function montrerDossier(num){
+   dossierFiltre = num;
+   lieuFiltre = '';
+   recherche.value = '';
+   departement.value = '';
+   dossiersIllustres.checked = false;
+   reseau.value = '';
+   afficherFiltreLieu();
+   page = 0;
+   renderJustes();
+   const cartes = grille.querySelectorAll('.portrait-front');
+   if(cartes.length === 1){cartes[0].click();cartes[0].closest('.portrait-card').scrollIntoView({block:'center'})}
+   else compteur.scrollIntoView({block:'start'});
+ }
+ function recitAvecRenvois(texte,courant){
+   const para = document.createElement('p');
+   if(!dossiersConnus) dossiersConnus = new Set(fiches.map(numeroDossier));
+   const mentionne = /dossier/i.test(texte);
+   const lien = num => {
+     const a = el('a',num);
+     a.href = '?vue=justes&dossier='+encodeURIComponent(num)+'#justes';
+     a.className = 'justes-renvoi';
+     a.title = 'Voir la fiche du dossier '+num;
+     a.addEventListener('click',e=>{e.preventDefault();a.closest('dialog')?.close();montrerDossier(num)});
+     return a;
+   };
+   const existe = num => dossiersConnus.has(num) && num !== courant;
+   const motif = /(\b[Dd]ossiers?\s+(?:n°\s?)?)(\d{2,5}[A-Za-z]?(?:(?:\s*,\s*|\s+et\s+)\d{2,5}[A-Za-z]?)*)|\((\d{2,5}[A-Za-z]?)\)/g;
+   let fin = 0, m;
+   while((m = motif.exec(texte))){
+     if(m[3]){
+       const num = m[3].toUpperCase();
+       const annee = /^\d{4}$/.test(num) && +num >= 1900 && +num <= 2030;
+       if(!mentionne || annee || !existe(num)) continue;
+       para.append(texte.slice(fin,m.index+1),lien(num),')');
+     } else {
+       para.append(texte.slice(fin,m.index)+m[1]);
+       for(const morceau of m[2].split(/(\s*,\s*|\s+et\s+)/)){
+         const num = morceau.toUpperCase();
+         para.append(/^\d/.test(morceau) && existe(num) ? lien(num) : morceau);
+       }
+     }
+     fin = m.index + m[0].length;
+   }
+   para.append(texte.slice(fin));
+   return para;
+ }
  const zonesPeriode = {
    demarcation:[[46.2,6.0],[46.33,5.72],[46.6,5.5],[46.83,5.42],[47.0,5.42],[46.9,5.1],[46.79,4.86],[46.62,4.5],[46.45,4.12],[46.52,3.6],[46.57,3.33],[46.65,2.9],[46.72,2.5],[46.95,2.25],[47.22,2.07],[47.25,1.75],[47.13,1.0],[46.95,0.9],[46.6,0.75],[46.16,0.67],[45.88,0.45],[45.66,0.2],[45.35,0.05],[44.9,-0.08],[44.55,-0.25],[44.2,-0.4],[43.89,-0.5],[43.6,-0.7],[43.45,-0.95],[43.25,-1.2],[43.08,-1.3]],
    frontiereSud:[[42.95,-0.75],[42.8,-0.2],[42.7,0.7],[42.55,1.45],[42.45,2.1],[42.43,3.17]],
@@ -2545,8 +2644,10 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  }).then(installerIndex).catch(()=>{
    chargement='Index national indisponible. Les fiches locales restent consultables.';
  }).finally(()=>{
+   remplirReseaux();
    reprendreRecherche();
    preparerCarte();
+   if(parametresFiches.get('dossier')) {montrerDossier(parametresFiches.get('dossier').toUpperCase());return;}
    if(parametresFiches.get('ouvrir') !== '1') return;
    const nom = norm(recherche.value.trim());
    const carte = Array.from(grille.querySelectorAll('.portrait-front')).find(
