@@ -495,7 +495,7 @@
       "numero": "Convoi n° 5",
       "nom": "",
       "dateDepart": "1942-06-28",
-      "dateArrivee": null,
+      "dateArrivee": "1942-06-30",
       "depart": "Beaune-la-Rolande",
       "destinations": [
         "auschwitz"
@@ -519,8 +519,8 @@
             50.036,
             19.178
           ],
-          "date": null,
-          "note": "destination"
+          "date": "1942-06-30",
+          "note": "arrivée"
         }
       ],
       "trajet": "indicatif",
@@ -533,6 +533,10 @@
         {
           "titre": "Mémorial de la Shoah — La rafle du billet vert",
           "url": "https://www.memorialdelashoah.org/wp-content/uploads/2021/05/mdls-activite-billet-vert.pdf"
+        },
+        {
+          "titre": "Yad Vashem — L’histoire de David Pastel, matricule 43405",
+          "url": "https://wwv.yadvashem.org/yv/fr/expositions/a-travers-lhistoire/david-pastel.asp"
         }
       ]
     },
