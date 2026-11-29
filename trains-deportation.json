@@ -260,6 +260,418 @@
       ]
     },
     {
+      "id": "convoi-20-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 20",
+      "nom": "",
+      "dateDepart": "1942-08-17",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 3,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-17",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les enfants internés dans les camps du Loiret après la rafle du Vél d’Hiv sont transférés à Drancy en août. Le Mémorial de la Shoah rattache ce train à la série de convois qui les déportent vers Auschwitz-Birkenau.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-21-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 21",
+      "nom": "",
+      "dateDepart": "1942-08-19",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1012,
+      "survivants": 5,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-19",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le convoi emporte notamment des enfants de moins de douze ans arrêtés lors de la rafle du Vél d’Hiv, après leur internement dans les camps du Loiret. Le Mémorial de la Shoah a lu 1 012 noms. Le tableau publié par la gare de Bobigny indique 1 000 déportés et cinq survivants en 1945.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Lecture des noms du convoi 21",
+          "url": "https://www.memorialdelashoah.org/yom-hashoah-2019.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-22-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 22",
+      "nom": "",
+      "dateDepart": "1942-08-21",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 993,
+      "survivants": 7,
+      "enfants": 607,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-21",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Parmi les 993 personnes identifiées par le Mémorial de la Shoah figurent 607 enfants. Le tableau publié par la gare de Bobigny indique 1 000 déportés et sept survivants en 1945.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Discours de Yom HaShoah et lecture du convoi 22",
+          "url": "https://www.memorialdelashoah.org/wp-content/uploads/2024/05/discours-fh-yom-hashoah-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-23-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 23",
+      "nom": "",
+      "dateDepart": "1942-08-24",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 3,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-24",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce train fait partie de la série de convois qui emmènent vers Auschwitz-Birkenau des enfants arrêtés lors de la rafle du Vél d’Hiv. Les enfants avaient été transférés à Drancy après leur internement dans le Loiret.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-24-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 24",
+      "nom": "",
+      "dateDepart": "1942-08-26",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1002,
+      "survivants": 24,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-26",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Après leur transfert des camps du Loiret à Drancy, des enfants arrêtés en juillet sont déportés dans cette série de trains. Le tableau publié par la gare de Bobigny indique 1 002 déportés pour ce départ.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-25-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 25",
+      "nom": "",
+      "dateDepart": "1942-08-28",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 8,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-28",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce départ depuis Le Bourget-Drancy s’inscrit dans la déportation des enfants séparés de leurs parents après la rafle du Vél d’Hiv. La destination du train est Auschwitz-Birkenau.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-26-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 26",
+      "nom": "",
+      "dateDepart": "1942-08-31",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 17,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-08-31",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Mémorial de la Shoah rattache le convoi 26 à la série des trains déportant des enfants du Vél d’Hiv, même si sa présentation générale indique le 28 août comme dernière date. Le tableau des convois et la notice d’Huguette Goldblum confirment le départ du numéro 26 le 31 août.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
+          "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Huguette Goldblum",
+          "url": "https://1942.memorialdelashoah.org/huguette-goldblum.html"
+        }
+      ]
+    },
+    {
+      "id": "transport-x-malines-1942",
+      "famille": "juifs",
+      "numero": "Transport X (Malines)",
+      "nom": "",
+      "dateDepart": "1942-09-15",
+      "dateArrivee": null,
+      "depart": "Malines, caserne Dossin (Belgique)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1047,
+      "survivants": 27,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Malines, caserne Dossin (Belgique)",
+          "position": [
+            51.0337,
+            4.4795
+          ],
+          "date": "1942-09-15",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Après la rafle du 11 septembre dans le Nord et le Pas-de-Calais, des personnes arrêtées sont transférées de Lille-Fives à Malines. Le 15 septembre, le transport X quitte la Belgique pour Auschwitz-Birkenau. Les 1 047 déportés et 27 survivants recensés par Kazerne Dossin concernent l’ensemble du transport, dont les personnes venues de France.",
+      "liens": [
+        "nord-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Kazerne Dossin — Transport X",
+          "url": "https://kazernedossin.eu/fr/onderzoeksproject/transporten/"
+        },
+        {
+          "titre": "Archives du Pas-de-Calais — La rafle des Juifs de Lens",
+          "url": "https://www.archivespasdecalais.fr/Chercher/Recherches-thematiques/Evenements-et-periodes-historiques/Guerre-1939-1945/Decouvrir-sur-notre-site-internet/Anniversaires/La-rafle-des-juifs-de-Lens"
+        }
+      ]
+    },
+    {
       "id": "convoi-31000-1943",
       "famille": "repression",
       "numero": "Convoi du 24 janvier 1943",
