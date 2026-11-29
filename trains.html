@@ -65,7 +65,8 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .legende-lignes{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:5px}
 .legende-lignes div{display:flex;align-items:center;gap:6px}
 .legende-note{margin:5px 0 0;color:#5d5444}
-.bulle-convoi{white-space:normal;max-width:min(300px,75vw)}
+#carte .bulle-convoi{width:max-content;white-space:nowrap}
+.bulle-convoi .infos-convoi{display:flex;align-items:baseline;gap:.5em}
 .convois-depart button{display:block;margin:4px 0;cursor:pointer;text-align:left}
 .legende i{display:inline-block;width:14px;height:12px;border:1px solid #555;flex:none}
 #compteur{font-weight:600;margin:20px 0 10px}
@@ -218,10 +219,10 @@ function rendreListe(){
   conteneur.replaceChildren(...liste.map(fiche));
 }
 function infoConvoi(t){
-  const texte = el('div');
-  texte.append(el('strong',t.numero || titre(t)));
-  if(t.nom && t.numero) texte.append(el('div',t.nom));
-  texte.append(el('div',t.deportes == null ? 'Effectif non renseigné' : nb(t.deportes)+' déportés'));
+  const texte = el('div',null,'infos-convoi');
+  const numero = (t.numero || titre(t)).replace(/ \(Livre-Mémorial\)$/, '');
+  const effectif = t.deportes == null ? 'Effectif inconnu' : nb(t.deportes)+' déportés';
+  texte.append(el('strong',numero),el('span','·'),el('span',effectif));
   return texte;
 }
 function majTrajets(){
