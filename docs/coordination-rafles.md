@@ -52,6 +52,7 @@ Nouvelle tuile sur l’accueil : **« Rafles et villages martyrs »**. Elle ouvr
 - [ ] Pour les rafles de Juifs, la liste se trouve dans le Mémorial de la déportation des Juifs de France (Klarsfeld) et dans la base de Yad Vashem : rechercher par convoi et lieu d’arrestation. Pour le Vél d’Hiv (13 152 personnes), reprendre la liste seulement si une source publiée la donne en entier ; sinon garder le lien.
 - [ ] Les fiches qui ne citent que Wikipédia (Argenton, Mussidan, Valréas, Buchères, vallée de la Saulx, Affiche rouge) doivent recevoir une source de référence : site de la commune, musée, Maitron des fusillés.
 - [ ] Vérifier chaque chiffre repris de Wikipédia auprès de la source qu’il cite, et corriger `sources`.
+- [ ] Illustration de la tuile d’accueil « Rafles et villages martyrs » : à réaliser dans le même style que les six autres tuiles. Remplacer le `src` de l’image dans le lien `class="home-camps home-rafles"` de `index.html`, et mettre à jour la ligne de crédit `home-illustration-credit` (aujourd’hui : photo provisoire d’Oradour-sur-Glane, Thérèse Gaigé, CC0).
 - [ ] Ajouter des événements manquants (une ligne ici pour chaque ajout).
 
 ## Journal
