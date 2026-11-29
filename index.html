@@ -2142,7 +2142,7 @@ hquery.addEventListener('input',()=>{menPage=0;renderHommes()});document.getElem
    const demande = parametresFiches.get('region');
    departement.value = demande && regionsFrance[demande] ? 'region:'+demande : valeur;
  }
- const rafleDuReseau = {'vel-dhiv':['vel-dhiv-1942','la rafle du Vél d’Hiv (16-17 juillet 1942)'],'venissieux':['venissieux-1942','la rafle d’août 1942 et le camp de Vénissieux'],'marcel':['nice-1943','la traque des Juifs à Nice en 1943']};
+ const rafleDuReseau = {'vel-hiv':['vel-dhiv-1942','la rafle du Vél d’Hiv (16-17 juillet 1942)'],'venissieux':['venissieux-1942','la rafle d’août 1942 et le camp de Vénissieux'],'marcel':['nice-1943','la traque des Juifs à Nice en 1943']};
  const lienRafle = document.getElementById('justes-lien-rafle');
  function majLienRafle(){
    const r = rafleDuReseau[reseau.value];
