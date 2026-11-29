@@ -259,6 +259,40 @@
         "titre": "Centre européen du résistant déporté, Struthof",
         "url": "https://www.struthof.fr/"
       }
+    },
+    {
+      "id": "kaunas",
+      "position": [
+        54.943,
+        23.875
+      ],
+      "nom": "Kaunas, fort IX",
+      "lieu": "Kaunas (Kauen), Lituanie occupée (Reichskommissariat Ostland)",
+      "type": "prison-execution",
+      "ouverture": "lieu de tueries de masse de l’automne 1941 à l’été 1944",
+      "liberation": "1er août 1944, par l’Armée rouge",
+      "description": "Ancien fort de la ceinture de Kaunas devenu l’un des grands lieux de fusillades de masse de la Shoah : Juifs du ghetto de Kaunas, puis Juifs déportés d’Allemagne, d’Autriche et de France y sont assassinés. Le dernier grand groupe de victimes étrangères est celui des déportés français du convoi n° 73, en mai 1944. Le fort abrite aujourd’hui un musée.",
+      "source": {
+        "titre": "Musée du fort IX de Kaunas — Histoire",
+        "url": "https://www.9fortomuziejus.lt/en/history/"
+      }
+    },
+    {
+      "id": "reval",
+      "position": [
+        59.4503,
+        24.7418
+      ],
+      "nom": "Reval (Tallinn), prison Patarei",
+      "lieu": "Tallinn (Reval), Estonie occupée (Reichskommissariat Ostland)",
+      "type": "prison-execution",
+      "ouverture": "prison centrale utilisée par l’occupant allemand de 1941 à 1944",
+      "liberation": "évacuée en septembre 1944 ; Tallinn reprise par l’Armée rouge le 22 septembre 1944",
+      "description": "Ancienne forteresse maritime devenue prison centrale. L’occupant allemand y détient opposants, communistes et Juifs venus d’autres pays. Environ 300 hommes du convoi n° 73 y sont incarcérés en mai 1944, astreints au travail forcé ; la plupart sont fusillés, les autres transférés à Stutthof lors de l’évacuation. Une stèle rappelle leur mémoire depuis 2010.",
+      "source": {
+        "titre": "Patarei Prison — Facts and figures",
+        "url": "https://www.patareiprison.org/en/about/facts-and-figures"
+      }
     }
   ],
   "trains": [
@@ -4228,6 +4262,72 @@
       ]
     },
     {
+      "id": "convoi-73-1944",
+      "famille": "juifs",
+      "numero": "Convoi n° 73",
+      "nom": "Le seul convoi vers les pays baltes",
+      "dateDepart": "1944-05-15",
+      "dateArrivee": "1944-05-20",
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "kaunas",
+        "reval"
+      ],
+      "deportes": 878,
+      "survivants": 24,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1944-05-15",
+          "note": "départ de 878 hommes internés à Drancy"
+        },
+        {
+          "lieu": "Kaunas (Kovno), fort IX",
+          "position": [
+            54.943,
+            23.875
+          ],
+          "date": null,
+          "note": "plus de 500 hommes descendent ; la plupart sont fusillés au fort IX ou dans la forêt de Pravieniškės"
+        },
+        {
+          "lieu": "Reval (Tallinn), prison Patarei",
+          "position": [
+            59.4503,
+            24.7418
+          ],
+          "date": "1944-05-20",
+          "note": "environ 300 hommes incarcérés et astreints au travail forcé"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Parti de Bobigny le 15 mai 1944, le convoi n° 73 est le seul convoi de Juifs de France à ne pas être dirigé vers un camp de Pologne occupée ou du Reich : ses 878 hommes, dont 39 adolescents de 12 à 17 ans, sont envoyés dans les pays baltes. Plus de 500 descendent à Kaunas, où la plupart sont assassinés au fort IX ou dans la forêt de Pravieniškės ; sur un mur de cellule, ils ont gravé « Nous sommes 900 Français ». Les autres, environ 300, arrivent le 20 mai à Reval (Tallinn) et sont enfermés à la prison Patarei ; la plupart y sont fusillés, une partie est transférée à Stutthof. Longtemps, on a cru que ce convoi était allé à Auschwitz ; l’inscription retrouvée au fort IX a permis d’établir sa destination dans les années 1990. L’AFMD compte 24 survivants rentrés en France (22 de Tallinn, 2 de Kaunas) ; l’association des familles du convoi en indique 22 encore en vie en 1945.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Association des familles et amis des déportés du convoi 73 — Histoire du convoi",
+          "url": "https://www.convoi73.fr/histoire-du-convoi/"
+        },
+        {
+          "titre": "AFMD — Convoi 73 parti de Bobigny le 15 mai 1944",
+          "url": "https://afmd.org/convoi-73-parti-de-bobigny-le-15-mai-1944.html"
+        },
+        {
+          "titre": "Yad Vashem — Transport 73 de Drancy à Tallinn, 15/05/1944",
+          "url": "https://collections.yadvashem.org/en/deportations/5092645"
+        },
+        {
+          "titre": "Musée du fort IX de Kaunas — Histoire",
+          "url": "https://www.9fortomuziejus.lt/en/history/"
+        }
+      ]
+    },
+    {
       "id": "convoi-74-1944",
       "famille": "juifs",
       "numero": "Convoi n° 74",
@@ -5342,6 +5442,7 @@
   "types": {
     "concentration": "Camp de concentration",
     "concentration-mise-a-mort": "Camp de concentration et centre de mise à mort",
-    "mise-a-mort": "Centre de mise à mort"
+    "mise-a-mort": "Centre de mise à mort",
+    "prison-execution": "Prison et lieu d’exécution"
   }
 }
