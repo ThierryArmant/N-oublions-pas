@@ -323,6 +323,186 @@
       ]
     },
     {
+      "id": "convoi-2-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 2",
+      "nom": "",
+      "dateDepart": "1942-06-05",
+      "dateArrivee": null,
+      "depart": "Compiègne",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 41,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1942-06-05",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de Compiègne pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 1000 personnes déportées et 41 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-3-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 3",
+      "nom": "",
+      "dateDepart": "1942-06-22",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 34,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-06-22",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare du Bourget-Drancy pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 1000 personnes déportées et 34 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-4-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 4",
+      "nom": "",
+      "dateDepart": "1942-06-25",
+      "dateArrivee": null,
+      "depart": "Gare de Pithiviers",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 999,
+      "survivants": 59,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Pithiviers",
+          "position": [
+            48.17361,
+            2.24167
+          ],
+          "date": "1942-06-25",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare de Pithiviers pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 999 personnes déportées et 59 survivants en 1945. Le dossier pédagogique du Mémorial de la Shoah indique 1 000 déportés, contre 999 dans le tableau de Bobigny.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — La rafle du billet vert",
+          "url": "https://www.memorialdelashoah.org/wp-content/uploads/2021/05/mdls-activite-billet-vert.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-5-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 5",
+      "nom": "",
+      "dateDepart": "1942-06-28",
+      "dateArrivee": null,
+      "depart": "Beaune-la-Rolande",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1038,
+      "survivants": 55,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Beaune-la-Rolande",
+          "position": [
+            48.071,
+            2.43
+          ],
+          "date": "1942-06-28",
+          "note": "départ, repère communal"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de Beaune-la-Rolande pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 1038 personnes déportées et 55 survivants en 1945. Ce départ est l’un des deux convois établis au départ de Beaune-la-Rolande en 1942.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — La rafle du billet vert",
+          "url": "https://www.memorialdelashoah.org/wp-content/uploads/2021/05/mdls-activite-billet-vert.pdf"
+        }
+      ]
+    },
+    {
       "id": "convoi-45000-1942",
       "famille": "repression",
       "numero": "Convoi du 6 juillet 1942",
@@ -367,6 +547,315 @@
         {
           "titre": "AFMD Loire-Atlantique — 80 ans de la libération d’Auschwitz",
           "url": "https://afmd44.org/wp-content/publications/80-ans-de-la-liberation-dAuschwitz.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-6-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 6",
+      "nom": "",
+      "dateDepart": "1942-07-17",
+      "dateArrivee": null,
+      "depart": "Gare de Pithiviers",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 928,
+      "survivants": 45,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Pithiviers",
+          "position": [
+            48.17361,
+            2.24167
+          ],
+          "date": "1942-07-17",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare de Pithiviers pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 928 personnes déportées et 45 survivants en 1945. Irène Némirovsky compte parmi les personnes déportées dans ce train.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Dernière lettre d’Irène Némirovsky",
+          "url": "https://www.memorialdelashoah.org/upload/minisites/irene_nemirovsky/t5chap4.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-7-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 7",
+      "nom": "",
+      "dateDepart": "1942-07-19",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 999,
+      "survivants": 17,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-07-19",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare du Bourget-Drancy pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 999 personnes déportées et 17 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-8-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 8",
+      "nom": "",
+      "dateDepart": "1942-07-20",
+      "dateArrivee": "1942-07-23",
+      "depart": "Angers",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 827,
+      "survivants": 19,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Angers",
+          "position": [
+            47.4736,
+            -0.5542
+          ],
+          "date": "1942-07-20",
+          "note": "départ, repère communal"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": "1942-07-23",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de Angers pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 827 personnes déportées et 19 survivants en 1945. Le dossier du Mémorial de la Shoah suit des membres de la famille Angel dans ce convoi et indique leur arrivée le 23 juillet.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Être juif à Pornic",
+          "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/2010-11/etre-juif-a-pornic.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-9-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 9",
+      "nom": "",
+      "dateDepart": "1942-07-22",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 996,
+      "survivants": 7,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-07-22",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare du Bourget-Drancy pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 996 personnes déportées et 7 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-10-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 10",
+      "nom": "",
+      "dateDepart": "1942-07-24",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 5,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-07-24",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare du Bourget-Drancy pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 1000 personnes déportées et 5 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-11-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 11",
+      "nom": "",
+      "dateDepart": "1942-07-27",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 13,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-07-27",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare du Bourget-Drancy pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 1000 personnes déportées et 13 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-12-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 12",
+      "nom": "",
+      "dateDepart": "1942-07-29",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1001,
+      "survivants": 5,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-07-29",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi part de la gare du Bourget-Drancy pour Auschwitz-Birkenau. Le tableau de la gare de déportation de Bobigny recense 1001 personnes déportées et 5 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
         }
       ]
     },
