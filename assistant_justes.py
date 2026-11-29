@@ -71,6 +71,38 @@ def catalogue_portraits():
     return json.loads((HERE / "data.json").read_text(encoding="utf-8"))
 
 
+def bilan_depart_convois(question):
+    mots = tokens(question)
+    if not (mots & {"combien", "nombre", "total"} and mots & {"train", "trains", "convoi", "convois", "transport", "transports"}):
+        return []
+    if not mots & {"parti", "partis", "parties", "depart", "departs", "quitte", "partaient"}:
+        return []
+    lieu = mots - set("combien nombre total train trains convoi convois transport transports parti partis parties depart departs quitte partaient deportation deportations deportes recense recenses documentes carte site notre cette".split())
+    if not lieu:
+        return []
+    try:
+        trains = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))["trains"]
+    except (OSError, ValueError, KeyError):
+        LOGGER.warning("Catalogue des trains indisponible", exc_info=True)
+        return []
+    correspondances = [train for train in trains if lieu <= tokens(train["depart"])]
+    if not correspondances:
+        return []
+    correspondances.sort(key=lambda train: train["dateDepart"])
+    dates = {train["dateDepart"] for train in correspondances}
+    nombre = len(correspondances)
+    phrase = f"La carte de N’oublions pas ! documente {nombre} convoi{'s' if nombre != 1 else ''} pour ce lieu de départ."
+    if len(dates) < nombre:
+        phrase += " Certains départs ont la même date. Le chiffre correspond aux fiches de la carte."
+    phrase += " Le recensement est en cours et le total historique peut être plus élevé."
+    lignes = [(phrase, "Voir la carte des trains", SITE + "trains.html")]
+    for train in correspondances:
+        annee, mois, jour = train["dateDepart"].split("-")
+        titre = train.get("nom") or train["numero"]
+        lignes.append(("", f"{jour}/{mois}/{annee} · {titre}", SITE + "trains.html#" + quote(train["id"])))
+    return lignes
+
+
 def bilan_catalogue(question):
     mots = tokens(question)
     femmes = bool(mots & {"femme", "femmes"})
@@ -711,11 +743,12 @@ def main():
         return
     with panneau_reponse:
         question_affichee = st.empty()
-        bilan = bilan_catalogue(question)
+        bilan = bilan_depart_convois(question) or bilan_catalogue(question)
         if bilan:
             question_affichee.text(question)
             for phrase, libelle, lien in bilan:
-                st.write(phrase)
+                if phrase:
+                    st.write(phrase)
                 st.link_button(libelle, lien)
             return
         cheminots = cheminots_reconnus(question)
