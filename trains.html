@@ -273,10 +273,17 @@ function majTrajets(){
   const departs = new Map();
   for(const t of liste){
     const pts = t.etapes.map(e=>e.position);
-    const ligne = L.polyline(pts,{color:couleurs[t.famille],weight:t===trainActif?2.5:1.4,opacity:t===trainActif?.95:.45,dashArray:t.trajet==='atteste'?null:'5 5'});
+    const transfertRoutier = t.etapes[0].transportSuivant==='route';
+    const ligne = L.polyline(transfertRoutier?pts.slice(1):pts,{color:couleurs[t.famille],weight:t===trainActif?2.5:1.4,opacity:t===trainActif?.95:.45,dashArray:t.trajet==='atteste'?null:'5 5'});
     ligne.bindTooltip(()=>infoConvoi(t),{sticky:true,className:'bulle-convoi'});
     ligne.on('click',()=>animer(t,false));
     groupeTrajets.addLayer(ligne);
+    if(transfertRoutier){
+      const transfert = L.polyline(pts.slice(0,2),{color:'#775b3b',weight:2,dashArray:'4 5'});
+      transfert.bindTooltip('Transfert en camions et autobus · tracé indicatif');
+      transfert.on('click',()=>animer(t,false));
+      groupeTrajets.addLayer(transfert);
+    }
     const cle = pts[0].join(',');
     if(!departs.has(cle)) departs.set(cle,[]);
     departs.get(cle).push(t);
@@ -351,10 +358,17 @@ function animer(t,defiler){
   // animation
   const longueurs=[0]; for(let i=1;i<pts.length;i++) longueurs.push(longueurs[i-1]+distance(pts[i-1],pts[i]));
   const total=longueurs[longueurs.length-1]||1, duree=Math.min(12000,Math.max(4000,pts.length*600));
-  const couche=L.polyline([pts[0]],{color:couleurs[t.famille],weight:3,opacity:1,interactive:false}).addTo(carte);
-  const train=L.marker(pts[0],{icon:L.divIcon({className:'train-mobile',iconSize:[24,24],iconAnchor:[12,12],html:'🚂'}),alt:t.numero || titre(t)}).addTo(carte);
+  const transfertRoutier = t.etapes[0].transportSuivant==='route';
+  const debutRail = transfertRoutier ? 1 : 0;
+  const couche=L.polyline([pts[debutRail]],{color:couleurs[t.famille],weight:3,opacity:1,interactive:false}).addTo(carte);
+  const train=L.marker(pts[0],{icon:L.divIcon({className:'train-mobile',iconSize:[24,24],iconAnchor:[12,12],html:transfertRoutier?'🚚':'🚂'}),alt:t.numero || titre(t)}).addTo(carte);
   train.bindTooltip(()=>infoConvoi(t),{direction:'top',offset:[0,-12],className:'bulle-convoi'});
   train.on('click',()=>train.openTooltip());
+  function placerVehicule(position, parRoute){
+    train.setLatLng(position);
+    const icone = train.getElement();
+    if(icone) icone.textContent=parRoute?'🚚':'🚂';
+  }
   const etapes=L.layerGroup().addTo(carte);
   const marques=t.etapes.map((e,k)=>{const m=L.marker(e.position,{icon:L.divIcon({className:'num-etape',iconSize:[16,16],html:'<span style="--c:'+couleurs[t.famille]+'">'+(k+1)+'</span>'}),zIndexOffset:500+k});m.bindTooltip((k+1)+'. '+e.lieu+(e.date?' — '+dateFr(e.date):'')+(e.note?'<br><small>'+e.note+'</small>':''),{direction:'top',offset:[0,-10]});m.on('click',()=>allerEtape(k));return m;});
   const placees=new Set();
@@ -369,7 +383,7 @@ function animer(t,defiler){
     if(animation) cancelAnimationFrame(animation.id);
     for(let j=0;j<=k;j++) placer(j);
     for(let j=k+1;j<marques.length;j++){placees.delete(j);etapes.removeLayer(marques[j]);}
-    couche.setLatLngs(pts.slice(0,k+1)); train.setLatLng(pts[k]);
+    couche.setLatLngs(pts.slice(debutRail,k+1)); placerVehicule(pts[k],k<debutRail);
     montrer(k); carte.setView(pts[k],Math.max(carte.getZoom(),7)); setTimeout(()=>marques[k].openTooltip(),350);
   };
   animation={couche,train,etapes,id:0}; const debut=performance.now(); let derniere=-1;
@@ -379,7 +393,8 @@ function animer(t,defiler){
     let i=1; while(i<longueurs.length-1 && longueurs[i]<d) i++;
     const seg=(longueurs[i]-longueurs[i-1])||1, r=Math.max(0,Math.min(1,(d-longueurs[i-1])/seg));
     const p=[pts[i-1][0]+(pts[i][0]-pts[i-1][0])*r, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*r];
-    couche.setLatLngs([...pts.slice(0,i),p]); train.setLatLng(p);
+    const parRoute = i===1 && transfertRoutier && r<1;
+    couche.setLatLngs(parRoute?[]:[...pts.slice(debutRail,i),p]); placerVehicule(p,parRoute);
     const atteinte = f===1 ? pts.length-1 : i-1;
     if(atteinte!==derniere){for(let j=derniere+1;j<=atteinte;j++) placer(j); derniere=atteinte; montrer(atteinte);}
     if(f<1) animation.id=requestAnimationFrame(pas);

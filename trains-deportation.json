@@ -5107,6 +5107,16 @@
       "enfants": null,
       "etapes": [
         {
+          "lieu": "Camp d’internement du Vernet d’Ariège",
+          "position": [
+            43.1967,
+            1.6074
+          ],
+          "date": "1944-06-30",
+          "transportSuivant": "route",
+          "note": "403 internés (398 hommes et 5 femmes) transférés en camions et autobus à la caserne Caffarelli, puis conduits à la gare Raynal le 2 juillet."
+        },
+        {
           "lieu": "Toulouse (gare Raynal)",
           "position": [
             43.611,
@@ -5406,7 +5416,7 @@
         }
       ],
       "trajet": "atteste",
-      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. À l’arrivée, le 28 août, il reste 536 prisonniers ; les 36 femmes sont envoyées à Ravensbrück. Plus de 250 déportés du convoi ne reviendront pas. Le 30 juin, les 403 derniers internés du camp du Vernet d’Ariège avaient été conduits par la route à la gare Raynal de Toulouse avant d’être déportés dans ce train.",
+      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. À l’arrivée, le 28 août, il reste 536 prisonniers ; les 36 femmes sont envoyées à Ravensbrück. Plus de 250 déportés du convoi ne reviendront pas. Le 30 juin, les 403 derniers internés du camp du Vernet d’Ariège avaient été transférés en camions et autobus à la caserne Caffarelli de Toulouse. Ils ont été conduits à la gare Raynal le 2 juillet et déportés dans ce train le lendemain.",
       "liens": [],
       "sources": [
         {
@@ -5424,6 +5434,10 @@
         {
           "titre": "Amicale du camp du Vernet d’Ariège — fermeture du camp et transfert du 30 juin 1944",
           "url": "https://www.campduvernet.eu/medias/files/09-a1-convoi-30-06-1944-2018-09-14.pdf"
+        },
+        {
+          "titre": "Amicale du Train fantôme — Du Vernet à Toulouse",
+          "url": "https://lesdeportesdutrainfantome.org/ville_stcesaire.htm"
         }
       ]
     },
