@@ -863,7 +863,17 @@
             1.457
           ],
           "date": "1944-07-03",
-          "note": "départ ; 403 internés du Vernet, prisonniers de Saint-Michel et femmes"
+          "note": "départ ; 403 internés du Vernet, 150 prisonniers de la prison Saint-Michel et 24 femmes"
+        },
+        {
+          "lieu": "Sainte-Bazeille",
+          "position": [
+            44.53,
+            0.098
+          ],
+          "date": "1944-07-03",
+          "note": "Ange Alvarez s’évade par une fenêtre ; des coups de feu éclatent, le train s’arrête",
+          "lien": "ange-alvarez.html"
         },
         {
           "lieu": "Bordeaux",
@@ -872,7 +882,7 @@
             -0.556
           ],
           "date": "1944-07-03",
-          "note": "premier passage"
+          "note": "wagons ouverts, distribution d’eau ; descente par petits groupes sous la garde des armes"
         },
         {
           "lieu": "Parcoul-Médillac",
@@ -881,7 +891,7 @@
             0.034
           ],
           "date": "1944-07-04",
-          "note": "le train est mitraillé"
+          "note": "après Libourne, arrêt brutal : le train est mitraillé"
         },
         {
           "lieu": "Angoulême",
@@ -890,7 +900,7 @@
             0.165
           ],
           "date": "1944-07-08",
-          "note": "gare détruite par les bombardements ; retour vers Bordeaux"
+          "note": "gare détruite par les bombardements ; le soir, retour vers Bordeaux"
         },
         {
           "lieu": "Bordeaux (synagogue)",
@@ -899,7 +909,16 @@
             -0.582
           ],
           "date": "1944-07-08",
-          "note": "les hommes sont enfermés 28 jours dans la synagogue"
+          "note": "les hommes sont enfermés 28 jours dans la synagogue, jusqu’au 9 août"
+        },
+        {
+          "lieu": "La Magistère",
+          "position": [
+            44.125,
+            0.826
+          ],
+          "date": "1944-08-10",
+          "note": "Pierre Gourgues et Hypolyte Eugène s’évadent en découpant le bois du wagon"
         },
         {
           "lieu": "Montauban",
@@ -908,7 +927,25 @@
             1.355
           ],
           "date": "1944-08-10",
-          "note": "évasions"
+          "note": "Walter Gezzi saute du train"
+        },
+        {
+          "lieu": "Dieupentale",
+          "position": [
+            43.866,
+            1.272
+          ],
+          "date": "1944-08-10",
+          "note": "des évadés rejoignent le maquis"
+        },
+        {
+          "lieu": "Saint-Césaire (Nîmes)",
+          "position": [
+            43.818,
+            4.33
+          ],
+          "date": "1944-08-11",
+          "note": "arrêt du train jusqu’au 12 août"
         },
         {
           "lieu": "Remoulins",
@@ -917,7 +954,16 @@
             4.56
           ],
           "date": "1944-08-13",
-          "note": ""
+          "note": "arrivée vers 6 heures du matin"
+        },
+        {
+          "lieu": "Saint-Gervasy",
+          "position": [
+            43.877,
+            4.468
+          ],
+          "date": "1944-08-13",
+          "note": "une évasion pendant un arrêt"
         },
         {
           "lieu": "Nîmes",
@@ -926,7 +972,7 @@
             4.366
           ],
           "date": "1944-08-16",
-          "note": ""
+          "note": "un wagon de prisonniers est rattaché à un autre train militaire"
         },
         {
           "lieu": "Roquemaure",
@@ -935,7 +981,7 @@
             4.775
           ],
           "date": "1944-08-18",
-          "note": "le train est abandonné : 17 km à pied"
+          "note": "les Allemands abandonnent le train : 17 km à pied sous une chaleur torride"
         },
         {
           "lieu": "Sorgues",
@@ -944,7 +990,7 @@
             4.873
           ],
           "date": "1944-08-18",
-          "note": "les habitants apportent eau et nourriture ; une vingtaine d’évasions"
+          "note": "les habitants apportent eau et nourriture ; avec l’aide des cheminots et du maquis Viala, une vingtaine de déportés s’évadent"
         },
         {
           "lieu": "Pierrelatte",
@@ -953,7 +999,7 @@
             4.696
           ],
           "date": "1944-08-19",
-          "note": "le train est mitraillé par un avion"
+          "note": "un avion volant à basse altitude mitraille le train"
         },
         {
           "lieu": "Montélimar",
@@ -962,7 +1008,25 @@
             4.75
           ],
           "date": "1944-08-19",
-          "note": ""
+          "note": "arrêt"
+        },
+        {
+          "lieu": "L’Homme d’Armes",
+          "position": [
+            44.61,
+            4.78
+          ],
+          "date": "1944-08-20",
+          "note": "vers 3 heures du matin, Damien Macone saute du train"
+        },
+        {
+          "lieu": "Livron-Loriol",
+          "position": [
+            44.773,
+            4.8
+          ],
+          "date": "1944-08-20",
+          "note": "le viaduc sur la Drôme est endommagé"
         },
         {
           "lieu": "Valence",
@@ -971,7 +1035,25 @@
             4.892
           ],
           "date": "1944-08-20",
-          "note": "arrêt d’un jour, évasions"
+          "note": "arrêt d’un jour pour changer de locomotive ; évasions ; départ le 21"
+        },
+        {
+          "lieu": "Pont-de-l’Isère",
+          "position": [
+            45.003,
+            4.867
+          ],
+          "date": "1944-08-21",
+          "note": "un bombardement allié coupe le pont : les prisonniers sont transférés"
+        },
+        {
+          "lieu": "Saint-Rambert-d’Albon",
+          "position": [
+            45.29,
+            4.818
+          ],
+          "date": "1944-08-21",
+          "note": "brutalités de l’officier allemand qui commande le convoi"
         },
         {
           "lieu": "Lyon",
@@ -980,7 +1062,25 @@
             4.86
           ],
           "date": "1944-08-22",
-          "note": ""
+          "note": "passage"
+        },
+        {
+          "lieu": "Neuville-sur-Saône",
+          "position": [
+            45.876,
+            4.841
+          ],
+          "date": "1944-08-23",
+          "note": "Joachim Duch s’évade et trouve refuge chez un habitant"
+        },
+        {
+          "lieu": "Boyer (pont Bouchey)",
+          "position": [
+            46.597,
+            4.868
+          ],
+          "date": "1944-08-23",
+          "note": "un groupe franc a saboté le pont ; les déportés doivent combler la brèche, le train passe vers 16 h 30"
         },
         {
           "lieu": "Chalon-sur-Saône",
@@ -989,7 +1089,7 @@
             4.854
           ],
           "date": "1944-08-23",
-          "note": ""
+          "note": "passage"
         },
         {
           "lieu": "Dijon",
@@ -998,16 +1098,25 @@
             5.027
           ],
           "date": "1944-08-24",
-          "note": ""
+          "note": "arrivée de nuit"
         },
         {
-          "lieu": "Neufchâteau",
+          "lieu": "Is-sur-Tille",
           "position": [
-            48.355,
-            5.696
+            47.521,
+            5.107
           ],
           "date": "1944-08-25",
-          "note": "trois évasions"
+          "note": "attaques de la Résistance"
+        },
+        {
+          "lieu": "Chalindrey",
+          "position": [
+            47.803,
+            5.428
+          ],
+          "date": "1944-08-25",
+          "note": "attaques de la Résistance"
         },
         {
           "lieu": "Merrey",
@@ -1016,7 +1125,16 @@
             5.6
           ],
           "date": "1944-08-25",
-          "note": "environ 80 évasions"
+          "note": "le train est arrêté par un sabotage : environ 80 évasions"
+        },
+        {
+          "lieu": "Neufchâteau",
+          "position": [
+            48.355,
+            5.696
+          ],
+          "date": "1944-08-25",
+          "note": "trois déportés s’évadent ; Louis Bouisset, repris, mourra à Mühldorf"
         },
         {
           "lieu": "Sarrebruck",
@@ -1025,7 +1143,7 @@
             6.991
           ],
           "date": "1944-08-26",
-          "note": "entrée dans le Reich"
+          "note": "entrée dans le Reich ; le train, allégé, roule plus vite"
         },
         {
           "lieu": "Dachau",
@@ -1034,7 +1152,7 @@
             11.468
           ],
           "date": "1944-08-28",
-          "note": "arrivée en pleine nuit"
+          "note": "arrivée en pleine nuit : il reste 536 prisonniers ; les 36 femmes partent pour Ravensbrück"
         }
       ],
       "trajet": "atteste",

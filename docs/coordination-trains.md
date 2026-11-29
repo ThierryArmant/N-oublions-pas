@@ -43,7 +43,7 @@ Deux familles de trains :
       "deportes": 1112,
       "survivants": null,              // nombre en 1945 si la source le donne, sinon null
       "enfants": null,                 // nombre d’enfants si la source le donne
-      "etapes": [
+      "etapes": [   // chaque étape peut avoir "lien": "page.html" (fiche d’une personne du site)
         {"lieu": "Compiègne", "position": [49.418, 2.826], "date": "1942-03-27", "note": "départ"},
         {"lieu": "Auschwitz", "position": [50.036, 19.178], "date": "1942-03-30", "note": "arrivée"}
       ],
@@ -91,3 +91,4 @@ Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une
 - 29/11/2026 — Poste B : page `trains.html` en ligne (carte de l’Europe 1942-1944 simplifiée, 18 camps, animation du trajet, curseur des années, filtres famille et camp liés à la liste), tuile d’accueil et liens depuis la partie Train fantôme. Cinq premiers trains documentés. Les convois n° 66 et 71 saisis par le poste A restent à contrôler.
 - 29/11/2026 — Poste A (Codex) : Convoi n° 20, Convoi n° 21, Convoi n° 22, Convoi n° 23, Convoi n° 24, Convoi n° 25, Convoi n° 26, Transport X (Malines) documentés. Renvois vers la rafle du Vél d’Hiv et la rafle du Nord–Pas-de-Calais. Lille–Malines distingué du transport X parti de Belgique. Écarts nominatifs des convois 21 et 22 et date du convoi 26 documentés. Dates d’arrivée à vérifier, itinéraires indicatifs. Reste à compléter les autres convois des familles du Vél d’Hiv.
 - 29/11/2026 — Poste B, contrôle des convois n° 66 et 71 saisis par le poste A : structure conforme. N° 66 : la Fondation pour la mémoire de la déportation donne 1 153 déportés (1 155 dans le tableau de Bobigny) ; écart ajouté au récit avec la source. **Restent à vérifier** contre les PDF de Bobigny et du MahJ, que le poste B n’a pas pu ouvrir : les survivants des deux convois (72/47 et 130/105) et les 34 enfants d’Izieu du convoi n° 71.
+- 29/11/2026 — Poste B : animation reprise (numéro de chaque étape sur la carte, liste qui suit le train, clic sur une étape pour y replacer le train), correction du filtre par camp qui laissait l’ancien trajet affiché. Train fantôme porté à 33 étapes d’après l’historique de l’Amicale, dont l’évasion d’Ange Alvarez à Sainte-Bazeille (lien vers sa fiche). Ordre retenu : géographique quand plusieurs étapes ont la même date (Chalindrey, Merrey puis Neufchâteau).

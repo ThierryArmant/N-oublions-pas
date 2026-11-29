@@ -42,6 +42,8 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .camp-nom:before{display:none}
 .depart-marque{background:none;border:0}
 .depart-marque span{display:block;width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid #333}
+.num-etape{background:none;border:0}.num-etape span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fffaf0;border:2px solid var(--c,#333);color:#111;font:700 11px/1 system-ui;box-shadow:0 1px 3px #0006;cursor:pointer}.num-etape.actuelle span{background:var(--c,#333);color:#fff;transform:scale(1.25)}
+#panneau li{cursor:pointer;border-radius:4px;padding:3px 4px}#panneau li:hover{background:#f3ead6}#panneau li a{color:#163754;font-weight:600}
 .train-mobile{background:none;border:0;font-size:22px;line-height:1;filter:drop-shadow(0 1px 2px #000a)}
 .bulle-zone{font-size:12px;max-width:240px;white-space:normal}
 .legende{background:#fffaf0e8;border:1px solid #bdb9a9;border-radius:6px;padding:6px 10px;font:12px/1.4 system-ui;max-width:240px}
@@ -68,7 +70,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <main>
 <div class="eyebrow">Au départ de France, 1942–1944</div>
 <h1>Les trains de la déportation</h1>
-<p class="lead">Les convois partis de France vers les camps, sur une carte de l’Europe de l’époque. Touchez un train pour suivre son trajet : chaque étape connue apparaît avec sa date. Les chiffres viennent des mémoriaux et des fondations de mémoire cités dans chaque fiche.</p>
+<p class="lead">Les convois partis de France vers les camps, sur une carte de l’Europe de l’époque. Touchez un train pour suivre son trajet : chaque étape connue apparaît sur la carte avec son numéro, et la liste des étapes suit le train. Touchez une étape, dans la liste ou sur la carte, pour y replacer le train. Les chiffres viennent des mémoriaux et des fondations de mémoire cités dans chaque fiche.</p>
 
 <section class="bloc" aria-label="Carte des trajets">
 <div class="barre">
@@ -163,11 +165,18 @@ function majTrajets(){
 }
 function actualiser(){
   for(const k in casesFamilles) casesFamilles[k].checked = famillesActives.has(k);
+  if(trainActif && !correspond(trainActif)){
+    effacerAnimation(); trainActif=null; history.replaceState(null,'',location.pathname+location.search);
+    panneau.replaceChildren(el('p','Choisissez un train dans la liste sous la carte ou cliquez sur un trajet pour l’animer.','vide'));
+  }
   majTrajets(); rendreListe();
+}
+function effacerAnimation(){
+  if(animation){cancelAnimationFrame(animation.id);for(const k of ['couche','train','etapes']) animation[k]&&carte.removeLayer(animation[k]);animation=null;}
 }
 function distance(a,b){return Math.hypot(a[0]-b[0],(a[1]-b[1])*Math.cos((a[0]+b[0])/2*Math.PI/180));}
 function animer(t,defiler){
-  if(animation){cancelAnimationFrame(animation.id);animation.couche&&carte.removeLayer(animation.couche);animation.train&&carte.removeLayer(animation.train);}
+  effacerAnimation();
   trainActif=t; majTrajets();
   if(defiler) document.getElementById('carte').scrollIntoView({behavior:'smooth',block:'center'});
   const pts=t.etapes.map(e=>e.position);
@@ -175,7 +184,7 @@ function animer(t,defiler){
   // panneau
   panneau.replaceChildren();
   panneau.append(el('h3',titre(t)),el('div',dateFr(t.dateDepart)+(t.dateArrivee?' → '+dateFr(t.dateArrivee):''),'note'));
-  const ol=el('ol'); const lis=t.etapes.map(e=>{const li=el('li');li.append(e.lieu+(e.date?' — '+dateFr(e.date):''));if(e.note) li.append(el('small',e.note));ol.append(li);return li;});
+  const ol=el('ol'); const lis=t.etapes.map((e,k)=>{const li=el('li');li.append(e.lieu+(e.date?' — '+dateFr(e.date):''));if(e.note) li.append(el('small',e.note));if(e.lien){const a=el('a','Lire sa fiche →');a.href=e.lien;a.onclick=ev=>ev.stopPropagation();const s=el('small');s.append(a);li.append(s);}li.title='Placer le train à cette étape';li.onclick=()=>allerEtape(k);ol.append(li);return li;});
   panneau.append(ol);
   const bt=el('div',null,'boutons'); const rejouer=el('button','↺ Rejouer'); rejouer.type='button'; rejouer.onclick=()=>animer(t,false);
   const fiche=el('button','Lire la fiche'); fiche.type='button'; fiche.onclick=()=>{const a=document.getElementById(t.id); if(!a){famillesActives.add(t.famille);annee=0;filtreCamp.value='';choisirAnnee(0);} document.getElementById(t.id)?.scrollIntoView({behavior:'smooth'});};
@@ -186,7 +195,24 @@ function animer(t,defiler){
   const total=longueurs[longueurs.length-1]||1, duree=Math.min(12000,Math.max(4000,pts.length*600));
   const couche=L.polyline([pts[0]],{color:couleurs[t.famille],weight:6,opacity:1}).addTo(carte);
   const train=L.marker(pts[0],{icon:L.divIcon({className:'train-mobile',iconSize:[24,24],iconAnchor:[12,12],html:'🚂'}),interactive:false}).addTo(carte);
-  animation={couche,train,id:0}; const debut=performance.now();
+  const etapes=L.layerGroup().addTo(carte);
+  const marques=t.etapes.map((e,k)=>{const m=L.marker(e.position,{icon:L.divIcon({className:'num-etape',iconSize:[22,22],html:'<span style="--c:'+couleurs[t.famille]+'">'+(k+1)+'</span>'}),zIndexOffset:500+k});m.bindTooltip((k+1)+'. '+e.lieu+(e.date?' — '+dateFr(e.date):'')+(e.note?'<br><small>'+e.note+'</small>':''),{direction:'top',offset:[0,-10]});m.on('click',()=>allerEtape(k));return m;});
+  const placees=new Set();
+  function placer(k){if(!placees.has(k)){placees.add(k);etapes.addLayer(marques[k]);}}
+  function suivre(k){const li=lis[k];if(!li) return;const haut=li.getBoundingClientRect().top-panneau.getBoundingClientRect().top+panneau.scrollTop-panneau.clientHeight/2+li.clientHeight/2;panneau.scrollTo({top:Math.max(0,haut),behavior:'smooth'});}
+  function montrer(k){
+    lis.forEach((li,j)=>{li.classList.toggle('passe',j<=k);li.classList.toggle('actuelle',j===k);});
+    marques.forEach((m,j)=>{const ic=m.getElement();ic&&ic.classList.toggle('actuelle',j===k);});
+    suivre(k);
+  }
+  allerEtape = k => {
+    if(animation) cancelAnimationFrame(animation.id);
+    for(let j=0;j<=k;j++) placer(j);
+    for(let j=k+1;j<marques.length;j++){placees.delete(j);etapes.removeLayer(marques[j]);}
+    couche.setLatLngs(pts.slice(0,k+1)); train.setLatLng(pts[k]);
+    montrer(k); marques[k].openTooltip(); carte.panTo(pts[k]);
+  };
+  animation={couche,train,etapes,id:0}; const debut=performance.now(); let derniere=-1;
   const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function pas(now){
     const f = reduit ? 1 : Math.min(1,(now-debut)/duree), d=f*total;
@@ -194,13 +220,14 @@ function animer(t,defiler){
     const seg=(longueurs[i]-longueurs[i-1])||1, r=Math.max(0,Math.min(1,(d-longueurs[i-1])/seg));
     const p=[pts[i-1][0]+(pts[i][0]-pts[i-1][0])*r, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*r];
     couche.setLatLngs([...pts.slice(0,i),p]); train.setLatLng(p);
-    lis.forEach((li,k)=>{li.classList.toggle('passe',k<i||f===1);li.classList.toggle('actuelle',k===i&&f<1);});
-    if(f<1) animation.id=requestAnimationFrame(pas); else lis[lis.length-1].classList.add('actuelle');
+    const atteinte = f===1 ? pts.length-1 : i-1;
+    if(atteinte!==derniere){for(let j=derniere+1;j<=atteinte;j++) placer(j); derniere=atteinte; montrer(atteinte);}
+    if(f<1) animation.id=requestAnimationFrame(pas);
   }
   animation.id=requestAnimationFrame(pas);
   history.replaceState(null,'','#'+t.id);
 }
-let choisirAnnee=()=>{};
+let choisirAnnee=()=>{}, allerEtape=()=>{};
 function construire(){
   carte = L.map('carte',{center:[50.5,12],zoom:window.innerWidth<700?3:4,minZoom:3,maxZoom:10,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
@@ -227,7 +254,7 @@ function construire(){
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
   if(cible) setTimeout(()=>{animer(cible,true);},400);
 }
-fetch('trains-deportation.json?v=202611291200').then(r=>r.json()).then(d=>{
+fetch('trains-deportation.json?v=202611291300').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
   donnees=d; construire();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
