@@ -2507,12 +2507,21 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  function regrouperLieux(){
    lieuxCarte = new Map();
    for(const p of fiches){
-     const cle = cleLieu(p);
+     const point = cleLieu(p);
+     if(!point){p.lieuCarte = '';continue}
+     const position = carteCoordonnees.exactes[point];
+     const cle = position.join(',');
      p.lieuCarte = cle;
-     if(!cle) continue;
-     if(!lieuxCarte.has(cle)) lieuxCarte.set(cle,{cle,commune:p.commune,territoire:p.territoire,position:carteCoordonnees.exactes[cle],fiches:[]});
-     lieuxCarte.get(cle).fiches.push(p);
+     if(!lieuxCarte.has(cle)) lieuxCarte.set(cle,{cle,communes:new Map(),territoire:p.territoire,position,fiches:[]});
+     const lieu = lieuxCarte.get(cle);
+     let nomCommune = p.commune.replace(/\s*\(.*\)$/,'');
+     const arr = point.match(/^(Paris|Lyon|Marseille)[^|]*\|(?:75|69|13)0?(\d\d)$/i);
+     if(arr && +arr[2] > 0) nomCommune = arr[1]+' '+(+arr[2] === 1 ? '1er' : +arr[2]+'e');
+     if(point === 'Paris|75116') nomCommune = 'Paris 16e';
+     if(![...lieu.communes.keys()].some(c=>norm(c).replace(/[^a-z]/g,'') === norm(nomCommune).replace(/[^a-z]/g,''))) lieu.communes.set(nomCommune,true);
+     lieu.fiches.push(p);
    }
+   for(const lieu of lieuxCarte.values()) lieu.commune = [...lieu.communes.keys()].join(', ');
  }
  function afficherFiltreLieu(){
    if(!lieuFiltreBloc) return;
