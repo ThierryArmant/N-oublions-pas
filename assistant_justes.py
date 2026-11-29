@@ -6,6 +6,7 @@ import re
 import socket
 import unicodedata
 from collections import Counter
+from difflib import get_close_matches
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from html import unescape
@@ -73,25 +74,42 @@ def catalogue_portraits():
 
 def bilan_depart_convois(question):
     mots = tokens(question)
-    if not (mots & {"combien", "nombre", "total"} and mots & {"train", "trains", "convoi", "convois", "transport", "transports"}):
+    if not (mots & {"combien", "nombre", "nombvre", "total"} and mots & {"train", "trains", "convoi", "convois", "transport", "transports"}):
         return []
     if not mots & {"parti", "partis", "parties", "depart", "departs", "quitte", "partaient"}:
         return []
-    lieu = mots - set("combien nombre total train trains convoi convois transport transports parti partis parties depart departs quitte partaient deportation deportations deportes recense recenses documentes carte site notre cette".split())
+    lieu = mots - set("combien nombre nombvre total vers destination direction train trains convoi convois transport transports parti partis parties depart departs quitte partaient deportation deportations deportes recense recenses documentes carte site notre cette".split())
     if not lieu:
         return []
     try:
-        trains = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))["trains"]
+        donnees = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))
+        trains = donnees["trains"]
     except (OSError, ValueError, KeyError):
         LOGGER.warning("Catalogue des trains indisponible", exc_info=True)
         return []
-    correspondances = [train for train in trains if lieu <= tokens(train["depart"])]
+    destination = bool(re.search(r"\b(pour|vers|destination|direction)\b", question, re.IGNORECASE))
+    if destination:
+        camps = donnees.get("camps", [])
+        matches = [camp for camp in camps if lieu <= tokens(camp["nom"])]
+        if not matches and len(lieu) == 1 and len(next(iter(lieu))) >= 5:
+            noms = {terme for camp in camps for terme in tokens(camp["nom"])}
+            proches = get_close_matches(next(iter(lieu)), sorted(noms), n=2, cutoff=.78)
+            if len(proches) == 1:
+                matches = [camp for camp in camps if proches[0] in tokens(camp["nom"])]
+        if len(matches) != 1:
+            return []
+        camp = matches[0]
+        correspondances = [train for train in trains if camp["id"] in train["destinations"]]
+        perimetre = "vers " + camp["nom"]
+    else:
+        correspondances = [train for train in trains if lieu <= tokens(train["depart"])]
+        perimetre = "pour ce lieu de départ"
     if not correspondances:
         return []
     correspondances.sort(key=lambda train: train["dateDepart"])
     dates = {train["dateDepart"] for train in correspondances}
     nombre = len(correspondances)
-    phrase = f"La carte de N’oublions pas ! documente {nombre} convoi{'s' if nombre != 1 else ''} pour ce lieu de départ."
+    phrase = f"La carte de N’oublions pas ! documente {nombre} convoi{'s' if nombre != 1 else ''} {perimetre}."
     if len(dates) < nombre:
         phrase += " Certains départs ont la même date. Le chiffre correspond aux fiches de la carte."
     phrase += " Le recensement est en cours et le total historique peut être plus élevé."
@@ -101,6 +119,33 @@ def bilan_depart_convois(question):
         titre = train.get("nom") or train["numero"]
         lignes.append(("", f"{jour}/{mois}/{annee} · {titre}", SITE + "trains.html#" + quote(train["id"])))
     return lignes
+
+
+def bilan_rafles(question):
+    mots = tokens(question)
+    if not mots & {"combien", "nombre", "nombvre", "total"}:
+        return []
+    lieu = any(re.fullmatch(r"(?:d)?izieu[xs]?", mot) for mot in mots)
+    rafle = bool(mots & {"rafle", "rafles"})
+    if not lieu and not rafle:
+        return []
+    try:
+        evenements = json.loads((HERE / "rafles-massacres.json").read_text(encoding="utf-8"))["evenements"]
+    except (OSError, ValueError, KeyError):
+        return []
+    url = SITE + "rafles.html"
+    if lieu and mots & {"enfant", "enfants", "deporte", "deportes", "deportees", "rafle", "rafles"}:
+        fiche = next((e for e in evenements if e["id"] == "izieu-1944"), None)
+        if fiche:
+            return [(fiche["victimes"], "Voir la fiche de la rafle d’Izieu", url + "#" + fiche["id"])]
+    if mots & {"juif", "juifs", "juive", "juives", "resistant", "resistants", "tues", "enfants", "enfant", "personnes", "victimes"}:
+        return []
+    vocabulaire = set("combien nombre nombvre total rafle rafles france documentees recensees repertoriees sur carte fiche fiches site sont ete a eu y til t il avez vous notre".split())
+    if mots - vocabulaire:
+        return []
+    nombre = sum(e["type"] in {"rafle", "represailles"} for e in evenements if e.get("sources"))
+    return [(f"La carte recense {nombre} fiches de rafles de Juifs ou de représailles. Le recensement est en cours.",
+             "Voir la carte des rafles", url)]
 
 
 def bilan_catalogue(question):
@@ -717,7 +762,7 @@ def question_de_suivi(question, historique):
 
 
 def repondre(question, question_initiale, emettre, st, setting):
-    bilan = (bilan_depart_convois(question) or bilan_catalogue(question)) if question == question_initiale else []
+    bilan = (bilan_depart_convois(question) or bilan_rafles(question) or bilan_catalogue(question)) if question == question_initiale else []
     if bilan:
         for phrase, libelle, lien in bilan:
             if phrase:
