@@ -763,7 +763,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Des personnes raflées à Bordeaux figurent sur la liste de ce transport. Internées à Drancy, elles ont été déportées avec d’autres personnes depuis Bobigny à destination d’Auschwitz-Birkenau. Le tableau de la gare de Bobigny recense 72 survivants en 1945, celui diffusé par le Mémorial de la Shoah en indique 47.",
+      "recit": "Des personnes raflées à Bordeaux figurent sur la liste de ce transport. Internées à Drancy, elles ont été déportées avec d’autres personnes depuis Bobigny à destination d’Auschwitz-Birkenau. Le tableau de la gare de Bobigny recense 72 survivants en 1945, celui diffusé par le Mémorial de la Shoah en indique 47. La Fondation pour la mémoire de la déportation compte 1 153 déportés pour ce convoi, contre 1 155 dans le tableau de Bobigny.",
       "liens": [
         "bordeaux-1944"
       ],
@@ -779,6 +779,10 @@
         {
           "titre": "United States Holocaust Memorial Museum — Liste nominative du convoi 66",
           "url": "https://www.ushmm.org/media/images/vlpnamelist/AA0467/AA0467.pdf"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 65 : le convoi du 20 janvier 1944",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_65_1.pdf"
         }
       ]
     },
