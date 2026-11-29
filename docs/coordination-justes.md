@@ -2654,3 +2654,7 @@ Les 18 récits du commit 966d49e sont en ligne et couvrent 28 fiches. Après vé
 ## Alpes-Maritimes (06) — réservé à Codex
 
 Thierry a confié les Alpes-Maritimes à Codex. Claude peut avancer sur la Drôme et la Loire selon la répartition proposée. Le Rhône reste côté Codex.
+
+## Enrichissement des données de l’index (29/11/2026)
+
+Données reprises des fiches du Comité français pour Yad Vashem (rubriques « Année de nomination » et « Localisation ») pour les seuls champs vides : 821 années de reconnaissance, 63 départements, 56 communes et 59 codes postaux. Restent sans année de reconnaissance 9 fiches. Écarts relevés entre l’index et la fiche du Comité, non modifiés : dossier 3193 (Counord André et Denise : 1985 dans l’index, 2002 sur la fiche), 14445 (Huet-Pasquier : 2024 / 2025), 7837 (Bernadette : 2009 / 1997).
