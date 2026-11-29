@@ -393,7 +393,7 @@ function construireCarte(){
   document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
   choisir(0);
 }
-fetch('rafles-massacres.json?v=20261129-internement').then(r=>r.json()).then(d=>{
+fetch('rafles-massacres.json?v=20261129-pithiviers').then(r=>r.json()).then(d=>{
   attente = d.evenements.filter(e=>!publiable(e)).length;
   d.evenements = d.evenements.filter(publiable);
   donnees = d;
