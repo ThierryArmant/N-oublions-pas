@@ -3155,6 +3155,50 @@
       ]
     },
     {
+      "id": "transport-i-171-1944",
+      "famille": "repression",
+      "numero": "Transport I.171 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-17",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 1945,
+      "survivants": 945,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne (camp de Royallieu)",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-01-17",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial recense 1 945 personnes dans ce transport de Compiègne vers Buchenwald, dont 230 de nationalité espagnole. La liste identifie 945 retours de déportation et comporte 250 situations non renseignées.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.171",
+          "url": "https://www.bddm.org/liv/details.php?id=I.171."
+        }
+      ]
+    },
+    {
       "id": "convoi-66-1944",
       "famille": "juifs",
       "numero": "Convoi n° 66",
@@ -3439,6 +3483,50 @@
       ]
     },
     {
+      "id": "transport-i-206-1944",
+      "famille": "repression",
+      "numero": "Transport I.206 (Livre-Mémorial)",
+      "nom": "Convoi des tatoués",
+      "dateDepart": "1944-04-27",
+      "dateArrivee": "1944-04-30",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1652,
+      "survivants": 798,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne (camp de Royallieu)",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-04-27",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": "1944-04-30",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le convoi arrive à Auschwitz le 30 avril. Le Livre-Mémorial recense 1 652 personnes dans sa liste nominative et estime à 1 670 l’effectif au départ. En mai, 1 561 prisonniers sont transférés à Buchenwald. Ils restent comptés dans le convoi initial.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.206",
+          "url": "https://www.bddm.org/liv/details.php?id=I.206."
+        }
+      ]
+    },
+    {
       "id": "convoi-72-1944",
       "famille": "juifs",
       "numero": "Convoi n° 72",
@@ -3607,6 +3695,54 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-240-1944",
+      "famille": "repression",
+      "numero": "Transport I.240 (Livre-Mémorial)",
+      "nom": "Train de la mort",
+      "dateDepart": "1944-07-02",
+      "dateArrivee": "1944-07-05",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 2152,
+      "survivants": 943,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne (camp de Royallieu)",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-07-02",
+          "note": "départ"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": "1944-07-05",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le train n° 7909 part de Compiègne pour Dachau avec 2 152 personnes. La Fondation pour la mémoire de la déportation indique que 519 meurent pendant le voyage. Le Livre-Mémorial recense 943 retours de déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.240",
+          "url": "https://www.bddm.org/liv/details.php?id=I.240."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Le convoi de la mort",
+          "url": "https://fondationmemoiredeportation.com/2026/07/02/2-juillet-1944-le-convoi-de-la-mort/"
         }
       ]
     },
@@ -4041,6 +4177,64 @@
         {
           "titre": "Mémorial de la Shoah — Tableau des convois",
           "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/medias/2010/expo_bourdonniere.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-264-1944",
+      "famille": "repression",
+      "numero": "Transport I.264 (Livre-Mémorial)",
+      "nom": "Convoi de Pantin",
+      "dateDepart": "1944-08-15",
+      "dateArrivee": "1944-08-21",
+      "depart": "Pantin (gare de marchandises)",
+      "destinations": [
+        "buchenwald",
+        "ravensbruck"
+      ],
+      "deportes": 2197,
+      "survivants": 838,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Pantin (gare de marchandises)",
+          "position": [
+            48.9,
+            2.4
+          ],
+          "date": "1944-08-15",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": "1944-08-21",
+          "note": "arrivée des hommes"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": "1944-08-21",
+          "note": "arrivée des femmes"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le train part de la gare de marchandises de Pantin. Près de Nanteuil-sur-Marne, les prisonniers rejoignent à pied un second train. Les hommes sont dirigés vers Buchenwald et les femmes vers Ravensbrück. La liste nominative du Livre-Mémorial recense 2 197 personnes, tandis que les Archives de Seine-et-Marne mentionnent environ 2 400 résistantes et résistants.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.264",
+          "url": "https://www.bddm.org/liv/details.php?id=I.264."
+        },
+        {
+          "titre": "Archives départementales de Seine-et-Marne — Fonds du Comité du mémorial du dernier convoi",
+          "url": "https://archives.seine-et-marne.fr/sites/archives.seine-et-marne.fr/files/media/downloads/inv_313_j_comit_memorial_deportation_vf.pdf"
         }
       ]
     }
