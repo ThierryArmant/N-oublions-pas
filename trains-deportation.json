@@ -2175,6 +2175,178 @@
       ]
     },
     {
+      "id": "convoi-40-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 40 (41)",
+      "nom": "",
+      "dateDepart": "1942-11-04",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 4,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-11-04",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 4 survivants en 1945. Le tableau associe les numéros 40 et 41 à ce même départ.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-42-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 42",
+      "nom": "",
+      "dateDepart": "1942-11-06",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 4,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-11-06",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 4 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-44-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 44",
+      "nom": "",
+      "dateDepart": "1942-11-09",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 16,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-11-09",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 16 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-43-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 43 (45)",
+      "nom": "",
+      "dateDepart": "1942-11-11",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 745,
+      "survivants": 2,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1942-11-11",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 745 déportés et 2 survivants en 1945. Le tableau associe les numéros 43 et 45 à ce même départ.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
       "id": "convoi-31000-1943",
       "famille": "repression",
       "numero": "Convoi du 24 janvier 1943",
@@ -2228,6 +2400,565 @@
         {
           "titre": "Mémorial de la Shoah — Les 230 femmes du convoi du 24 janvier 1943",
           "url": "https://www.memorialdelashoah.org/en/antenne-toulouse-mars-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-46-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 46",
+      "nom": "",
+      "dateDepart": "1943-02-09",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 22,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-02-09",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 22 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-47-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 47",
+      "nom": "",
+      "dateDepart": "1943-02-11",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 998,
+      "survivants": 14,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-02-11",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 998 déportés et 14 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-48-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 48",
+      "nom": "",
+      "dateDepart": "1943-02-13",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 17,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-02-13",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 17 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-49-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 49",
+      "nom": "",
+      "dateDepart": "1943-03-02",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 6,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-03-02",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 6 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-55-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 55",
+      "nom": "",
+      "dateDepart": "1943-06-23",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1018,
+      "survivants": 86,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-06-23",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1018 déportés et 86 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-57-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 57",
+      "nom": "",
+      "dateDepart": "1943-07-18",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 52,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-07-18",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 52 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-58-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 58",
+      "nom": "",
+      "dateDepart": "1943-07-31",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 44,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-07-31",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 44 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-59-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 59",
+      "nom": "",
+      "dateDepart": "1943-09-02",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 21,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-09-02",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 21 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-60-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 60",
+      "nom": "",
+      "dateDepart": "1943-10-07",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 35,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-10-07",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 35 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-61-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 61",
+      "nom": "",
+      "dateDepart": "1943-10-28",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 42,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-10-28",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 42 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-62-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 62",
+      "nom": "",
+      "dateDepart": "1943-11-20",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1200,
+      "survivants": 29,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-11-20",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1200 déportés et 29 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-64-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 64",
+      "nom": "",
+      "dateDepart": "1943-12-07",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1000,
+      "survivants": 50,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-12-07",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 1000 déportés et 50 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-63-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 63",
+      "nom": "",
+      "dateDepart": "1943-12-17",
+      "dateArrivee": null,
+      "depart": "Gare de Bobigny",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 850,
+      "survivants": 31,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Bobigny",
+          "position": [
+            48.9099774,
+            2.4300385
+          ],
+          "date": "1943-12-17",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées à Bobigny pour Auschwitz-Birkenau. Le tableau publié par la gare de déportation de Bobigny indique 850 déportés et 31 survivants en 1945.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
         }
       ]
     },
