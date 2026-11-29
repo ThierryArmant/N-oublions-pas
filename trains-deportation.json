@@ -342,6 +342,10 @@
         {
           "titre": "Département de la Charente — Fiche d’un déporté du convoi du 20 août 1940",
           "url": "https://explore.lacharente.fr/fileadmin/user_upload/Minisite-patrimoine/03-Explore_Patrimoine/EMRD/deportes/1940/X/XARTES_PUIGDELLERA_Francisco.pdf"
+        },
+        {
+          "titre": "Livre-Mémorial — III.1, sous-liste des arrivées du 24 août 1940 depuis Angoulême",
+          "url": "https://www.bddm.org/liv/details.php?id=III.1."
         }
       ]
     },
@@ -3750,7 +3754,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "À l’automne 1943, plus de 350 hommes, femmes et enfants considérés comme « Tsiganes » sont arrêtés dans le Nord et le Pas-de-Calais, rattachés au commandement militaire allemand de Bruxelles, et en Belgique. Regroupés à la caserne Dossin de Malines, ils forment le convoi Z (pour Zigeuner) qui part le 15 janvier 1944, attelé au même train que le 23e convoi de Juifs de Belgique. C’est le seul convoi de déportation collective de Tsiganes depuis la France. Selon l’historien Denis Peschanski, 351 personnes sont déportées, dont 160 enfants de moins de quinze ans ; la SNCB en compte 352. Arrivés à Birkenau le 17 janvier, ils ne sont pas sélectionnés à l’arrivée mais enfermés dans le camp des familles, où la mortalité est très élevée ; la moitié a disparu avant la liquidation de ce camp, le 2 août 1944. 32 survivent. Ailleurs en France, les « Nomades » ont été internés dans des camps français (Montreuil-Bellay, Saliers, Rivesaltes…) : voir la carte des rafles et lieux de persécution.",
+      "recit": "À l’automne 1943, plus de 350 hommes, femmes et enfants considérés comme « Tsiganes » sont arrêtés dans le Nord et le Pas-de-Calais, rattachés au commandement militaire allemand de Bruxelles, et en Belgique. Regroupés à la caserne Dossin de Malines, ils forment le convoi Z (pour Zigeuner) qui part le 15 janvier 1944, attelé au même train que le 23e convoi de Juifs de Belgique. Ce convoi parti de Belgique emporte notamment des personnes arrêtées en France. Les Archives départementales du Pas-de-Calais recensent 141 personnes arrêtées dans le Nord et le Pas-de-Calais ; le dossier pédagogique du Train de la mémoire de Saint-Omer en indique 157. Le périmètre expliquant cet écart reste à établir. Selon l’historien Denis Peschanski, 351 personnes sont déportées, dont 160 enfants de moins de quinze ans ; Kazerne Dossin en dénombre 352 au départ et signale un décès dans le wagon. Arrivés à Birkenau le 17 janvier, ils ne sont pas sélectionnés à l’arrivée mais enfermés dans le camp des familles, où la mortalité est très élevée ; la moitié a disparu avant la liquidation de ce camp, le 2 août 1944. 32 survivent. Ailleurs en France, les « Nomades » ont été internés dans des camps français (Montreuil-Bellay, Saliers, Rivesaltes…) : voir la carte des rafles et lieux de persécution.",
       "liens": [],
       "sources": [
         {
@@ -3772,6 +3776,18 @@
         {
           "titre": "AFMD 44 — Fiche biographique de Paul Taicon (convoi Z)",
           "url": "https://afmd44.org/wp-content/FichesBIO/pdf/TAICON_PAUL.pdf"
+        },
+        {
+          "titre": "Kazerne Dossin — Transport Z",
+          "url": "https://kazernedossin.eu/en/onderzoeksproject/transporten/"
+        },
+        {
+          "titre": "Archives départementales du Pas-de-Calais — La persécution",
+          "url": "https://www.archivespasdecalais.fr/archives/Decouvrir/Decouvrir-en-images/Expositions-virtuelles/La-deportation-dans-le-Pas-de-Calais/La-persecution-des-juifs"
+        },
+        {
+          "titre": "Train de la mémoire de Saint-Omer — Dossier pédagogique",
+          "url": "https://traindelamemoire.fr/wp-content/uploads/2014/05/EMISSION-RADIOPHONIQUE-ST-OMER.pdf"
         }
       ]
     },
