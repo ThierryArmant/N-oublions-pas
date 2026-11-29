@@ -2576,6 +2576,198 @@
       ]
     },
     {
+      "id": "convoi-50-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 50",
+      "nom": "",
+      "dateDepart": "1943-03-04",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "majdanek",
+        "sobibor"
+      ],
+      "deportes": 1003,
+      "survivants": 3,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-03-04",
+          "note": "départ"
+        },
+        {
+          "lieu": "Majdanek (Lublin)",
+          "position": [
+            51.222,
+            22.6
+          ],
+          "date": null,
+          "note": "destination mentionnée par la source"
+        },
+        {
+          "lieu": "Sobibor",
+          "position": [
+            51.447,
+            23.594
+          ],
+          "date": null,
+          "note": "destination mentionnée par la source"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget. Le tableau de Bobigny indique 1003 déportés, 3 survivants en 1945 et mentionne Maïdanek et Sobibor pour ce départ.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-51-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 51",
+      "nom": "",
+      "dateDepart": "1943-03-06",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "majdanek",
+        "sobibor"
+      ],
+      "deportes": 998,
+      "survivants": 5,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-03-06",
+          "note": "départ"
+        },
+        {
+          "lieu": "Majdanek (Lublin)",
+          "position": [
+            51.222,
+            22.6
+          ],
+          "date": null,
+          "note": "destination mentionnée par la source"
+        },
+        {
+          "lieu": "Sobibor",
+          "position": [
+            51.447,
+            23.594
+          ],
+          "date": null,
+          "note": "destination mentionnée par la source"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget. Le tableau de Bobigny indique 998 déportés, 5 survivants en 1945 et mentionne Maïdanek et Sobibor pour ce départ.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-52-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 52",
+      "nom": "",
+      "dateDepart": "1943-03-23",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "sobibor"
+      ],
+      "deportes": 994,
+      "survivants": 0,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-03-23",
+          "note": "départ"
+        },
+        {
+          "lieu": "Sobibor",
+          "position": [
+            51.447,
+            23.594
+          ],
+          "date": null,
+          "note": "destination mentionnée par la source"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget. Le tableau de Bobigny indique 994 déportés, 0 survivants en 1945 et mentionne Sobibor pour ce départ.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-53-1943",
+      "famille": "juifs",
+      "numero": "Convoi n° 53",
+      "nom": "",
+      "dateDepart": "1943-03-25",
+      "dateArrivee": null,
+      "depart": "Gare du Bourget-Drancy",
+      "destinations": [
+        "sobibor"
+      ],
+      "deportes": 1008,
+      "survivants": 5,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare du Bourget-Drancy",
+          "position": [
+            48.9308,
+            2.4265
+          ],
+          "date": "1943-03-25",
+          "note": "départ"
+        },
+        {
+          "lieu": "Sobibor",
+          "position": [
+            51.447,
+            23.594
+          ],
+          "date": null,
+          "note": "destination mentionnée par la source"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les personnes internées à Drancy sont embarquées au Bourget. Le tableau de Bobigny indique 1008 déportés, 5 survivants en 1945 et mentionne Sobibor pour ce départ.",
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
       "id": "convoi-55-1943",
       "famille": "juifs",
       "numero": "Convoi n° 55",
