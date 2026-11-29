@@ -428,7 +428,8 @@ function construire(){
   const fam=document.getElementById('familles');
   for(const [k,l] of Object.entries(donnees.familles)){const lab=el('label'),c=document.createElement('input'),i=el('i');c.type='checkbox';c.checked=true;casesFamilles[k]=c;c.onchange=()=>{c.checked?famillesActives.add(k):famillesActives.delete(k);actualiser();};i.style.background=couleurs[k];lab.append(c,i,l);fam.append(lab);}
   const utilises = new Set(donnees.trains.flatMap(t=>t.destinations||[]));
-  for(const c of donnees.camps.filter(c=>utilises.has(c.id))) filtreCamp.append(new Option(c.nom,c.id));
+  const destinations = donnees.camps.filter(c=>utilises.has(c.id)).sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
+  for(const c of destinations) filtreCamp.append(new Option(c.nom,c.id));
   filtreCamp.addEventListener('change',actualiser);
   choisirAnnee(0);
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
