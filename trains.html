@@ -120,6 +120,14 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 .navigation-galeries a{display:inline-flex;align-items:center;padding:.45rem .65rem;border:1px solid #c9b99c;border-radius:4px;background:#fff8e9;color:#152c42;font:600 .82rem/1.25 system-ui,sans-serif;text-decoration:none}
 .navigation-galeries a:hover,.navigation-galeries a[aria-current=page]{background:#152c42;color:#fff8e9}
 .navigation-galeries a:focus-visible{outline:2px solid #8e1b2c;outline-offset:2px}
+.definition-trigger,.definition-close{border:1px solid #bdb19a;border-radius:6px;padding:.4rem .65rem;background:#fffaf0;color:#152c42;font:600 .85rem system-ui;cursor:pointer}
+.definition-trigger{margin-top:.5rem}
+#types-deportation{box-sizing:border-box;position:fixed;inset:auto 16px 16px auto;margin:0;width:min(620px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:16px;border:1px solid #bdb19a;border-radius:10px;background:#fffaf0;color:#202a2e;box-shadow:0 6px 24px #0003}
+#types-deportation header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0;background:transparent;color:inherit}
+#types-deportation h2{margin:0;font-size:1.15rem}
+#types-deportation dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 0}
+#types-deportation dt{font-weight:700}#types-deportation dd{margin:4px 0 0;font-size:.9rem}
+@media(max-width:460px){#types-deportation dl{grid-template-columns:1fr;gap:10px}}
 </style></head><body>
 <header><a href="index.html#home">N’oublions pas !</a></header>
 <main>
@@ -161,6 +169,22 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 </section>
 
 <div id="bilan" hidden></div>
+<section id="types-deportation" popover aria-labelledby="titre-types-deportation">
+  <header>
+    <h2 id="titre-types-deportation">Les deux formes de déportation</h2>
+    <button class="definition-close" type="button" popovertarget="types-deportation" popovertargetaction="hide">Fermer</button>
+  </header>
+  <dl>
+    <div>
+      <dt style="color:var(--juifs)">Déportation des Juifs</dt>
+      <dd>Des hommes, des femmes et des enfants sont déportés parce qu’ils sont juifs, dans le cadre de la persécution antisémite et du génocide mis en œuvre par l’Allemagne nazie.</dd>
+    </div>
+    <div>
+      <dt style="color:var(--repression)">Déportation de répression</dt>
+      <dd>Des résistants, militants, otages et civils arrêtés lors de représailles sont déportés dans le cadre de la répression menée par les autorités d’occupation.</dd>
+    </div>
+  </dl>
+</section>
 <h2 style="margin-bottom:0">Les convois</h2>
 <p id="compteur" role="status"></p>
 <div class="fiches" id="fiches"></div>
@@ -397,6 +421,8 @@ function bilan(){
     li.append(el('span',l),ba,el('span',nb(n)+' sur '+nb(ref)+' ('+pc+' %)')); z.append(li);
   }
   z.append(el('p','La déportation des Juifs se fait par grands convois, presque tous documentés ici. La répression compte des centaines de transports, souvent petits, et des départs isolés : la carte les ajoute au fur et à mesure. Une partie du total ne figurera jamais sur la carte : '+nb(b.reich)+' départs recensés depuis le Reich et non depuis la France, et '+nb(b.nonClasses)+' dossiers sans transport identifié. Des convois mixtes peuvent aussi être classés dans une famille différente.','note'));
+  const details=el('button','Comprendre les deux formes de déportation','definition-trigger');
+  details.type='button'; details.setAttribute('popovertarget','types-deportation'); z.append(details);
   const a=el('a','Source : '+b.source.titre+' ↗'); a.href=b.source.url; a.target='_blank'; a.rel='noopener';
   const p=el('p',null,'note'); p.append(a); z.append(p); z.hidden=false;
 }
