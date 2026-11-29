@@ -601,7 +601,7 @@ def paire_documentee(results):
     return meilleurs
 
 
-def albert(question, results, key, model):
+def albert(question, results, key, model, question_initiale=None):
     recoupement = question_de_recoupement(question)
     paire = paire_documentee(results) if recoupement else None
     if recoupement and not paire:
@@ -625,7 +625,7 @@ def albert(question, results, key, model):
         "messages": [
             {"role": "system", "content": (
                 "Tu es un assistant de recherche historique de N’oublions pas !. "
-                "Réponds en français uniquement à partir des faits fournis. "
+                "Réponds d’abord à la dernière question, en français, uniquement à partir des faits fournis. Le contexte de recherche sert à résoudre les références d’une relance. Si les extraits sont hors sujet, indique que les preuves manquent et propose une précision concrète. "
                 "Cite toutes les fiches qui étayent effectivement ta réponse par leurs numéros entre crochets, par exemple [1]. "
                 "Pour un rapprochement, donne les passages pertinents, le témoin et le numéro de feuillet quand il est fourni. Distingue concordances, divergences et hypothèses. "
                 "Compare les témoins des fiches ET ceux nommés dans les sources liées. Une source liée peut réunir plusieurs auteurs : attribue chaque passage au témoin indiqué dans la page. "
@@ -644,7 +644,7 @@ def albert(question, results, key, model):
                 "Ne déduis jamais un total du nombre de notices retrouvées. "
                 "Pour un effectif, cite uniquement un chiffre explicite et son périmètre. Sans ce chiffre, indique que le total reste à établir."
             )},
-            {"role": "user", "content": json.dumps({"question": question, "notices": context}, ensure_ascii=False)}
+            {"role": "user", "content": json.dumps({"question": question_initiale or question, "contexte_de_recherche": question, "notices": context}, ensure_ascii=False)}
         ],
         "max_tokens": 500
     }).encode()
@@ -663,6 +663,114 @@ def albert(question, results, key, model):
             return {"status": "clarify", "message": "Je n’ai pas pu produire une réponse avec des références vérifiables à partir des documents retrouvés."}
         decision["citations"] = citations
     return decision
+
+
+def question_de_suivi(question, historique):
+    if not historique:
+        return question
+    debut = question.casefold()
+    if re.match(r"^(et\b|aussi\b|pourquoi\b|lesquels\b|lesquelles\b|combien parmi\b|peux-tu préciser\b|peux tu preciser\b)", debut) or bool(tokens(question) & {"il", "elle", "eux", "elles", "ce", "cette", "ces", "leur", "leurs"}):
+        return historique[-1]["recherche"] + " " + question
+    return question
+
+
+def repondre(question, question_initiale, emettre, st):
+    bilan = (bilan_depart_convois(question) or bilan_catalogue(question)) if question == question_initiale else []
+    if bilan:
+        for phrase, libelle, lien in bilan:
+            if phrase:
+                emettre("write", phrase)
+            emettre("link_button", libelle, lien)
+        return
+    cheminots = cheminots_reconnus(question) if question == question_initiale else []
+    if cheminots:
+        justes = bool(re.search(r"\bjustes?\b", question, re.IGNORECASE))
+        categorie = "Justes cheminots" if justes else "personnes identifiées comme cheminots"
+        if tokens(question) & {"combien", "nombre", "total", "effectif", "effectifs"}:
+            emettre("write", f"Au moins {len(cheminots)} {categorie} dans les fiches consultées. Le métier n’est pas renseigné dans toutes les notices.")
+        else:
+            emettre("write", f"Dans la base, voici les {categorie} dont le métier est attesté.")
+        for item in sorted(cheminots, key=lambda fiche: fiche["rubrique"] != "Témoignages"):
+            emettre("link_button", f"Ouvrir la fiche de {item['label']}", item["link"])
+        return
+    with st.spinner("Un instant, je cherche dans les archives…"):
+        results = rechercher(question)
+        if not results:
+            emettre("info", "Je ne trouve pas de fiche qui permette de répondre. Pouvez-vous préciser un nom, un lieu, une date ou un matricule ?")
+            return
+        if len(results) == 1 and results[0]["rubrique"] == "Témoignages" and re.match(
+            r"^t[ée]moignage\b", question, re.IGNORECASE
+        ):
+            item = results[0]
+            emettre("write", item["facts"])
+            emettre("link_button", f"Lire le témoignage de {item['label']}", item["link"])
+            return
+        noms = {tuple(sorted(tokens(item["label"]))) for item in results
+                if tokens(item["surname"]) == tokens(question)}
+        if len(noms) > 1:
+            emettre("info", "Plusieurs personnes portent ce nom. Pouvez-vous préciser le prénom, le lieu ou le matricule ?")
+            return
+        key = setting("ALBERT_API_KEY")
+        model = setting("ALBERT_MODEL")
+        notices_locales = results
+        references = list(enumerate(notices_locales[:4], start=1))
+        decision = None
+        if key and model:
+            try:
+                results = enrichir_sources(question, notices_locales)
+            except Exception:
+                LOGGER.exception("Mémo : échec de la consultation des liens")
+                results = notices_locales
+            try:
+                decision = albert(question, results, key, model, question_initiale)
+            except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as erreur:
+                LOGGER.warning("Mémo : Albert, %s (HTTP %s)",
+                               type(erreur).__name__, getattr(erreur, "code", "—"))
+            if decision and decision["status"] == "refuse":
+                emettre("info", "Mémo répond aux questions historiques à partir des documents de N’oublions pas !")
+                return
+        if decision and decision["status"] == "answer":
+            emettre("write", decision["message"])
+            references = [(index, item) for index, item in enumerate(results, start=1)
+                          if index in decision["citations"]]
+        else:
+            if decision and decision["status"] in {"insufficient_evidence", "clarify"}:
+                emettre("info", decision["message"])
+            else:
+                emettre("info", "La synthèse automatique est indisponible. Ces extraits sont des pistes de recherche.")
+            transcrits = [(index, item) for index, item in enumerate(notices_locales, start=1)
+                          if item.get("transcrit")]
+            references = (transcrits or references)[:6]
+            for index, item in references:
+                emettre("text", f"[{index}] {item['label']}")
+                emettre("text", extraits_pertinents(question, item, 750))
+    emettre("subheader", "Sources citées" if decision and decision["status"] == "answer" else "Pistes à vérifier")
+    for _, item in references:
+        if item["rubrique"] == "Sources liées":
+            emettre("link_button", f"Ouvrir la source liée à {item['label'].removeprefix('Page liée à ')}", item["link"])
+            continue
+        url = urlsplit(item["link"])
+        query = "&".join(filter(None, (url.query, "retour=memo")))
+        emettre("link_button", f"Ouvrir la fiche de {item['label']}", urlunsplit(url._replace(query=query)))
+    if references:
+        emettre("expander", "Dossiers consultés")
+        for index, item in references:
+            emettre("markdown", f"**[{index}] {item['label']}** · {item['place']}")
+            emettre("write", item["facts"])
+            if item["source"]:
+                emettre("markdown", f"[Consulter la source]({item['source']})")
+
+
+def afficher_echange(st, echange):
+    with st.chat_message("user"):
+        st.text(echange["question"])
+    with st.chat_message("assistant"):
+        cible = st
+        for action, args in echange["reponse"]:
+            if action == "expander":
+                cible = st.expander(*args)
+            else:
+                getattr(cible, action)(*args)
 
 
 def main():
@@ -703,22 +811,24 @@ def main():
     else:
         st.title("Mémo · N’oublions pas !")
         st.caption("Recherche dans les fiches et témoignages de N’oublions pas !")
+    historique = st.session_state.setdefault('memo_historique', [])
     panneau_question, panneau_reponse = st.columns([2, 3], gap="medium")
     with panneau_question, st.form("question", border=False, clear_on_submit=True):
         champ, bouton = st.columns([5, 1])
         with champ:
             question = st.text_input(
                 "Votre question",
-                placeholder="Poser votre question...",
+                placeholder="Préciser ou poser une autre question…" if historique else "Poser votre question…",
                 max_chars=300,
                 label_visibility="collapsed",
             )
         with bouton:
             submitted = st.form_submit_button("Rechercher", use_container_width=True)
     question = question.strip()
-    active = submitted and bool(question)
-    if active:
-        panneau_question.button("Replier la réponse")
+    active = bool(historique) or (submitted and bool(question))
+    if historique and panneau_question.button("Nouvelle conversation"):
+        historique.clear()
+        st.rerun()
     if integre:
         from streamlit.components.v1 import html
 
@@ -742,94 +852,20 @@ def main():
     if not active:
         return
     with panneau_reponse:
-        question_affichee = st.empty()
-        bilan = bilan_depart_convois(question) or bilan_catalogue(question)
-        if bilan:
-            question_affichee.text(question)
-            for phrase, libelle, lien in bilan:
-                if phrase:
-                    st.write(phrase)
-                st.link_button(libelle, lien)
-            return
-        cheminots = cheminots_reconnus(question)
-        if cheminots:
-            question_affichee.text(question)
-            justes = bool(re.search(r"\bjustes?\b", question, re.IGNORECASE))
-            categorie = "Justes cheminots" if justes else "personnes identifiées comme cheminots"
-            if tokens(question) & {"combien", "nombre", "total", "effectif", "effectifs"}:
-                st.write(f"Au moins {len(cheminots)} {categorie} dans les fiches consultées. Le métier n’est pas renseigné dans toutes les notices.")
-            else:
-                st.write(f"Dans la base, voici les {categorie} dont le métier est attesté.")
-            for item in sorted(cheminots, key=lambda fiche: fiche["rubrique"] != "Témoignages"):
-                st.link_button(f"Ouvrir la fiche de {item['label']}", item["link"])
-            return
-        with st.spinner("Un instant, je cherche dans les archives…"):
-            results = rechercher(question)
-            if not results:
-                st.info("Je ne trouve pas de fiche qui permette de répondre. Pouvez-vous préciser un nom, un lieu, une date ou un matricule ?")
-                return
-            if len(results) == 1 and results[0]["rubrique"] == "Témoignages" and re.match(
-                r"^t[ée]moignage\b", question, re.IGNORECASE
-            ):
-                item = results[0]
-                question_affichee.text(question)
-                st.write(item["facts"])
-                st.link_button(f"Lire le témoignage de {item['label']}", item["link"])
-                return
-            noms = {tuple(sorted(tokens(item["label"]))) for item in results
-                    if tokens(item["surname"]) == tokens(question)}
-            if len(noms) > 1:
-                st.info("Plusieurs personnes portent ce nom. Pouvez-vous préciser le prénom, le lieu ou le matricule ?")
-                return
-            key = setting("ALBERT_API_KEY")
-            model = setting("ALBERT_MODEL")
-            question_affichee.text(question)
-            notices_locales = results
-            references = list(enumerate(notices_locales[:4], start=1))
-            decision = None
-            if key and model:
-                try:
-                    results = enrichir_sources(question, notices_locales)
-                except Exception:
-                    LOGGER.exception("Mémo : échec de la consultation des liens")
-                    results = notices_locales
-                try:
-                    decision = albert(question, results, key, model)
-                except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as erreur:
-                    LOGGER.warning("Mémo : Albert, %s (HTTP %s)",
-                                   type(erreur).__name__, getattr(erreur, "code", "—"))
-                if decision and decision["status"] == "refuse":
-                    st.info("Mémo répond aux questions historiques à partir des documents de N’oublions pas !")
-                    return
-            if decision and decision["status"] == "answer":
-                st.write(decision["message"])
-                references = [(index, item) for index, item in enumerate(results, start=1)
-                              if index in decision["citations"]]
-            else:
-                if decision and decision["status"] == "insufficient_evidence":
-                    st.info(decision["message"])
-                else:
-                    st.info("La synthèse automatique est indisponible. Voici les extraits et les fiches retrouvés.")
-                transcrits = [(index, item) for index, item in enumerate(notices_locales, start=1)
-                              if item.get("transcrit")]
-                references = (transcrits or references)[:6]
-                for index, item in references:
-                    st.text(f"[{index}] {item['label']}")
-                    st.text(extraits_pertinents(question, item, 750))
-        st.subheader("Fiches en rapport avec la réponse")
-        for _, item in references:
-            if item["rubrique"] == "Sources liées":
-                st.link_button(f"Ouvrir la source liée à {item['label'].removeprefix('Page liée à ')}", item["link"])
-                continue
-            url = urlsplit(item["link"])
-            query = "&".join(filter(None, (url.query, "retour=memo")))
-            st.link_button(f"Ouvrir la fiche de {item['label']}", urlunsplit(url._replace(query=query)))
-        with st.expander("Dossiers consultés"):
-            for index, item in references:
-                st.markdown(f"**[{index}] {item['label']}** · {item['place']}")
-                st.write(item["facts"])
-                if item["source"]:
-                    st.markdown(f"[Consulter la source]({item['source']})")
+        for echange in historique:
+            afficher_echange(st, echange)
+        if submitted and question:
+            recherche = question_de_suivi(question, historique)
+            reponse = []
+
+            def emettre(action, *args):
+                reponse.append((action, args))
+
+            repondre(recherche, question, emettre, st)
+            echange = {"question": question, "recherche": recherche[-900:], "reponse": reponse}
+            historique.append(echange)
+            afficher_echange(st, echange)
+        st.caption("Vous pouvez préciser un nom, un lieu, une période ou demander la source dans votre prochaine question.")
 
 
 if __name__ == "__main__":
