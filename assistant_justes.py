@@ -683,7 +683,7 @@ def question_de_suivi(question, historique):
     return question
 
 
-def repondre(question, question_initiale, emettre, st):
+def repondre(question, question_initiale, emettre, st, setting):
     bilan = (bilan_depart_convois(question) or bilan_catalogue(question)) if question == question_initiale else []
     if bilan:
         for phrase, libelle, lien in bilan:
@@ -873,7 +873,7 @@ def main():
             def emettre(action, *args):
                 reponse.append((action, args))
 
-            repondre(recherche, question, emettre, st)
+            repondre(recherche, question, emettre, st, setting)
             echange = {"question": question, "recherche": recherche[-900:], "reponse": reponse}
             historique.append(echange)
             afficher_echange(st, echange)
