@@ -451,7 +451,40 @@ def notices():
         facts="Le bulletin Guerrilleros n° 137 reproduit les chiffres du Livre-Mémorial mis à jour le 24 octobre 2014 : 660 hommes et 64 femmes recensés, dont 160 évasions au total durant un transport ou en déportation, sans ventilation par sexe. L’ajout de 68 identités concerne le passage du décompte masculin de 592 à 660. Ce recensement est distinct du chiffre indiqué pour le départ par les Archives de Toulouse.",
         source=BULLETIN_EFFECTIFS, link=BULLETIN_EFFECTIFS,
     )
-    return [*entries.values(), *portraits(), *temoignages(page), *rubriques_site(page), trajet, vernet, recensement]
+    return [*entries.values(), *portraits(), *temoignages(page), *rubriques_site(page), *notices_cartes(), trajet, vernet, recensement]
+
+
+def notices_cartes():
+    for fichier, cle, page, rubrique in (
+        ("trains-deportation.json", "trains", "trains.html", "Convois de déportation"),
+        ("rafles-massacres.json", "evenements", "rafles.html", "Rafles et villages martyrs"),
+    ):
+        try:
+            donnees = json.loads((HERE / fichier).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            LOGGER.warning("Données cartographiques indisponibles : %s", fichier)
+            continue
+        camps = {camp["id"]: camp["nom"] for camp in donnees.get("camps", [])}
+        for item in donnees.get(cle, []):
+            sources = [source for source in item.get("sources", []) if source.get("url")]
+            if not sources:
+                continue
+            label = item.get("titre") or item.get("nom") or item.get("numero") or item.get("commune")
+            if not label:
+                continue
+            lieu = item.get("depart") or item.get("commune", "")
+            destinations = ", ".join(camps.get(camp, camp) for camp in item.get("destinations", []))
+            date = item.get("dateDepart") or item.get("date")
+            effectif = item.get("deportes")
+            faits = " · ".join(filter(None, (
+                f"Date : {date}" if date else "",
+                f"Destination : {destinations}" if destinations else "",
+                f"Effectif indiqué : {effectif} déportés" if effectif is not None else "",
+                item.get("victimes"), item.get("recit"),
+            )))
+            yield dict(label=label, place=lieu, facts=faits, source=sources[0]["url"],
+                       terms=rubrique, surname="", rubrique=rubrique,
+                       link=SITE + page + "#" + quote(item["id"]))
 
 
 def rechercher(question, limit=6):
