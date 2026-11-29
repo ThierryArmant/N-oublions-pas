@@ -1,5 +1,24 @@
 (() => {
   const transcriptions = {
+    'paul-brunier': [
+      `Quand Hubert Marion a été arrêté le 4 mars 1944, au quartier de la Malautière [lecture incertaine] à Sorgues, blessé par les gendarmes qui le pourchassaient, au cours duquel Wierzba Eugène fut aussi blessé, je pris la liberté de reconstituer le maquis Viala.
+
+Je travaillais à la Poste de Sorgues, PTT, où travaillait aussi Robert Establet. J’ai informé Robert Establet que le maquis Viala recrutait des partisans.
+
+Je pris contact avec les deux frères Debaisieux, ainsi que Gaston Bodoignet [lecture incertaine] et Perea Joseph, et Martigné Léon [lecture incertaine], tous demeurant à Sorgues, ainsi que Colin qui avait le restaurant au début de l’avenue Achille-Maureau à Sorgues.`,
+      `Il y avait aussi Ranzon François [lecture incertaine] et Aimé Perrin.
+
+J’ai appris en début d’après-midi le 18 août 1944 que des déportés politiques traversaient Sorgues, venant de Châteauneuf-du-Pape après avoir traversé le Rhône sur le pont de Roquemaure, à moitié démoli. Nous faisions de la distribution de tracts anti-vichyssois et anti-allemands.
+
+J’ai réuni plusieurs hommes pour aller à la gare voir si nous pouvions les aider à s’évader.
+
+Plusieurs se sont évadés et quatre déportés sont allés se réfugier chez Madame Combe Juliette, laitière, rue Marcel-Sembat à Sorgues. Elle les a fait monter à la fenière et cacher dans le grenier à foin.
+
+Un évadé a supplié Mme Combe de porter du lait à la gare, au train où se trouvait son épouse enceinte. À ce moment-là, un voisin arrivait accompagné d’un soldat allemand pour récupérer de la paille pour les wagons. Madame Combe a déclaré qu’elle n’avait pas de paille et les deux hommes s’en sont retournés bredouilles.`,
+      `Le soir, à la nuit, nous sommes allés chercher les quatre déportés et les avons menés à la montagne, dans un fenil [lecture incertaine] de M. Sournier [lecture incertaine], quartier Fange Rouge, en attendant la Libération, qui intervint sept jours après, le 25 août 44.
+
+Nous avons guidé les déportés chez Marcel Sauvan [lecture incertaine], qui avait un petit bâtiment situé sur le chemin de Fatou [lecture incertaine].`
+    ],
     'romeo-queyranne': [
       `J’étais cheminot, chef de canton au service voies et bâtiments en gare de Sorgues. J’habitais le passage à niveau de Brantes ce mois d’août 1944. Il était situé dans le milieu des voies de garage où se trouvait en formation le train des déportés politiques venant de Roquemaure à pied.
 
