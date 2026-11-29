@@ -2768,6 +2768,54 @@
       ]
     },
     {
+      "id": "transport-i-93-1943",
+      "famille": "repression",
+      "numero": "Transport I.93 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-04-16",
+      "dateArrivee": "1943-04-18",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": 994,
+      "survivants": 484,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1943-04-16",
+          "note": "départ"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": "1943-04-18",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le convoi quitte Compiègne et arrive à Mauthausen. Le Livre-Mémorial recense 994 personnes et documente 484 retours de déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.93",
+          "url": "https://www.bddm.org/liv/details.php?id=I.93."
+        },
+        {
+          "titre": "AFMD — Mémorial des déportés du Val-de-Marne",
+          "url": "https://afmd.org/delegations/content/memorial-des-deporte-e-s-du-val-de-marne-2025.html?file=files%2Fdelegations%2FDT+94%2FAFMD94_Memorial-deportes_%C3%A9dition_compl%C3%A9t%C3%A9e_2025.pdf"
+        }
+      ]
+    },
+    {
       "id": "convoi-55-1943",
       "famille": "juifs",
       "numero": "Convoi n° 55",
@@ -3565,6 +3613,116 @@
       ]
     },
     {
+      "id": "transport-i-174-1944",
+      "famille": "repression",
+      "numero": "Transport I.174 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-27",
+      "dateArrivee": null,
+      "depart": "Paris (gare de l’Est)",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 30,
+      "survivants": 11,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris (gare de l’Est)",
+          "position": [
+            48.877,
+            2.359
+          ],
+          "date": "1944-01-27",
+          "note": "départ"
+        },
+        {
+          "lieu": "Strasbourg",
+          "position": [
+            48.585,
+            7.734
+          ],
+          "date": null,
+          "note": "le wagon cellulaire est décroché"
+        },
+        {
+          "lieu": "Rothau",
+          "position": [
+            48.457,
+            7.208
+          ],
+          "date": null,
+          "note": "acheminement par la route jusqu’au camp"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "atteste",
+      "recit": "Un wagon cellulaire quitte Paris et passe par Strasbourg. À Rothau, les détenus sont transportés par la route jusqu’au camp du Struthof, en Alsace alors annexée de fait. Le Livre-Mémorial recense 30 personnes et documente 11 retours de déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.174",
+          "url": "https://www.bddm.org/liv/details.php?id=I.174."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-175-1944",
+      "famille": "repression",
+      "numero": "Transport I.175 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-31",
+      "dateArrivee": "1944-02-03",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 959,
+      "survivants": 742,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-01-31",
+          "note": "départ"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": "1944-02-03",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le convoi quitte Compiègne et arrive à Ravensbrück. Le Livre-Mémorial recense 959 personnes et documente 742 retours de déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.175",
+          "url": "https://www.bddm.org/liv/details.php?id=I.175."
+        },
+        {
+          "titre": "Musée de la Résistance en ligne — Paule Laurier",
+          "url": "https://www.museedelaresistanceenligne.org/personnedetail.php?id=6352"
+        }
+      ]
+    },
+    {
       "id": "convoi-67-1944",
       "famille": "juifs",
       "numero": "Convoi n° 67",
@@ -3781,6 +3939,54 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-199-1944",
+      "famille": "repression",
+      "numero": "Transport I.199 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-04-06",
+      "dateArrivee": "1944-04-08",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": 1490,
+      "survivants": 681,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-04-06",
+          "note": "départ"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": "1944-04-08",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le convoi quitte Compiègne et arrive à Mauthausen. Le Livre-Mémorial recense 1 490 personnes et documente 681 retours de déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.199",
+          "url": "https://www.bddm.org/liv/details.php?id=I.199."
+        },
+        {
+          "titre": "Mémorial de Mauthausen — Edmond Chambeau",
+          "url": "https://raumdernamen.mauthausen-memorial.org/?L=2&id=4&p=13941"
         }
       ]
     },
@@ -4558,7 +4764,7 @@
         }
       ],
       "trajet": "atteste",
-      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. À l’arrivée, le 28 août, il reste 536 prisonniers ; les 36 femmes sont envoyées à Ravensbrück. Plus de 250 déportés du convoi ne reviendront pas.",
+      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. À l’arrivée, le 28 août, il reste 536 prisonniers ; les 36 femmes sont envoyées à Ravensbrück. Plus de 250 déportés du convoi ne reviendront pas. Le 30 juin, les 403 derniers internés du camp du Vernet d’Ariège avaient été conduits par la route à la gare Raynal de Toulouse avant d’être déportés dans ce train.",
       "liens": [],
       "sources": [
         {
@@ -4572,6 +4778,10 @@
         {
           "titre": "Archives départementales de Vaucluse — La marche du Train fantôme",
           "url": "https://archives.vaucluse.fr/informations-transversales/toutes-les-actualites-1209/la-marche-du-train-fantome-8524/pdf"
+        },
+        {
+          "titre": "Amicale du camp du Vernet d’Ariège — fermeture du camp et transfert du 30 juin 1944",
+          "url": "https://www.campduvernet.eu/medias/files/09-a1-convoi-30-06-1944-2018-09-14.pdf"
         }
       ]
     },
