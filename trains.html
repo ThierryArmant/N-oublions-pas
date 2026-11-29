@@ -218,7 +218,7 @@ function animer(t,defiler){
     for(let j=0;j<=k;j++) placer(j);
     for(let j=k+1;j<marques.length;j++){placees.delete(j);etapes.removeLayer(marques[j]);}
     couche.setLatLngs(pts.slice(0,k+1)); train.setLatLng(pts[k]);
-    montrer(k); marques[k].openTooltip(); carte.panTo(pts[k]);
+    montrer(k); carte.setView(pts[k],Math.max(carte.getZoom(),7)); setTimeout(()=>marques[k].openTooltip(),350);
   };
   animation={couche,train,etapes,id:0}; const debut=performance.now(); let derniere=-1;
   const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
