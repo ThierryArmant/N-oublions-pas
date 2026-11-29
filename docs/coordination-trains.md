@@ -1,0 +1,88 @@
+# Les trains de la déportation au départ de France — journal de travail
+
+Ce journal coordonne le travail sur la page `trains.html`. Le lire avant toute modification ; ajouter une ligne datée à la fin de chaque session.
+
+## Objectif
+
+Une carte interactive de l’Europe de 1942-1944 (frontières simplifiées) avec tous les trains de déportation partis de France. Chaque train a une fiche : numéro, date de départ et d’arrivée, gare de départ, camp ou camps de destination, nombre de déportés et de survivants, étapes connues, sources. Un clic sur un train anime son trajet sur la carte.
+
+Deux familles de trains :
+
+- `juifs` : les convois de déportation des Juifs de France, numérotés de 1 à 79 (Drancy, Compiègne, Pithiviers, Beaune-la-Rolande, Angers, Lyon, Bordeaux…), plus les convois partis du Nord par Malines ;
+- `repression` : les transports de déportés de la répression (résistants, otages, raflés, « politiques »), numérotés dans le Livre-Mémorial de la Fondation pour la mémoire de la déportation (par exemple I.261 pour le Train fantôme).
+
+## Sources (de référence uniquement)
+
+- Mémorial de la Shoah (fiches des convois, portail de recherche) ;
+- Mémorial et musée d’Auschwitz-Birkenau (auschwitz.org) ;
+- Yad Vashem, base des transports de déportation (collections.yadvashem.org/en/deportations/…) ;
+- Fondation pour la mémoire de la déportation, Livre-Mémorial (bddm.org) ;
+- Archives Arolsen ; mémoriaux des camps (Dachau, Buchenwald, Mauthausen, Ravensbrück, Neuengamme, Natzweiler-Struthof…) ;
+- associations de mémoire des convois (Convoi 77, Mémoire Vive pour les « 45000 » et les « 31000 », Amicale du Train fantôme) ;
+- S. Klarsfeld, *Le Mémorial de la déportation des Juifs de France*.
+
+**Wikipédia n’est jamais une source** : il peut seulement donner des pistes.
+
+## Données : `trains-deportation.json`
+
+```json
+{
+  "miseAJour": "2026-11-29",
+  "familles": {"juifs": "…", "repression": "…"},
+  "camps": [ {"id": "auschwitz", "nom": "Auschwitz-Birkenau", "position": [50.036, 19.178]} ],
+  "trains": [
+    {
+      "id": "convoi-1-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 1",
+      "nom": "",                      // nom d’usage s’il existe (« Train fantôme », « convoi des 45000 »)
+      "dateDepart": "1942-03-27",
+      "dateArrivee": "1942-03-30",     // null si inconnue
+      "depart": "Drancy et Compiègne",
+      "destinations": ["auschwitz"],   // identifiants de « camps »
+      "deportes": 1112,
+      "survivants": null,              // nombre en 1945 si la source le donne, sinon null
+      "enfants": null,                 // nombre d’enfants si la source le donne
+      "etapes": [
+        {"lieu": "Compiègne", "position": [49.418, 2.826], "date": "1942-03-27", "note": "départ"},
+        {"lieu": "Auschwitz", "position": [50.036, 19.178], "date": "1942-03-30", "note": "arrivée"}
+      ],
+      "trajet": "indicatif",           // « atteste » si les étapes intermédiaires viennent d’une source, sinon « indicatif »
+      "recit": "…",                    // 3 à 6 phrases, avec nos mots, jamais copiées
+      "liens": ["notables-1941"],      // identifiants de fiches de rafles-massacres.json liées (facultatif)
+      "sources": [{"titre": "…", "url": "https://…"}]
+    }
+  ]
+}
+```
+
+- JSON indenté de **2 espaces**, accents écrits tels quels, trains triés par date de départ.
+- Positions : `[latitude, longitude]`. Une étape intermédiaire n’est ajoutée que si une source la cite ; sinon on garde seulement départ et arrivée et `"trajet": "indicatif"`.
+- Chaque chiffre vient d’une source citée. En cas d’écart entre sources, garder la source de référence et signaler l’écart dans le récit.
+
+## Répartition
+
+| | Poste A — saisie et sources | Poste B — structure, code et contrôle |
+|---|---|---|
+| Fichiers | `trains-deportation.json` : ajout et complément des trains | `trains.html`, `scripts/`, liste des `camps` dans `trains-deportation.json`, tuile et liens dans `index.html` (hors illustration) |
+| Rôle | documenter les convois un par un | carte d’Europe, animation, filtres, premiers trains, contrôle des lots, mise en ligne |
+
+Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une modification = un commit clair poussé sur `main` ; une ligne au journal. Le poste B contrôle chaque lot contre ses sources et peut corriger une erreur en la notant ici.
+
+## Tâches du poste A (dans l’ordre)
+
+- [ ] **Convois des Juifs liés aux fiches déjà en ligne** : convoi n° 66 (20 janvier 1944, Juifs de Bordeaux), convoi n° 71 (13 avril 1944, enfants d’Izieu), les convois des familles du Vél d’Hiv (juillet-septembre 1942), le convoi parti de Lille par Malines (septembre 1942). Remplir `liens` avec l’identifiant de la fiche rafle correspondante.
+- [ ] **Tous les convois de Juifs, de 1 à 79**, dans l’ordre chronologique, à partir du Mémorial de la Shoah, de Yad Vashem et du Mémorial d’Auschwitz : date, gare de départ, destination, nombre de déportés, survivants en 1945, enfants si la source le donne.
+- [ ] **Transports de la répression** d’après le Livre-Mémorial (bddm.org) : commencer par les grands transports vers Buchenwald, Dachau, Mauthausen, Neuengamme, Ravensbrück, Sachsenhausen et Natzweiler, puis compléter. Toujours citer le numéro du Livre-Mémorial (I.xxx).
+- [ ] Pour chaque train : étapes intermédiaires seulement si une source les donne (gare frontière, arrêts, transferts).
+
+## Tâches du poste B
+
+- [ ] Page `trains.html` : carte de l’Europe 1942-1944 (frontières simplifiées), camps, animation du trajet au clic, curseur des années, filtres par famille et par camp, fiches sous la carte liées aux filtres.
+- [ ] Premiers trains documentés : le Train fantôme (I.261), le convoi n° 1, le convoi des « 45000 », le convoi des « 31000 », le convoi n° 77.
+- [ ] Liens entre la page des trains, la page des rafles et la partie Train fantôme du site.
+- [ ] Contrôle de chaque lot du poste A.
+
+## Journal
+
+- 29/11/2026 — Lancement de la page des trains au départ de France. Format des données fixé ci-dessus. Le poste A peut commencer par les convois liés aux fiches déjà en ligne.

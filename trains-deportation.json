@@ -1,0 +1,154 @@
+{
+  "miseAJour": "2026-11-29",
+  "familles": {
+    "juifs": "Convois de déportation des Juifs",
+    "repression": "Transports de la répression (résistants, otages, raflés)"
+  },
+  "camps": [
+    {
+      "id": "auschwitz",
+      "nom": "Auschwitz-Birkenau",
+      "position": [
+        50.036,
+        19.178
+      ]
+    },
+    {
+      "id": "sobibor",
+      "nom": "Sobibor",
+      "position": [
+        51.447,
+        23.594
+      ]
+    },
+    {
+      "id": "majdanek",
+      "nom": "Majdanek (Lublin)",
+      "position": [
+        51.222,
+        22.6
+      ]
+    },
+    {
+      "id": "kaunas",
+      "nom": "Kaunas (IXe fort)",
+      "position": [
+        54.95,
+        23.878
+      ]
+    },
+    {
+      "id": "reval",
+      "nom": "Reval (Tallinn)",
+      "position": [
+        59.437,
+        24.745
+      ]
+    },
+    {
+      "id": "dachau",
+      "nom": "Dachau",
+      "position": [
+        48.27,
+        11.468
+      ]
+    },
+    {
+      "id": "buchenwald",
+      "nom": "Buchenwald",
+      "position": [
+        51.022,
+        11.248
+      ]
+    },
+    {
+      "id": "dora",
+      "nom": "Dora (Mittelbau)",
+      "position": [
+        51.535,
+        10.749
+      ]
+    },
+    {
+      "id": "ravensbruck",
+      "nom": "Ravensbrück",
+      "position": [
+        53.19,
+        13.169
+      ]
+    },
+    {
+      "id": "sachsenhausen",
+      "nom": "Sachsenhausen",
+      "position": [
+        52.766,
+        13.264
+      ]
+    },
+    {
+      "id": "neuengamme",
+      "nom": "Neuengamme",
+      "position": [
+        53.43,
+        10.227
+      ]
+    },
+    {
+      "id": "bergen-belsen",
+      "nom": "Bergen-Belsen",
+      "position": [
+        52.758,
+        9.907
+      ]
+    },
+    {
+      "id": "mauthausen",
+      "nom": "Mauthausen",
+      "position": [
+        48.257,
+        14.501
+      ]
+    },
+    {
+      "id": "flossenburg",
+      "nom": "Flossenbürg",
+      "position": [
+        49.735,
+        12.356
+      ]
+    },
+    {
+      "id": "gross-rosen",
+      "nom": "Gross-Rosen",
+      "position": [
+        50.995,
+        16.278
+      ]
+    },
+    {
+      "id": "stutthof",
+      "nom": "Stutthof",
+      "position": [
+        54.329,
+        19.155
+      ]
+    },
+    {
+      "id": "natzweiler",
+      "nom": "Natzweiler-Struthof",
+      "position": [
+        48.454,
+        7.254
+      ]
+    },
+    {
+      "id": "hinzert",
+      "nom": "Hinzert",
+      "position": [
+        49.698,
+        6.906
+      ]
+    }
+  ],
+  "trains": []
+}
