@@ -252,7 +252,7 @@ function rendreListe(){
     const liens = el('ul');
     for(const e of liste){
       const li = el('li');
-      const lien = el('a', e.titre+' · '+e.commune+' ('+e.departement+')');
+      const lien = el('a', (e.titre?.trim() ? e.titre.trim()+' · ' : '')+e.commune+' ('+e.departement+')');
       lien.href='#'+e.id;
       lien.addEventListener('click', event=>{
         if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
