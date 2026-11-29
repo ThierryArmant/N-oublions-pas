@@ -75,6 +75,11 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .bulle-convoi .infos-convoi{display:flex;align-items:baseline;gap:.5em}
 .convois-depart button{display:block;margin:4px 0;cursor:pointer;text-align:left}
 .legende i{display:inline-block;width:14px;height:12px;border:1px solid #555;flex:none}
+#autres{margin:10px 0 6px}#autres>summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:8px 0}
+#autres .grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:6px}
+#autres article{background:#fff;border:1px solid #d9cdb3;border-left:5px solid #6a6255;border-radius:8px;padding:10px 14px;font-size:.9rem}
+#autres h4{margin:0 0 4px;font-size:.98rem}#autres p{margin:4px 0}#autres button{margin-top:4px;padding:4px 9px;border:1px solid #8e1b2c;border-radius:5px;background:#fff;color:#8e1b2c;font:600 .82rem system-ui;cursor:pointer}
+#autres .src{font-size:.8rem;color:#6a6255}#autres .src a{color:inherit}
 #bilan{margin:22px 0 6px;padding:14px 16px;background:#fbf6ea;border:1px solid #d9cdb3;border-radius:8px}
 #bilan h3{margin:0 0 6px;font-size:1.05rem}#bilan p{margin:4px 0;font-size:.92rem}
 #bilan .ligne{display:grid;grid-template-columns:minmax(150px,230px) 1fr auto;gap:10px;align-items:center;margin:8px 0;font-size:.9rem}
@@ -181,6 +186,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 </section>
 
 <div id="bilan" hidden></div>
+<details id="autres" hidden><summary>Les autres victimes de la déportation</summary><div class="grille"></div></details>
 <section id="types-deportation" popover aria-labelledby="titre-types-deportation">
   <header>
     <h2 id="titre-types-deportation">Les deux formes de déportation</h2>
@@ -450,6 +456,18 @@ function construire(){
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
   if(cible) setTimeout(()=>{animer(cible,true);},400);
 }
+function autresVictimes(){
+  const z=document.getElementById('autres'), g=z.querySelector('.grille'), L=donnees.autresVictimes||[]; if(!L.length) return;
+  g.replaceChildren();
+  for(const v of L){
+    const a=el('article'); a.append(el('h4',v.titre),el('p',v.texte));
+    if(v.lien&&v.lien.train){const t=donnees.trains.find(x=>x.id===v.lien.train); if(t){const b=el('button','Voir le trajet : '+t.numero);b.type='button';b.onclick=()=>{document.getElementById('carte').scrollIntoView({behavior:'smooth',block:'center'});animer(t,true);};a.append(b);}}
+    if(v.lien&&v.lien.camp){const b=el('button','Voir les convois vers '+nomCamp(v.lien.camp));b.type='button';b.onclick=()=>{filtreCamp.value=v.lien.camp;actualiser();document.getElementById('carte').scrollIntoView({behavior:'smooth',block:'center'});};a.append(b);}
+    const p=el('p',null,'src'); p.append('Sources : '); (v.sources||[]).forEach((s,k)=>{if(k)p.append(' · ');const l=el('a',s.titre+' ↗');l.href=s.url;l.target='_blank';l.rel='noopener';p.append(l);}); a.append(p);
+    g.append(a);
+  }
+  z.open=window.innerWidth>=900; z.hidden=false;
+}
 function bilan(){
   const b=donnees.bilanNational, z=document.getElementById('bilan'); if(!b) return;
   const doc=f=>donnees.trains.filter(t=>!f||t.famille===f).reduce((s,t)=>s+(t.deportes||0),0);
@@ -467,9 +485,9 @@ function bilan(){
   const a=el('a','Source : '+b.source.titre+' ↗'); a.href=b.source.url; a.target='_blank'; a.rel='noopener';
   const p=el('p',null,'note'); p.append(a); z.append(p); z.hidden=false;
 }
-fetch('trains-deportation.json?v=202611291500').then(r=>r.json()).then(d=>{
+fetch('trains-deportation.json?v=202611291510').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
-  donnees=d; construire(); bilan();
+  donnees=d; construire(); bilan(); autresVictimes();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
 })();
 </script>

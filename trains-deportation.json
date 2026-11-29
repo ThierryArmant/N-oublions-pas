@@ -298,6 +298,54 @@
   ],
   "trains": [
     {
+      "id": "train-angouleme-1940",
+      "famille": "repression",
+      "numero": "Train d’Angoulême",
+      "nom": "Le premier convoi de déportés parti de France",
+      "dateDepart": "1940-08-20",
+      "dateArrivee": "1940-08-24",
+      "depart": "Angoulême (camp des Alliers)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": 430,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Angoulême",
+          "position": [
+            45.649,
+            0.156
+          ],
+          "date": "1940-08-20",
+          "note": "départ vers 15 h de réfugiés républicains espagnols, familles comprises"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": "1940-08-24",
+          "note": "arrivée dans la nuit du 23 au 24 août ; 430 hommes et garçons immatriculés, les femmes et les enfants renvoyés vers l’Espagne"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le 20 août 1940, un train emmène de la gare d’Angoulême des réfugiés républicains espagnols internés au camp des Alliers, familles comprises : 927 personnes selon un billet des Archives de la Charente (490 hommes, 437 femmes et enfants), chiffre que la Fondation pour la mémoire de la déportation juge incertain. Après quatre jours de voyage, le train arrive à Mauthausen. 430 hommes et garçons y sont immatriculés (matricules 3808 à 4237) ; 442 femmes et enfants sont renvoyés vers l’Espagne franquiste, où ils entrent par Irun le 1er septembre. C’est le premier convoi de déportés parti de France. Une stèle rappelle sa mémoire à Angoulême depuis 2008. Nombre de survivants à confirmer d’après la liste nominative du Livre-Mémorial.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 62 : le train d’Angoulême",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_62_1.pdf"
+        },
+        {
+          "titre": "Département de la Charente — Fiche d’un déporté du convoi du 20 août 1940",
+          "url": "https://explore.lacharente.fr/fileadmin/user_upload/Minisite-patrimoine/03-Explore_Patrimoine/EMRD/deportes/1940/X/XARTES_PUIGDELLERA_Francisco.pdf"
+        }
+      ]
+    },
+    {
       "id": "convoi-1-1942",
       "famille": "juifs",
       "numero": "Convoi n° 1",
@@ -6177,5 +6225,98 @@
         "url": "https://www.memorialdelashoah.org/wp-content/uploads/2026/07/nomades-kakemono-cartons.pdf"
       }
     }
-  }
+  },
+  "autresVictimes": [
+    {
+      "titre": "Les républicains espagnols",
+      "texte": "Réfugiés en France après la guerre d’Espagne, beaucoup sont faits prisonniers en 1940 comme travailleurs ou soldats, puis envoyés des stalags à Mauthausen, où ils portent le triangle bleu des apatrides. Ces départs du Reich ne figurent pas sur la carte. Le train d’Angoulême, lui, est parti de France.",
+      "lien": {
+        "train": "train-angouleme-1940"
+      },
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 62",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_62_1.pdf"
+        },
+        {
+          "titre": "Mémoire d’Auschwitz — Les « triangles bleus » à Mauthausen",
+          "url": "https://auschwitz.be/images/_expertises/2018-puttemans-triangles_bleus.pdf"
+        }
+      ]
+    },
+    {
+      "titre": "Les Tsiganes",
+      "texte": "En France, les familles dites « nomades » sont surtout internées dans des camps français. Le convoi Z, parti de Malines, déporte à Auschwitz des Tsiganes arrêtés dans le Nord–Pas-de-Calais et en Belgique.",
+      "lien": {
+        "train": "convoi-z-malines-1944"
+      },
+      "sources": [
+        {
+          "titre": "Chemins de mémoire — L’internement des Tsiganes en France, 1940-1946",
+          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/sort-juifs-tsiganes-6"
+        }
+      ]
+    },
+    {
+      "titre": "Les homosexuels",
+      "texte": "Selon les recherches de la Fondation pour la mémoire de la déportation (Arnaud Boulligny), une soixantaine de Français ont été arrêtés pour motif d’homosexualité et déportés, chiffre provisoire. La plupart viennent d’Alsace-Moselle annexée, où s’appliquait la loi allemande, notamment par le camp de Schirmeck. Il s’agit de départs individuels, pas de convois.",
+      "lien": null,
+      "sources": [
+        {
+          "titre": "Les « Oublié-e-s » de la Mémoire — Exposition « La déportation pour motif d’homosexualité en France »",
+          "url": "https://www.devoiretmemoire.org/wp-content/uploads/depliant_presentation_exposition_v2016_2mm.pdf"
+        },
+        {
+          "titre": "Mémoire des sexualités — Article du Monde citant l’étude de la FMD",
+          "url": "https://www.memoire-sexualites.org/wp-content/uploads/2023/02/Article-le-Monde-16-26-12.pdf"
+        }
+      ]
+    },
+    {
+      "titre": "Les déportés « Nuit et Brouillard » (NN)",
+      "texte": "Les décrets du 7 et du 12 décembre 1941 visent les ennemis du Reich (saboteurs, communistes, opposants, responsables de réseaux, agents parachutés), destinés à disparaître sans laisser de trace. Beaucoup partent de Paris par petits groupes vers le Struthof.",
+      "lien": {
+        "camp": "natzweiler"
+      },
+      "sources": [
+        {
+          "titre": "Chemins de mémoire — NN, déportés condamnés à disparaître",
+          "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/MC36.pdf"
+        }
+      ]
+    },
+    {
+      "titre": "Les Français arrêtés en Allemagne",
+      "texte": "Environ 8 000 travailleurs du STO et prisonniers de guerre ont été arrêtés en Allemagne pour des faits de résistance, de sabotage ou par représailles. Ils sont comptés parmi les déportés de France, mais ne sont pas partis de France : la carte ne peut pas les montrer.",
+      "lien": null,
+      "sources": [
+        {
+          "titre": "AFMD du Val-de-Marne — Mémorial des déporté(e)s, d’après le bilan de la FMD",
+          "url": "https://www.choisyleroi.fr/wp-content/uploads/2020/04/AFMD94_Memorial-deportes-94_edition-2020_M-V.pdf"
+        }
+      ]
+    },
+    {
+      "titre": "Les condamnés de droit commun",
+      "texte": "Une partie des déportés vers les prisons du Reich l’ont été après une affaire de droit commun ; dans le Nord–Pas-de-Calais, c’est le cas de près d’une déportation sur quatre vers ces prisons.",
+      "lien": null,
+      "sources": [
+        {
+          "titre": "Y. Le Maner et L. Thiery — La déportation depuis le Nord–Pas-de-Calais",
+          "url": "https://les-plats-pays.com/wp-content/uploads/2024/08/YVESL3.PDF"
+        }
+      ]
+    },
+    {
+      "titre": "Les Témoins de Jéhovah",
+      "texte": "Persécutés par le régime nazi dès 1933, ils portent dans les camps le triangle violet. Des Témoins de Jéhovah de France ont été déportés ; leur nombre reste à documenter sur cette page.",
+      "lien": null,
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 56",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/memoire_vivante56.pdf"
+        }
+      ]
+    }
+  ]
 }
