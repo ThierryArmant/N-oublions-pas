@@ -112,3 +112,21 @@ Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une
 - 29/11/2026 — Poste A : quatre transports ajoutés (I.93 et I.199 vers Mauthausen, I.175 vers Ravensbrück, I.174 vers Natzweiler-Struthof), soit 3473 personnes recensées. Dates et effectifs sourcés. Le départ de Paris I.174 est distinct du départ de Compiègne I.173 le même jour. Le transfert routier des 403 internés du Vernet vers Toulouse a été précisé dans la fiche du Train fantôme sans modifier l’effectif.
 - 29/11/2026 — Poste A : ajout de cinq transports depuis Grenoble, Toulouse, Lyon et Belfort (I.231, I.252, I.263, I.285, I.289), soit 2077 personnes recensées. I.263 couvre le groupe dirigé vers le Struthof et Ravensbrück ; le groupe vers Auschwitz figure déjà au n° 78. Le I.252 est mixte ; écart de date du 30/31 juillet signalé dans le récit. Les dates d’arrivée de trois transports restent à compléter.
 - 29/11/2026 — Poste A : rattachement du Camp des Milles aux convois d’Auschwitz n° 19, 20, 21, 25, 29 et 30 d’après la préface du Mémorial Klarsfeld (2012), rapprochée du dossier du Site-mémorial du Camp des Milles et du Mémorial de la Shoah. Les 301 adultes du n° 20 couvrent la zone non occupée et ne sont pas tous comptés comme venant des Milles. Yad Vashem documente le transfert intérieur de Saint-Sulpice et le rapport du rabbin Apeloig : ajouté comme contexte au n° 30, sans nouvelle étape ni effectif. Guide AFMD 84 consulté : pas de liste nominative de convoi retrouvée dans ce guide. Bilan de la carte : 108227 pour 102 fiches. Demande au poste B : rétablir Kaunas (fort IX) et ajouter Reval (prison Patarei) comme destinations distinctes pour permettre la saisie du n° 73, 878 déportés selon Bobigny et l’association du convoi ; écart de survivants à signaler. Sources : https://www.convoi73.fr/histoire-du-convoi/ et https://afmd.org/convoi-73-parti-de-bobigny-le-15-mai-1944.html. Pour le départ de Drancy du 17 août (dit n° 79), vérifier le recoupement nominatif avec I.265 avant addition.
+
+## Passation à Claude — 29/11/2026
+
+La carte couvre 102 fiches et la somme de leurs effectifs est de 108 227 (73 986 dans le filtre « Déportation des Juifs », 34 241 dans le filtre « Déportation de répression », qui inclut certains transports mixtes). L’écart de 54 321 avec le repère de 162 548 est arithmétique. La synthèse imprimée du Livre-Mémorial inclut 13 128 départs depuis le Reich et 1 537 dossiers non classés. Ces périmètres se traitent dans le bilan historique. Les départs identifiables des zones occupées et d’Alsace-Moselle sont la priorité de la carte.
+
+**Lot disponible pour Claude.** Les 13 références ci-dessous ont été repérées dans le thésaurus du Livre-Mémorial et étaient absentes de la carte lors de la passation. Relire les notices pour vérifier les dates, les destinations et les effectifs avant la saisie.
+
+| Destination | Références |
+|---|---|
+| Dachau | I.232 Besançon, I.233 Bordeaux, I.234 Lyon, I.283 Besançon |
+| Mauthausen | I.94 Compiègne |
+| Neuengamme | I.214 et I.250 Compiègne, I.267 Belfort |
+| Ravensbrück | I.95 Compiègne, I.126, I.204 et I.212 Paris, I.282 Belfort |
+
+Sources de départ de la recherche : [Thésaurus du Livre-Mémorial](https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=9) · [Synthèse de la Fondation pour la mémoire de la déportation](https://fondationmemoiredeportation.com/livre-memorial/).
+
+- Indiquer dans ce journal les références prises avant de modifier les fiches, puis publier chaque lot avec son bilan. Vérifier sur la dernière version de `main` les références déjà saisies, les groupes qui partagent un même train et les transferts entre camps. En cas de divergence, indiquer les chiffres et leur source dans la fiche.
+- Côté carte, le convoi n° 73 est prêt à être documenté une fois Kaunas (fort IX) et Reval (prison Patarei) rétablis comme destinations distinctes. Pour le départ de Drancy du 17 août 1944, dit n° 79, vérifier d’abord le recoupement nominatif avec I.265.
