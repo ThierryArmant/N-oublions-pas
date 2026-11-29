@@ -503,11 +503,20 @@ def rechercher(question, limit=6):
 
 def cheminots_reconnus(question):
     mots = tokens(question)
-    if concepts(mots - RECHERCHE_STOP - {"france"}) != {"cheminot"}:
+    termes = concepts(mots - RECHERCHE_STOP - {"france", "atil", "yatil", "aussi"})
+    vaucluse = bool(termes & {"vaucluse", "vauclusien", "vauclusiens", "vauclusienne", "vauclusiennes", "84"})
+    if vaucluse:
+        termes -= {"vaucluse", "vauclusien", "vauclusiens", "vauclusienne", "vauclusiennes", "84"}
+    if termes != {"cheminot"}:
         return None
 
+    justes_demandes = bool(re.search(r"\bjustes?\b", question, re.IGNORECASE))
     results = []
-    for item in rechercher(question, limit=None):
+    for item in notices():
+        if justes_demandes and not item.get("reconnu"):
+            continue
+        if vaucluse and "vaucluse" not in tokens(item["place"]):
+            continue
         if item["rubrique"] == "Témoignages":
             if "cheminot" in concepts(tokens(item["facts"].split(" · ", 1)[0])):
                 results.append(item)
@@ -682,8 +691,11 @@ def repondre(question, question_initiale, emettre, st):
                 emettre("write", phrase)
             emettre("link_button", libelle, lien)
         return
-    cheminots = cheminots_reconnus(question) if question == question_initiale else []
-    if cheminots:
+    cheminots = cheminots_reconnus(question) if question == question_initiale else None
+    if cheminots is not None:
+        if not cheminots:
+            emettre("info", "Les fiches consultées ne permettent pas d’attester ce métier pour le périmètre demandé.")
+            return
         justes = bool(re.search(r"\bjustes?\b", question, re.IGNORECASE))
         categorie = "Justes cheminots" if justes else "personnes identifiées comme cheminots"
         if tokens(question) & {"combien", "nombre", "total", "effectif", "effectifs"}:
