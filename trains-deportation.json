@@ -3656,6 +3656,58 @@
       ]
     },
     {
+      "id": "transport-i-229-1944",
+      "famille": "repression",
+      "numero": "Transport I.229 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-18",
+      "dateArrivee": "1944-06-20",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 2143,
+      "survivants": 1577,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-06-18",
+          "note": "départ"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": "1944-06-20",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le convoi quitte Compiègne le 18 juin 1944 et atteint Dachau le 20 juin. Il emmène notamment de nombreux détenus transférés de la centrale d’Eysses à Royallieu. Le Livre-Mémorial recense 2 143 hommes et documente 1 577 retours de déportation.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.229",
+          "url": "https://www.bddm.org/liv/details.php?id=I.229."
+        },
+        {
+          "titre": "AFMD Allier — Parcours de Louis Cuoq",
+          "url": "https://www.afmd-allier.com/PBCPPlayer.asp?ID=1219989"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Transport I.240, contexte des détenus d’Eysses",
+          "url": "https://www.bddm.org/liv/details.php?id=I.240."
+        }
+      ]
+    },
+    {
       "id": "convoi-76-1944",
       "famille": "juifs",
       "numero": "Convoi n° 76",
