@@ -43,6 +43,7 @@ Nouvelle tuile sur l’accueil : **« Rafles et villages martyrs »**. Elle ouvr
  "position": [45.0, 2.0], "nombre": 12, "victimes": "12 civils fusillés", "sources": [{"titre": "Source de référence", "url": "https://…"}], "annee": 1944}
 ```
 
+- Mise en forme du fichier : JSON indenté de **2 espaces**, caractères accentués écrits tels quels (pas de `\u00e9`), événements triés par date. Garder cette mise en forme évite de réécrire tout le fichier à chaque modification et les conflits entre postes.
 - Format d’un nom : `{"nom":"NOM","prenom":"Prénom","age":12,"precision":"déporté, assassiné à Auschwitz"}`. Seuls `nom` et `prenom` sont obligatoires.
 
 ## Règles
