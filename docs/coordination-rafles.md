@@ -48,10 +48,13 @@ Nouvelle tuile sur l’accueil : **« Rafles et villages martyrs »**. Elle ouvr
 
 ## Ce qui reste à faire (à mettre à jour)
 
-- [ ] Saisir les listes de noms marquées `a-saisir` ou `partiel` dans `rafles-massacres.json`, en commençant par les plus courtes.
+- [ ] Saisir les listes de noms marquées `a-saisir` ou `partiel` dans `rafles-massacres.json`, en commençant par les plus courtes : Nantes 1941 (16), Châteaubriant (27), Dun-les-Places (27), Rue Sainte-Catherine (86), Ascq (86), Tulle (99), Maillé (124).
+- [ ] Pour les rafles de Juifs, la liste se trouve dans le Mémorial de la déportation des Juifs de France (Klarsfeld) et dans la base de Yad Vashem : rechercher par convoi et lieu d’arrestation. Pour le Vél d’Hiv (13 152 personnes), reprendre la liste seulement si une source publiée la donne en entier ; sinon garder le lien.
+- [ ] Les fiches qui ne citent que Wikipédia (Argenton, Mussidan, Valréas, Buchères, vallée de la Saulx, Affiche rouge) doivent recevoir une source de référence : site de la commune, musée, Maitron des fusillés.
 - [ ] Vérifier chaque chiffre repris de Wikipédia auprès de la source qu’il cite, et corriger `sources`.
 - [ ] Ajouter des événements manquants (une ligne ici pour chaque ajout).
 
 ## Journal
 
 - 29/11/2026 — Lancement. Choix des quatre catégories (rafles de Juifs, villages martyrs, otages, représailles), page à part avec carte et curseur des années. Format des données fixé ci-dessus.
+- 29/11/2026 — Première version en ligne : `rafles.html`, 36 événements (14 rafles de Juifs, 11 massacres de civils, 8 exécutions d’otages et de prisonniers, 3 rafles de représailles), tuile sur l’accueil. Liste complète des noms pour Izieu (51 personnes, d’après Yad Vashem et S. Klarsfeld). Écarts de chiffres signalés dans les fiches (Bordeaux, Saint-Claude, Murat, Marseille).

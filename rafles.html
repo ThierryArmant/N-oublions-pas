@@ -280,7 +280,7 @@ function construireCarte(){
   document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
   choisir(0);
 }
-fetch('rafles-massacres.json?v=202611291000').then(r=>r.json()).then(d=>{
+fetch('rafles-massacres.json?v=202611291030').then(r=>r.json()).then(d=>{
   donnees = d;
   for(const [cle,lib] of Object.entries(d.categories)) filtreType.append(new Option(lib,cle));
   filtreType.addEventListener('change',rendreListe);
