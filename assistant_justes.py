@@ -121,6 +121,32 @@ def bilan_depart_convois(question):
     return lignes
 
 
+def convois_enfants_vel_dhiv(question):
+    mots = tokens(question)
+    if not ({"vel", "hiv"} <= mots and mots & {"train", "trains", "convoi", "convois"} and mots & {"enfant", "enfants"}):
+        return []
+    try:
+        trains = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))["trains"]
+    except (OSError, ValueError, KeyError):
+        return []
+    convois = sorted(
+        (t for t in trains if "vel-dhiv-1942" in t.get("liens", [])
+         and "drancy" in tokens(t["depart"]) and "auschwitz" in t["destinations"]),
+        key=lambda t: t["dateDepart"],
+    )
+    if not convois:
+        return []
+    numeros = ", ".join(t["numero"].removeprefix("Convoi n° ") for t in convois)
+    phrase = (f"La carte documente {len(convois)} convois dans cette série : n° {numeros}. "
+              "Après leur internement dans les camps du Loiret, des enfants arrêtés lors de la rafle du Vél’ d’Hiv "
+              "ont été transférés à Drancy puis déportés du Bourget-Drancy vers Auschwitz-Birkenau. "
+              "Ce relevé concerne la série passée par Drancy. Des parcours familiaux sont aussi documentés au départ du Loiret.")
+    lignes = [(phrase, "Voir la fiche de la rafle du Vél’ d’Hiv", SITE + "rafles.html#vel-dhiv-1942")]
+    for t in convois:
+        lignes.append(("", f"{t['numero']} · {t['dateDepart']}", SITE + "trains.html#" + quote(t["id"])))
+    return lignes
+
+
 def bilan_rafles(question):
     mots = tokens(question)
     if not mots & {"combien", "nombre", "nombvre", "total"}:
@@ -762,7 +788,7 @@ def question_de_suivi(question, historique):
 
 
 def repondre(question, question_initiale, emettre, st, setting):
-    bilan = (bilan_depart_convois(question) or bilan_rafles(question) or bilan_catalogue(question)) if question == question_initiale else []
+    bilan = (convois_enfants_vel_dhiv(question) or bilan_depart_convois(question) or bilan_rafles(question) or bilan_catalogue(question)) if question == question_initiale else []
     if bilan:
         for phrase, libelle, lien in bilan:
             if phrase:
