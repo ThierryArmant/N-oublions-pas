@@ -2906,6 +2906,112 @@
       ]
     },
     {
+      "id": "transport-i-94-1943",
+      "famille": "repression",
+      "numero": "Transport I.94 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-04-20",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": 997,
+      "survivants": 517,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1943-04-20",
+          "note": "départ"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Compiègne le 20 avril 1943 vers Mauthausen. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 997 personnes : 997 hommes. 517 sont rentrées de déportation, 394 y sont mortes et 27 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.94",
+          "url": "https://www.bddm.org/liv/details.php?id=I.94."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Mauthausen",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=33"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-95-1943",
+      "famille": "repression",
+      "numero": "Transport I.95 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-04-28",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "sachsenhausen",
+        "ravensbruck"
+      ],
+      "deportes": 1147,
+      "survivants": 799,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1943-04-28",
+          "note": "départ"
+        },
+        {
+          "lieu": "Sachsenhausen",
+          "position": [
+            52.766,
+            13.264
+          ],
+          "date": null,
+          "note": "destination"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Compiègne le 28 avril 1943 vers Sachsenhausen et Ravensbrück. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 1 147 personnes : 931 hommes et 216 femmes. 799 sont rentrées de déportation, 221 y sont mortes et 93 y ont disparu ; la situation des autres n’est pas connue. Le Livre-Mémorial classe ce départ parmi les transports vers Ravensbrück : les 216 femmes y sont immatriculées, tandis que la quasi-totalité des hommes (914 selon les parcours individuels) est dirigée vers Sachsenhausen. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.95",
+          "url": "https://www.bddm.org/liv/details.php?id=I.95."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Ravensbrück",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=81"
+        }
+      ]
+    },
+    {
       "id": "convoi-55-1943",
       "famille": "juifs",
       "numero": "Convoi n° 55",
@@ -3075,6 +3181,54 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-126-1943",
+      "famille": "repression",
+      "numero": "Transport I.126 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-08-29",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 143,
+      "survivants": 116,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.857,
+            2.352
+          ],
+          "date": "1943-08-29",
+          "note": "départ"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Paris le 29 août 1943 vers Ravensbrück. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 143 personnes : 143 femmes. 116 sont rentrées de déportation, 18 y sont mortes et 1 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.126",
+          "url": "https://www.bddm.org/liv/details.php?id=I.126."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Ravensbrück",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=81"
         }
       ]
     },
@@ -4135,6 +4289,54 @@
       ]
     },
     {
+      "id": "transport-i-204-1944",
+      "famille": "repression",
+      "numero": "Transport I.204 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-04-18",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 417,
+      "survivants": 334,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.857,
+            2.352
+          ],
+          "date": "1944-04-18",
+          "note": "départ"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Paris le 18 avril 1944 vers Ravensbrück. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 417 personnes : 416 femmes (et 1 personne de sexe non indiqué). 334 sont rentrées de déportation, 57 y sont mortes et 3 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.204",
+          "url": "https://www.bddm.org/liv/details.php?id=I.204."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Ravensbrück",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=81"
+        }
+      ]
+    },
+    {
       "id": "transport-i-206-1944",
       "famille": "repression",
       "numero": "Transport I.206 (Livre-Mémorial)",
@@ -4266,6 +4468,54 @@
       ]
     },
     {
+      "id": "transport-i-212-1944",
+      "famille": "repression",
+      "numero": "Transport I.212 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-05-13",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 553,
+      "survivants": 426,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.857,
+            2.352
+          ],
+          "date": "1944-05-13",
+          "note": "départ"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Paris le 13 mai 1944 vers Ravensbrück. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 553 personnes : 552 femmes (et 1 personne de sexe non indiqué). 426 sont rentrées de déportation, 93 y sont mortes et 4 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.212",
+          "url": "https://www.bddm.org/liv/details.php?id=I.212."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Ravensbrück",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=81"
+        }
+      ]
+    },
+    {
       "id": "convoi-73-1944",
       "famille": "juifs",
       "numero": "Convoi n° 73",
@@ -4371,6 +4621,54 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-214-1944",
+      "famille": "repression",
+      "numero": "Transport I.214 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-05-21",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "neuengamme"
+      ],
+      "deportes": 2004,
+      "survivants": 814,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-05-21",
+          "note": "départ"
+        },
+        {
+          "lieu": "Neuengamme",
+          "position": [
+            53.43,
+            10.227
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Compiègne le 21 mai 1944 vers Neuengamme. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 2 004 personnes : 2 004 hommes. 814 sont rentrées de déportation, 838 y sont mortes et 163 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.214",
+          "url": "https://www.bddm.org/liv/details.php?id=I.214."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Neuengamme",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=75"
         }
       ]
     },
@@ -4554,6 +4852,150 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.231",
           "url": "https://www.bddm.org/liv/details.php?id=I.231."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-232-1944",
+      "famille": "repression",
+      "numero": "Transport I.232 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-24",
+      "dateArrivee": null,
+      "depart": "Besançon",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 256,
+      "survivants": 99,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Besançon",
+          "position": [
+            47.238,
+            6.024
+          ],
+          "date": "1944-06-24",
+          "note": "départ"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Besançon le 24 juin 1944 vers Dachau. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 256 personnes : 256 hommes. 99 sont rentrées de déportation, 130 y sont mortes et 15 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.232",
+          "url": "https://www.bddm.org/liv/details.php?id=I.232."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Dachau",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=25"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-233-1944",
+      "famille": "repression",
+      "numero": "Transport I.233 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-28",
+      "dateArrivee": null,
+      "depart": "Bordeaux",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 317,
+      "survivants": 117,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Bordeaux",
+          "position": [
+            44.837,
+            -0.579
+          ],
+          "date": "1944-06-28",
+          "note": "départ"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Bordeaux le 28 juin 1944 vers Dachau. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 317 personnes : 317 hommes. 117 sont rentrées de déportation, 188 y sont mortes et 3 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.233",
+          "url": "https://www.bddm.org/liv/details.php?id=I.233."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Dachau",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=25"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-234-1944",
+      "famille": "repression",
+      "numero": "Transport I.234 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-29",
+      "dateArrivee": null,
+      "depart": "Lyon",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 720,
+      "survivants": 350,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Lyon",
+          "position": [
+            45.76,
+            4.836
+          ],
+          "date": "1944-06-29",
+          "note": "départ"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Lyon le 29 juin 1944 vers Dachau. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 720 personnes : 720 hommes. 350 sont rentrées de déportation, 284 y sont mortes et 27 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.234",
+          "url": "https://www.bddm.org/liv/details.php?id=I.234."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Dachau",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=25"
         }
       ]
     },
@@ -5030,6 +5472,54 @@
       ]
     },
     {
+      "id": "transport-i-250-1944",
+      "famille": "repression",
+      "numero": "Transport I.250 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-28",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "neuengamme"
+      ],
+      "deportes": 1652,
+      "survivants": 545,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1944-07-28",
+          "note": "départ"
+        },
+        {
+          "lieu": "Neuengamme",
+          "position": [
+            53.43,
+            10.227
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Compiègne le 28 juillet 1944 vers Neuengamme. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 1 652 personnes : 1 651 hommes (et 1 personne de sexe non indiqué). 545 sont rentrées de déportation, 951 y sont mortes et 91 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.250",
+          "url": "https://www.bddm.org/liv/details.php?id=I.250."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Neuengamme",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=75"
+        }
+      ]
+    },
+    {
       "id": "transport-i-252-1944",
       "famille": "repression",
       "numero": "Transport I.252 (Livre-Mémorial)",
@@ -5341,6 +5831,150 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.265",
           "url": "https://www.bddm.org/liv/details.php?id=I.265."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-267-1944",
+      "famille": "repression",
+      "numero": "Transport I.267 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-29",
+      "dateArrivee": null,
+      "depart": "Belfort",
+      "destinations": [
+        "neuengamme"
+      ],
+      "deportes": 722,
+      "survivants": 194,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Belfort",
+          "position": [
+            47.638,
+            6.863
+          ],
+          "date": "1944-08-29",
+          "note": "départ"
+        },
+        {
+          "lieu": "Neuengamme",
+          "position": [
+            53.43,
+            10.227
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Belfort le 29 août 1944 vers Neuengamme. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 722 personnes : 722 hommes. 194 sont rentrées de déportation, 444 y sont mortes et 59 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.267",
+          "url": "https://www.bddm.org/liv/details.php?id=I.267."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Neuengamme",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=75"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-282-1944",
+      "famille": "repression",
+      "numero": "Transport I.282 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-09-01",
+      "dateArrivee": null,
+      "depart": "Belfort",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 190,
+      "survivants": 121,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Belfort",
+          "position": [
+            47.638,
+            6.863
+          ],
+          "date": "1944-09-01",
+          "note": "départ"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Belfort le 1er septembre 1944 vers Ravensbrück. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 190 personnes : 190 femmes. 121 sont rentrées de déportation, 55 y sont mortes et 2 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.282",
+          "url": "https://www.bddm.org/liv/details.php?id=I.282."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Ravensbrück",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=81"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-283-1944",
+      "famille": "repression",
+      "numero": "Transport I.283 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-09-02",
+      "dateArrivee": null,
+      "depart": "Besançon",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 61,
+      "survivants": 16,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Besançon",
+          "position": [
+            47.238,
+            6.024
+          ],
+          "date": "1944-09-02",
+          "note": "départ"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport parti de Besançon le 2 septembre 1944 vers Dachau. Le Livre-Mémorial de la Fondation pour la mémoire de la déportation y recense 61 personnes : 61 hommes. 16 sont rentrées de déportation, 41 y sont mortes et 2 y ont disparu ; la situation des autres n’est pas connue. Trajet indicatif, date d’arrivée à compléter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.283",
+          "url": "https://www.bddm.org/liv/details.php?id=I.283."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Dachau",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=25"
         }
       ]
     },

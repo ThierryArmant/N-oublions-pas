@@ -380,7 +380,7 @@ function construire(){
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
   if(cible) setTimeout(()=>{animer(cible,true);},400);
 }
-fetch('trains-deportation.json?v=202611291345').then(r=>r.json()).then(d=>{
+fetch('trains-deportation.json?v=202611291420').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
   donnees=d; construire();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
