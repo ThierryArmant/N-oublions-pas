@@ -35,12 +35,20 @@ Nouvelle tuile sur l’accueil : **« Rafles et villages martyrs »**. Elle ouvr
 }
 ```
 
+- Champs facultatifs : `"enfants": 44` (nombre d’enfants concernés) avec `"enfantsNote": "enfants arrêtés, tous assassinés"` (arrêtés, tués, déportés ou sauvés : toujours préciser).
+- **Lieu recensé** (entrée courte, pour couvrir toute la carte sans rédiger une fiche complète) : mêmes champs, avec `"niveau": "recense"` ; `titre`, `recit`, `noms` et `etatNoms` deviennent facultatifs. Exemple :
+
+```json
+{"id": "exemple-1944-06-10", "niveau": "recense", "type": "massacre", "date": "1944-06-10", "commune": "Commune", "departement": "00",
+ "position": [45.0, 2.0], "nombre": 12, "victimes": "12 civils fusillés", "sources": [{"titre": "Source de référence", "url": "https://…"}], "annee": 1944}
+```
+
 - Format d’un nom : `{"nom":"NOM","prenom":"Prénom","age":12,"precision":"déporté, assassiné à Auschwitz"}`. Seuls `nom` et `prenom` sont obligatoires.
 
 ## Règles
 
 1. **Chaque chiffre et chaque nom vient d’une source publiée**, citée dans `sources` ou `listeNoms`. Pas de chiffre de mémoire.
-2. Priorité aux sources de référence : Mémorial de la Shoah, Yad Vashem, Chemins de mémoire (ministère des Armées), Maison d’Izieu, Centre de la mémoire d’Oradour, Maitron des fusillés, sites des communes et des musées de la Résistance. Wikipédia peut servir de point de départ, puis on remonte à la source qu’il cite.
+2. **Seules des sources de référence sont citées** : Mémorial de la Shoah, Yad Vashem, Chemins de mémoire (ministère des Armées), services de l’État (préfectures, archives départementales), Maison d’Izieu, Centre de la mémoire d’Oradour, Maitron des fusillés, AJPN, sites des communes, des musées et des mémoriaux, travaux d’historiens. **Wikipédia n’est jamais une source** : il sert seulement à repérer des pistes. Le site n’affiche aucune source Wikipédia, et un événement qui n’a que Wikipédia comme source n’apparaît pas.
 3. Quand les sources divergent, garder le chiffre de la source de référence et signaler l’écart dans `victimes` (« 124 selon la Maison du souvenir, 126 selon d’autres décomptes »).
 4. Les récits sont rédigés avec nos mots ; aucune phrase copiée.
 5. Les noms sont recopiés exactement comme dans la liste source (orthographe, accents), puis relus.
@@ -52,8 +60,8 @@ Deux postes travaillent en parallèle. Pour ne jamais se gêner, chacun ne modif
 
 | | Poste A — saisie et sources | Poste B — structure, code et contrôle |
 |---|---|---|
-| Fichiers | `rafles-massacres.json`, illustration de la tuile (image et ligne de crédit dans `index.html`) | `rafles.html`, le reste de `index.html`, `scripts/`, `justes-*.json` |
-| Rôle | saisir les noms, trouver les sources de référence, vérifier les chiffres | page, carte, filtres, liens avec les Justes, nouveaux événements, contrôle et mise en ligne |
+| Fichiers | `rafles-massacres.json` (fiches existantes et lieux recensés), illustration de la tuile (image et ligne de crédit dans `index.html`) | `rafles.html`, le reste de `index.html`, `scripts/`, `justes-*.json` ; dans `rafles-massacres.json`, uniquement l’ajout de nouvelles fiches détaillées |
+| Rôle | saisir les noms, trouver les sources de référence, vérifier les chiffres, recenser tous les lieux | page, carte, filtres, liens avec les Justes, nouvelles fiches détaillées, contrôle et mise en ligne |
 
 Le journal est commun : chaque poste y ajoute une ligne datée à la fin de chaque session.
 
@@ -66,7 +74,9 @@ Le journal est commun : chaque poste y ajoute une ligne datée à la fin de chaq
 
 ## Tâches du poste A (dans l’ordre)
 
-- [ ] **Sources de référence** pour les six fiches qui ne citent que Wikipédia : `affiche-rouge-1944`, `argenton-1944`, `mussidan-1944`, `valreas-1944`, `bucheres-1944`, `saulx-1944`. Ajouter au moins une source de référence (commune, musée, Maitron des fusillés, Chemins de mémoire) et corriger le chiffre si elle en donne un autre ; signaler l’écart dans `victimes`.
+- [x] **Sources de référence** pour les six fiches qui ne citaient que Wikipédia (fait par le poste A le 29/11/2026 ; reste à supprimer les liens Wikipédia d’Argenton et Valréas et à vérifier le décompte d’Argenton) : `affiche-rouge-1944`, `argenton-1944`, `mussidan-1944`, `valreas-1944`, `bucheres-1944`, `saulx-1944`. Ajouter une source de référence, corriger le chiffre si elle en donne un autre, puis supprimer la source Wikipédia. La fiche réapparaît d’elle-même.
+- [ ] **Recensement de tous les lieux** (carte complète) : parcourir mois par mois la liste Wikipédia des massacres allemands en France comme simple liste de pistes (https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale). Pour chaque lieu, chercher une source de référence ; si elle existe, ajouter un **lieu recensé** (`"niveau": "recense"`) avec le chiffre de cette source. Commencer par 1944, puis les autres années. Même travail pour les rafles de Juifs, à partir des lieux d’arrestation donnés par le Mémorial de la Shoah et le Mémorial de la déportation des Juifs de France (Klarsfeld). Indiquer au journal jusqu’où la liste a été traitée.
+- [ ] **Enfants** : compléter `enfants` et `enfantsNote` sur les autres fiches quand une source de référence donne le chiffre (Oradour, Buchères, Bordeaux, zone libre…). Recenser les rafles de maisons d’enfants (OSE, UGIF, colonies) avec leur source.
 - [ ] **Noms, listes courtes d’abord** : `nantes-1941` (16), `chateaubriant-1941` (27), `dun-les-places-1944` (27), `affiche-rouge-1944` (22), `sainte-catherine-1943` (86), `ascq-1944` (86), `tulle-1944` (99 pendus), `maille-1944` (124). Recopier exactement la liste publiée, la citer dans `listeNoms`, passer `etatNoms` à `complet` ou `partiel`.
 - [ ] **Rafles de Juifs** : rechercher les noms dans le Mémorial de la déportation des Juifs de France (Klarsfeld) ou la base de Yad Vashem, par convoi et lieu d’arrestation. Pour le Vél d’Hiv (13 152 personnes) et les très grandes rafles, ne reprendre la liste que si une source publiée la donne en entier ; sinon garder le lien.
 - [ ] **Illustration de la tuile d’accueil** « Rafles et villages martyrs », dans le même style que les six autres tuiles. Remplacer le `src` de l’image du lien `class="home-camps home-rafles"` dans `index.html` et mettre à jour la ligne `home-illustration-credit` (aujourd’hui : photo provisoire d’Oradour-sur-Glane, Thérèse Gaigé, CC0). Ne rien modifier d’autre dans `index.html`.
@@ -76,6 +86,7 @@ Le journal est commun : chaque poste y ajoute une ligne datée à la fin de chaq
 - [x] Page `rafles.html`, carte, curseur des années, fiches, recherche (29/11/2026).
 - [x] Script de contrôle `scripts/verifier-rafles.py` (29/11/2026).
 - [x] Liens entre les deux parties du site : fiches Vél d’Hiv, Vénissieux et Nice 1943 → Justes filtrés par réseau ; filtre réseau des Justes → fiche de la rafle (29/11/2026).
+- [x] Règle « pas de Wikipédia » appliquée par la page ; filtre et compteur des enfants ; affichage des lieux recensés en petites punaises et en liste (29/11/2026).
 - [ ] Vérifier chaque saisie du poste A contre sa source avant de la considérer comme acquise (contrôle par échantillon : au moins 10 noms par liste, et tous les chiffres).
 - [ ] Ajouter des événements manquants, après accord du responsable du projet (une ligne au journal pour chaque ajout).
 
@@ -84,4 +95,5 @@ Le journal est commun : chaque poste y ajoute une ligne datée à la fin de chaq
 - 29/11/2026 — Lancement. Choix des quatre catégories (rafles de Juifs, villages martyrs, otages, représailles), page à part avec carte et curseur des années. Format des données fixé ci-dessus.
 - 29/11/2026 — Première version en ligne : `rafles.html`, 36 événements (14 rafles de Juifs, 11 massacres de civils, 8 exécutions d’otages et de prisonniers, 3 rafles de représailles), tuile sur l’accueil. Liste complète des noms pour Izieu (51 personnes, d’après Yad Vashem et S. Klarsfeld). Écarts de chiffres signalés dans les fiches (Bordeaux, Saint-Claude, Murat, Marseille).
 - 29/11/2026 — Poste B : répartition du travail écrite ci-dessus, script `scripts/verifier-rafles.py` (0 erreur, 8 avertissements : 6 fiches à sourcer hors Wikipédia, 2 récits courts), liens rafles ↔ Justes. Le poste A peut commencer par les sources des six fiches.
-- 29/11/2026 — Codex, lot sources : ajout d’une source de référence aux six fiches initialement fondées sur Wikipédia. Valréas : 51 fusillés au mur d’après le ministère de la Culture, écart avec 53 signalé. Mussidan : périmètre des 52 otages précisé. Le décompte d’Argenton et les listes nominatives restent à vérifier. Les six illustrations d’accueil précédentes ont été rétablies à la demande de Thierry, avec les crédits repliés.
+- 29/11/2026 — Poste A, lot sources : ajout d’une source de référence aux six fiches initialement fondées sur Wikipédia. Valréas : 51 fusillés au mur d’après le ministère de la Culture, écart avec 53 signalé. Mussidan : périmètre des 52 otages précisé. Le décompte d’Argenton et les listes nominatives restent à vérifier. Les six illustrations d’accueil précédentes ont été rétablies à la demande de Thierry, avec les crédits repliés.
+- 29/11/2026 — Poste B : Wikipédia retiré de l’affichage (les six fiches, désormais sourcées par le poste A, restent publiées ; leurs liens Wikipédia ne s’affichent plus et peuvent être supprimés), champ `enfants` (6 fiches renseignées : Vél d’Hiv 4 115, Vénissieux 108, Lille 73, Izieu 44, UGIF 232, Maillé 48), format des lieux recensés, nouvelle fiche `signes-1944` (Vallon des Martyrs, source préfecture des Bouches-du-Rhône). Le poste A peut lancer le recensement des lieux.

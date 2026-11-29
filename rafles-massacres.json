@@ -1,1408 +1,1442 @@
 {
-  "miseAJour": "2026-11-29",
-  "categories": {
-    "rafle": "Rafles de Juifs",
-    "massacre": "Villages martyrs et massacres de civils",
-    "otages": "Exécutions d’otages et de prisonniers",
-    "represailles": "Rafles de représailles"
-  },
-  "evenements": [
+ "miseAJour": "2026-11-29",
+ "categories": {
+  "rafle": "Rafles de Juifs",
+  "massacre": "Villages martyrs et massacres de civils",
+  "otages": "Exécutions d’otages et de prisonniers",
+  "represailles": "Rafles de représailles"
+ },
+ "evenements": [
+  {
+   "id": "billet-vert-1941",
+   "type": "rafle",
+   "titre": "Rafle du « billet vert »",
+   "date": "1941-05-14",
+   "commune": "Paris 11e",
+   "departement": "75",
+   "position": [
+    48.859,
+    2.38
+   ],
+   "nombre": 3710,
+   "victimes": "3 710 hommes juifs étrangers arrêtés (3 747 selon d’autres décomptes) ; 1 700 internés à Pithiviers et 2 000 à Beaune-la-Rolande, puis déportés pour la plupart à Auschwitz en 1942.",
+   "recit": "Des milliers de Juifs étrangers, surtout polonais, reçoivent une convocation de couleur verte pour un simple « examen de situation ». Ceux qui se présentent, notamment au gymnase Japy, sont retenus sur place puis envoyés par train dans les camps du Loiret. C’est la première arrestation massive de Juifs en France occupée ; elle est menée par la police française.",
+   "sources": [
     {
-      "id": "billet-vert-1941",
-      "type": "rafle",
-      "titre": "Rafle du « billet vert »",
-      "date": "1941-05-14",
-      "commune": "Paris 11e",
-      "departement": "75",
-      "position": [
-        48.859,
-        2.38
-      ],
-      "nombre": 3710,
-      "victimes": "3 710 hommes juifs étrangers arrêtés (3 747 selon d’autres décomptes) ; 1 700 internés à Pithiviers et 2 000 à Beaune-la-Rolande, puis déportés pour la plupart à Auschwitz en 1942.",
-      "recit": "Des milliers de Juifs étrangers, surtout polonais, reçoivent une convocation de couleur verte pour un simple « examen de situation ». Ceux qui se présentent, notamment au gymnase Japy, sont retenus sur place puis envoyés par train dans les camps du Loiret. C’est la première arrestation massive de Juifs en France occupée ; elle est menée par la police française.",
-      "sources": [
-        {
-          "titre": "Ville de Paris — 80 ans de la rafle du billet vert",
-          "url": "https://www.paris.fr/pages/commemorations-des-80-ans-de-la-rafle-du-billet-vert-17638"
-        },
-        {
-          "titre": "Chemins de mémoire — 14 mai 1941 : la rafle du « billet vert »",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/tourisme-memoire/petites-histoires-lieux-memoire/14-mai-1941-rafle-du-billet-vert"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1941
+     "titre": "Ville de Paris — 80 ans de la rafle du billet vert",
+     "url": "https://www.paris.fr/pages/commemorations-des-80-ans-de-la-rafle-du-billet-vert-17638"
     },
     {
-      "id": "rafle-11e-1941",
-      "type": "rafle",
-      "titre": "Rafle du 11e arrondissement",
-      "date": "1941-08-20",
-      "dateFin": "1941-08-25",
-      "commune": "Paris 11e",
-      "departement": "75",
-      "position": [
-        48.861,
-        2.379
-      ],
-      "nombre": 4232,
-      "victimes": "4 232 hommes juifs, étrangers et français, arrêtés et internés au camp de Drancy, qui ouvre à cette occasion.",
-      "recit": "À l’aube du 20 août, le quartier est bouclé par la police française et la Feldgendarmerie. Les hommes juifs sont arrêtés dans la rue ou chez eux, puis conduits en autobus à Drancy. Les arrestations s’étendent les jours suivants à d’autres arrondissements de Paris.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Les grandes rafles de Juifs en France",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/sort-juifs-tsiganes-0"
-        },
-        {
-          "titre": "Mémorial de la Shoah — 20 août 1941 : rafle de Paris",
-          "url": "https://www.memorialdelashoah.org/en/20-aout-1941-rafle-de-paris.html"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1941
-    },
-    {
-      "id": "chateaubriant-1941",
-      "type": "otages",
-      "titre": "Les fusillés de Châteaubriant",
-      "date": "1941-10-22",
-      "commune": "Châteaubriant",
-      "departement": "44",
-      "position": [
-        47.72,
-        -1.391
-      ],
-      "nombre": 27,
-      "victimes": "27 internés du camp de Choisel fusillés à la carrière de la Sablière, dont Guy Môquet, 17 ans. Le même jour, 16 otages sont fusillés à Nantes et 5 au Mont-Valérien (48 au total).",
-      "recit": "Après l’assassinat du commandant allemand de Nantes, l’occupant ordonne l’exécution d’otages. Les autorités de Vichy participent au choix des noms parmi les internés, surtout communistes, du camp de Choisel. Les 27 sont fusillés en trois groupes dans l’après-midi.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Les fusillés de Châteaubriant",
-          "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/MC20.pdf"
-        },
-        {
-          "titre": "Chemins de mémoire — 1941, la politique des otages",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-5"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1941
-    },
-    {
-      "id": "nantes-1941",
-      "type": "otages",
-      "titre": "Otages fusillés à Nantes",
-      "date": "1941-10-22",
-      "commune": "Nantes (terrain du Bêle)",
-      "departement": "44",
-      "position": [
-        47.25,
-        -1.52
-      ],
-      "nombre": 16,
-      "victimes": "16 otages fusillés au terrain du Bêle.",
-      "recit": "Le même jour qu’à Châteaubriant, seize hommes détenus à Nantes sont fusillés. Ensemble, ces exécutions sont restées dans la mémoire comme celle des « 50 otages », bien que 48 aient été tués.",
-      "sources": [
-        {
-          "titre": "Nantes Métropole — L’exécution des 50 otages",
-          "url": "https://metropole.nantes.fr/actualites/agenda-culturel/execution-50-otages"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Geneawiki — Nantes, les 16 otages fusillés au terrain du Bêle (liste à vérifier)",
-        "url": "https://fr.geneawiki.com/wiki/44109_-_Nantes_-_Morts_aux_guerres"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1941
-    },
-    {
-      "id": "souge-1941",
-      "type": "otages",
-      "titre": "Otages fusillés au camp de Souge",
-      "date": "1941-10-24",
-      "commune": "Martignas-sur-Jalle (camp de Souge)",
-      "departement": "33",
-      "position": [
-        44.845,
-        -0.801
-      ],
-      "nombre": 50,
-      "victimes": "50 otages fusillés.",
-      "recit": "En représailles à l’assassinat d’un conseiller militaire allemand à Bordeaux, cinquante détenus sont fusillés au camp militaire de Souge, près de Bordeaux.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Les fusillés de Châteaubriant (chronologie)",
-          "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/MC20.pdf"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1941
-    },
-    {
-      "id": "notables-1941",
-      "type": "rafle",
-      "titre": "Rafle des notables",
-      "date": "1941-12-12",
-      "commune": "Paris 7e",
-      "departement": "75",
-      "position": [
-        48.851,
-        2.302
-      ],
-      "nombre": 743,
-      "victimes": "743 hommes juifs français arrêtés, rejoints par 300 Juifs étrangers venus de Drancy ; tous internés au camp de Compiègne-Royallieu, beaucoup déportés le 27 mars 1942 par le premier convoi.",
-      "recit": "La police militaire allemande, aidée de policiers français, arrête à leur domicile des Juifs français : avocats, médecins, commerçants, anciens combattants. Regroupés à l’École militaire, ils sont envoyés le soir même à Compiègne. L’opération est présentée comme une représaille après des attentats contre l’armée allemande.",
-      "sources": [
-        {
-          "titre": "Yad Vashem — Le convoi n° 1, France 1942",
-          "url": "https://yadvashem.org/fr/expositions/convoi-1-france-1942/intro.html"
-        },
-        {
-          "titre": "Bibliothèques numériques du ministère des Armées — notice « La rafle des notables »",
-          "url": "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/eff86f22-dfcd-4cb4-9dab-83f29e4081b8"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1941
-    },
-    {
-      "id": "mont-valerien-1941",
-      "type": "otages",
-      "titre": "Otages du 15 décembre 1941",
-      "date": "1941-12-15",
-      "commune": "Suresnes (Mont-Valérien)",
-      "departement": "92",
-      "position": [
-        48.871,
-        2.218
-      ],
-      "nombre": 69,
-      "victimes": "69 otages fusillés au Mont-Valérien ; le même jour, 13 à Caen, 9 à Châteaubriant et 4 à Fontevraud.",
-      "recit": "Après une série d’attentats, l’occupant fait fusiller des otages communistes et juifs, parmi lesquels le journaliste Gabriel Péri. Le Mont-Valérien devient le principal lieu d’exécution de résistants et d’otages en France.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1941
-    },
-    {
-      "id": "vel-dhiv-1942",
-      "type": "rafle",
-      "titre": "Rafle du Vél d’Hiv",
-      "date": "1942-07-16",
-      "dateFin": "1942-07-17",
-      "commune": "Paris 15e",
-      "departement": "75",
-      "position": [
-        48.853,
-        2.289
-      ],
-      "nombre": 13152,
-      "victimes": "13 152 personnes arrêtées (bilan au 20 juillet), dont 4 115 enfants ; 12 884 au premier bilan du 17 juillet. Presque toutes déportées à Auschwitz ; aucun des enfants n’est revenu.",
-      "recit": "Pendant deux jours, la police parisienne arrête des familles juives étrangères à leur domicile, grâce au fichier de la préfecture. Pour la première fois, femmes et enfants sont visés en masse. Les familles sont enfermées plusieurs jours au Vélodrome d’Hiver, dans des conditions terribles, puis envoyées à Drancy, Pithiviers et Beaune-la-Rolande avant leur déportation.",
-      "sources": [
-        {
-          "titre": "Vie publique — Il y a 80 ans, la rafle du Vél’ d’Hiv’",
-          "url": "https://www.vie-publique.fr/parole-dexpert/285291-il-y-80-ans-la-rafle-du-vel-dhiv-de-juillet-1942"
-        },
-        {
-          "titre": "Chemins de mémoire — La rafle du Vel’ d’Hiv",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/sort-juifs-tsiganes-1"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "mont-valerien-1942",
-      "type": "otages",
-      "titre": "Otages du 11 août 1942",
-      "date": "1942-08-11",
-      "commune": "Suresnes (Mont-Valérien)",
-      "departement": "92",
-      "position": [
-        48.873,
-        2.214
-      ],
-      "nombre": 88,
-      "victimes": "88 otages communistes fusillés.",
-      "recit": "En représailles à des attentats contre l’armée allemande à Paris, 88 otages communistes sont fusillés au Mont-Valérien.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "zone-libre-1942",
-      "type": "rafle",
-      "titre": "Grande rafle de la zone libre",
-      "date": "1942-08-26",
-      "commune": "Toute la zone libre (punaise placée à Vichy)",
-      "departement": "03",
-      "position": [
-        46.132,
-        3.425
-      ],
-      "nombre": 6500,
-      "victimes": "Environ 6 500 Juifs étrangers arrêtés le 26 août et les jours suivants (près de 6 600 selon d’autres décomptes), puis livrés aux Allemands et déportés vers Auschwitz.",
-      "recit": "Le gouvernement de Vichy s’est engagé à livrer 10 000 Juifs étrangers de la zone non occupée. Au matin du 26 août, policiers et gendarmes français les arrêtent dans des dizaines de départements, sans aucun soldat allemand. C’est un cas unique en Europe : des Juifs sont livrés depuis un territoire que l’armée allemande n’occupe pas.",
-      "sources": [
-        {
-          "titre": "Hérodote — 26 août 1942, la rafle oubliée de la zone libre",
-          "url": "https://www.herodote.net/26_aout_1942-evenement-19420826.php"
-        },
-        {
-          "titre": "Ville de Grenoble — commémoration de la rafle du 26 août 1942",
-          "url": "https://www.grenoble.fr/uploads/Presse/pse_fichier/aa/2320_919_Invitation-Commemoration-rafle-de-1942.pdf"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "venissieux-1942",
-      "type": "rafle",
-      "titre": "Camp de Vénissieux : rafle et sauvetage",
-      "date": "1942-08-26",
-      "dateFin": "1942-08-29",
-      "commune": "Vénissieux",
-      "departement": "69",
-      "position": [
-        45.701,
-        4.88
-      ],
-      "nombre": 1016,
-      "victimes": "1 016 Juifs étrangers de la région lyonnaise arrêtés et regroupés au camp de Vénissieux ; 471 sauvés, dont 108 enfants ; les autres (environ 545) déportés à Auschwitz.",
-      "recit": "Les personnes arrêtées dans dix départements de la région de Lyon sont rassemblées au camp de Vénissieux. Des membres de l’Amitié chrétienne, de l’OSE et d’autres œuvres parviennent à faire sortir des adultes et, dans la nuit du 28 au 29 août, 108 enfants dont les parents ont signé une délégation de garde. Les enfants sont ensuite cachés.",
-      "sources": [
-        {
-          "titre": "Comité français pour Yad Vashem — L’exemplarité du général de Saint-Vincent",
-          "url": "https://yadvashem-france.org/wp-content/uploads/2020/08/Lexemplarite-du-general-Pierre-Robert-de-Saint-Vincent.pdf"
-        },
-        {
-          "titre": "Lyon Capitale — Soixante-dix ans après le sauvetage des enfants de Vénissieux",
-          "url": "https://www.lyoncapitale.fr/?p=74758"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "nice-aout-1942",
-      "type": "rafle",
-      "titre": "Rafle des 26 et 27 août 1942 à Nice",
-      "date": "1942-08-26",
-      "dateFin": "1942-08-27",
-      "commune": "Nice",
-      "departement": "06",
-      "position": [
-        43.703,
-        7.253
-      ],
-      "nombre": 610,
-      "victimes": "610 Juifs étrangers arrêtés dans les Alpes-Maritimes et regroupés à la caserne Auvare ; un convoi de 560 personnes part pour Drancy le 31 août.",
-      "recit": "Dans le cadre de la rafle de la zone libre, la police et la gendarmerie françaises arrêtent les Juifs étrangers réfugiés sur la Côte d’Azur. Ils sont rassemblés à Nice, à la caserne Auvare, puis envoyés en train à Drancy.",
-      "sources": [
-        {
-          "titre": "Archives départementales des Alpes-Maritimes — exposition « De la lumière à l’ombre »",
-          "url": "https://www.pedagogie.ac-nice.fr/cnrd/wp-content/uploads/sites/34/2021/12/Expo-06-archives_de_le_lumiere_ombre.pdf"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "nord-1942",
-      "type": "rafle",
-      "titre": "Rafle du 11 septembre 1942 dans le Nord et le Pas-de-Calais",
-      "date": "1942-09-11",
-      "commune": "Lille (gare de Fives) et Lens",
-      "departement": "59",
-      "position": [
-        50.631,
-        3.075
-      ],
-      "nombre": 600,
-      "victimes": "Près de 600 Juifs arrêtés, dont environ 230 à Lens et 73 enfants ; regroupés à la gare de Lille-Fives puis déportés par Malines vers Auschwitz.",
-      "recit": "Le Nord et le Pas-de-Calais dépendent alors du commandement allemand de Bruxelles. À 4 heures du matin, la Feldgendarmerie, aidée de la police française, arrête les familles juives de Lens, du bassin minier et de Lille. À la gare de Fives, des cheminots et des infirmières parviennent à soustraire quelques enfants au convoi.",
-      "sources": [
-        {
-          "titre": "Archives du Pas-de-Calais — De la surveillance jusqu’à la persécution",
-          "url": "https://www.archivespasdecalais.fr/layout/set/print/Decouvrir/Decouvrir-en-images/Expositions-virtuelles/Identite-et-citoyennete/A-la-surveillance-jusqu-a-la-persecution"
-        },
-        {
-          "titre": "France Télévisions — « Sauvons les enfants », La ligne bleue",
-          "url": "https://www.francetvpro.fr/contenu-de-presse/37212086"
-        },
-        {
-          "titre": "Times of Israel — Lille, une plaque pour 73 enfants raflés",
-          "url": "https://fr.timesofisrael.com/lille-une-plaque-commemorative-en-memoire-de-73-enfants-rafles/"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "souge-1942",
-      "type": "otages",
-      "titre": "Otages du 21 septembre 1942",
-      "date": "1942-09-21",
-      "commune": "Martignas-sur-Jalle (camp de Souge)",
-      "departement": "33",
-      "position": [
-        44.848,
-        -0.805
-      ],
-      "nombre": 70,
-      "victimes": "70 otages fusillés à Souge ; le même jour, 46 au Mont-Valérien (116 au total).",
-      "recit": "Après de nouveaux attentats, 116 militants sont exécutés le même jour, 70 au camp de Souge et 46 au Mont-Valérien.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1942
-    },
-    {
-      "id": "marseille-1943",
-      "type": "rafle",
-      "titre": "Rafles de Marseille et destruction du Vieux-Port (opération Sultan)",
-      "date": "1943-01-22",
-      "dateFin": "1943-01-24",
-      "commune": "Marseille",
-      "departement": "13",
-      "position": [
-        43.297,
-        5.369
-      ],
-      "nombre": 1642,
-      "victimes": "Environ 6 000 arrestations et 20 000 habitants expulsés ; 1 642 déportés, dont 782 Juifs (environ 800 selon d’autres sources), envoyés à Compiègne puis vers Sobibor et Auschwitz. Reconnu comme crime contre l’humanité par la justice française.",
-      "recit": "Sur ordre de Himmler, Allemands et policiers français bouclent le quartier de l’Opéra puis les vieux quartiers au nord du Vieux-Port. Les Juifs arrêtés sont déportés ; les habitants du quartier Saint-Jean sont chassés de chez eux, puis le quartier est dynamité en février.",
-      "sources": [
-        {
-          "titre": "INA — L’opération Sultan, la rafle de Marseille de janvier 1943",
-          "url": "https://fresques.ina.fr/sudorama/fiche-media/00000000463/l-operation-sultan-la-rafle-de-marseille-de-janvier-1943.html"
-        },
-        {
-          "titre": "Justice Info — Rafles à Marseille en 1943 : la justice reconnaît des crimes contre l’humanité",
-          "url": "https://www.justiceinfo.net/fr?p=166224"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1943
-    },
-    {
-      "id": "sainte-catherine-1943",
-      "type": "rafle",
-      "titre": "Rafle de la rue Sainte-Catherine",
-      "date": "1943-02-09",
-      "commune": "Lyon 1er",
-      "departement": "69",
-      "position": [
-        45.767,
-        4.833
-      ],
-      "nombre": 86,
-      "victimes": "86 personnes arrêtées au siège de l’UGIF ; 84 transférées à Drancy, 80 déportées (Auschwitz, Sobibor, Bergen-Belsen) ; 3 survivants.",
-      "recit": "La Gestapo de Klaus Barbie tend un piège dans les locaux du 12, rue Sainte-Catherine, où des Juifs viennent chercher de l’aide. Toute personne qui se présente est arrêtée. Parmi les déportés figure Simon Badinter, père de Robert Badinter.",
-      "sources": [
-        {
-          "titre": "Ville de Lyon — Commémoration de la rafle de la rue Sainte-Catherine",
-          "url": "https://www.lyon.fr/node/784617"
-        },
-        {
-          "titre": "Mémorial de la Shoah — 9 février 1943",
-          "url": "https://www.memorialdelashoah.org/en/9-fevrier-1943-la-rafle-de-la-rue-sainte-catherine-a-lyon.html"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Plaque nominative du 12, rue Sainte-Catherine (Lyon) — liste à saisir depuis une source publiée",
-        "url": "https://www.lyonmag.com/article/21753/la-ville-de-lyon-donne-un-nom-aux-86-deportes-de-la-rue-ste-catherine"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1943
-    },
-    {
-      "id": "nice-1943",
-      "type": "rafle",
-      "titre": "Traque des Juifs à Nice après le départ des Italiens",
-      "date": "1943-09-11",
-      "dateFin": "1943-12-15",
-      "commune": "Nice",
-      "departement": "06",
-      "position": [
-        43.7,
-        7.268
-      ],
-      "nombre": 1820,
-      "victimes": "1 820 personnes envoyées de Nice à Drancy en 28 convois entre le 11 septembre et le 15 décembre 1943 ; les départs continuent jusqu’à l’été 1944.",
-      "recit": "Après la capitulation italienne, l’armée allemande occupe la Côte d’Azur. Un commando SS dirigé par Alois Brunner traque les Juifs réfugiés dans la région : contrôles dans les rues, dans les hôtels, sur dénonciation. Des réseaux de sauvetage, comme le réseau Marcel, cachent alors des centaines d’enfants.",
-      "sources": [
-        {
-          "titre": "INA — Les enfants juifs cachés de Nice",
-          "url": "https://fresques.ina.fr/sudorama/fiche-media/00000000473/les-enfants-juifs-caches-de-nice.html"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1943
-    },
-    {
-      "id": "clermont-1943",
-      "type": "represailles",
-      "titre": "Rafle de l’Université de Strasbourg repliée à Clermont-Ferrand",
-      "date": "1943-11-25",
-      "commune": "Clermont-Ferrand",
-      "departement": "63",
-      "position": [
-        45.787,
-        3.113
-      ],
-      "nombre": 130,
-      "victimes": "Environ 500 étudiants et enseignants arrêtés ; 130 déportés ; le professeur Paul Collomp est abattu.",
-      "recit": "Repliée à Clermont-Ferrand depuis 1939, l’Université de Strasbourg est un foyer de résistance. La Gestapo et l’armée encerclent les bâtiments universitaires et arrêtent étudiants et professeurs ; résistants, Juifs et étrangers sont déportés.",
-      "sources": [
-        {
-          "titre": "Université de Strasbourg — Commémoration de la rafle du 25 novembre 1943",
-          "url": "https://www.unistra.fr/fileadmin/news/fichiers/DP_Commemoration_du_25_novembre_1943.pdf"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1943
-    },
-    {
-      "id": "bordeaux-1944",
-      "type": "rafle",
-      "titre": "Rafle des Juifs de Bordeaux",
-      "date": "1944-01-10",
-      "dateFin": "1944-01-11",
-      "commune": "Bordeaux",
-      "departement": "33",
-      "position": [
-        44.837,
-        -0.574
-      ],
-      "nombre": 317,
-      "victimes": "317 personnes arrêtées selon Yad Vashem et enfermées dans la grande synagogue ; 365 noms ont été lus lors de la commémoration à la synagogue. Déportées pour la plupart par le convoi n° 66 du 20 janvier 1944.",
-      "recit": "Dans la nuit, la police française arrête des familles juives françaises de la Gironde. Elles sont enfermées dans la grande synagogue de Bordeaux, puis transférées à Drancy. Cette rafle marque un tournant : la police française arrête désormais aussi des Juifs français.",
-      "sources": [
-        {
-          "titre": "Yad Vashem — Transport du 12 janvier 1944 depuis Bordeaux",
-          "url": "https://collections.yadvashem.org/en/deportations/5092637"
-        },
-        {
-          "titre": "Jguideeurope — Bordeaux",
-          "url": "https://jguideeurope.org/en/region/france/the-southwest/bordeaux"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
-        "url": "https://stevemorse.org/france/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "affiche-rouge-1944",
-      "type": "otages",
-      "titre": "Les fusillés de l’« Affiche rouge »",
-      "date": "1944-02-21",
-      "commune": "Suresnes (Mont-Valérien)",
-      "departement": "92",
-      "position": [
-        48.869,
-        2.221
-      ],
-      "nombre": 22,
-      "victimes": "22 résistants des FTP-MOI fusillés ; Olga Bancic est décapitée plus tard en Allemagne.",
-      "recit": "Les membres du groupe de Missak Manouchian, en majorité étrangers, sont jugés par un tribunal allemand et fusillés au Mont-Valérien. La propagande placarde une affiche rouge pour les présenter comme des criminels étrangers ; l’affiche devient au contraire un symbole de la Résistance.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — L’exécution du 21 février 1944 au fort du Mont-Valérien",
-          "url": "https://www.cheminsdememoire.gouv.fr/fr/lexecution-du-21-fevrier-1944-au-fort-du-mont-valerien"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": {
-        "titre": "Chemins de mémoire — Liste des fusillés du 21 février 1944",
-        "url": "https://www.cheminsdememoire.gouv.fr/fr/lexecution-du-21-fevrier-1944-au-fort-du-mont-valerien"
-      },
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "ascq-1944",
-      "type": "massacre",
-      "titre": "Massacre d’Ascq",
-      "date": "1944-04-01",
-      "dateFin": "1944-04-02",
-      "commune": "Ascq (Villeneuve-d’Ascq)",
-      "departement": "59",
-      "position": [
-        50.622,
-        3.163
-      ],
-      "nombre": 86,
-      "victimes": "86 hommes de 15 à 74 ans tués.",
-      "recit": "Dans la nuit des Rameaux, un sabotage fait dérailler un train de la division SS Hitlerjugend près de la gare d’Ascq, sans faire de victime. Les SS arrachent les hommes de leurs maisons et les abattent près de la voie ferrée. La ville nouvelle créée en 1970 porte le nom de Villeneuve-d’Ascq en leur mémoire.",
-      "sources": [
-        {
-          "titre": "Villeneuve-d’Ascq — 80e anniversaire du massacre d’Ascq",
-          "url": "https://www.villeneuvedascq.fr/sites/default/files/2024-02/80e_anniversaire_massacre_ascq-brochure_16_pages_A4-Ok.pdf"
-        },
-        {
-          "titre": "Mémorial Ascq 1944",
-          "url": "https://www.villeneuvedascq.fr/sites/default/files/2024-03/Pr%C3%A9sentation%20du%20M%C3%A9morial%20Ascq%201944.pdf"
-        }
-      ],
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "izieu-1944",
-      "type": "rafle",
-      "titre": "Rafle des enfants d’Izieu",
-      "date": "1944-04-06",
-      "commune": "Izieu",
-      "departement": "01",
-      "position": [
-        45.656,
-        5.639
-      ],
-      "nombre": 51,
-      "victimes": "44 enfants de 4 à 17 ans et 7 adultes arrêtés. Tous sont assassinés sauf une éducatrice, Laja (Léa) Feldblum, seule survivante : la plupart à Auschwitz, tandis que Miron Zlatin et deux adolescents sont fusillés à Reval (Tallinn). Léon Reifman parvient à s’échapper.",
-      "recit": "La colonie d’Izieu, ouverte en 1943 par Sabine et Miron Zlatin avec l’aide de l’OSE, accueille des enfants juifs dans l’Ain, alors en zone italienne. Le 6 avril 1944, pendant les vacances de Pâques, la Gestapo de Lyon, sur ordre de Klaus Barbie, arrête les enfants et leurs éducateurs. Ils passent par la prison de Montluc et Drancy avant leur déportation. Barbie est condamné en 1987 pour crime contre l’humanité, notamment pour cette rafle.",
-      "sources": [
-        {
-          "titre": "Yad Vashem — Les 44 enfants juifs d’Izieu (liste d’après S. Klarsfeld)",
-          "url": "https://wwv.yadvashem.org/yv/en/exhibitions/childrens-homes/izieu/arrested-and-deported.asp"
-        },
-        {
-          "titre": "Maison d’Izieu — commémoration du 6 avril 1944",
-          "url": "https://www.memorializieu.eu/wp-content/uploads/programme-a5-6avril2022.pdf"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Yad Vashem, d’après Serge Klarsfeld, Les Enfants d’Izieu (1985)",
-        "url": "https://wwv.yadvashem.org/yv/en/exhibitions/childrens-homes/izieu/arrested-and-deported.asp"
-      },
-      "noms": [
-        {
-          "nom": "ADELSHEIMER",
-          "prenom": "Sami",
-          "age": 5,
-          "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
-        },
-        {
-          "nom": "AMENT",
-          "prenom": "Hans",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "ARONOWICZ",
-          "prenom": "Nina",
-          "age": 11,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "BALSAM",
-          "prenom": "Jean-Paul",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "BALSAM",
-          "prenom": "Max-Marcel",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "BENASSAYAG",
-          "prenom": "Elie",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BENASSAYAG",
-          "prenom": "Esther",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BENASSAYAG",
-          "prenom": "Jacob",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BENGUIGUI",
-          "prenom": "Jacques",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BENGUIGUI",
-          "prenom": "Jean-Claude",
-          "age": 5,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BENGUIGUI",
-          "prenom": "Richard",
-          "age": 7,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BENTITOU",
-          "prenom": "Barouk-Raoul",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en Algérie"
-        },
-        {
-          "nom": "BULKA",
-          "prenom": "Albert",
-          "age": 4,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "BULKA",
-          "prenom": "Majer",
-          "age": 13,
-          "precision": "enfant, déporté et assassiné · né(e) en Pologne"
-        },
-        {
-          "nom": "FRIEDLER",
-          "prenom": "Lucienne",
-          "age": 5,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "GAMIEL",
-          "prenom": "Egon",
-          "age": 9,
-          "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
-        },
-        {
-          "nom": "GERENSTEIN",
-          "prenom": "Liliane",
-          "age": 11,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "GERENSTEIN",
-          "prenom": "Maurice",
-          "age": 13,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "GOLDBERG",
-          "prenom": "Henri-Chaim",
-          "age": 13,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "GOLDBERG",
-          "prenom": "Joseph",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "HALAUNBRENNER",
-          "prenom": "Claudine",
-          "age": 5,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "HALAUNBRENNER",
-          "prenom": "Mina",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "HALPERN",
-          "prenom": "Georges",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "HIRSCH",
-          "prenom": "Arnold",
-          "age": 17,
-          "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
-        },
-        {
-          "nom": "KARGEMAN",
-          "prenom": "Isidore",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "KROCHMAL",
-          "prenom": "Liane",
-          "age": 6,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "KROCHMAL",
-          "prenom": "Renate",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "LEINER",
-          "prenom": "Max",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "LEVAN-REIFMAN",
-          "prenom": "Claude",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "LOEBMANN",
-          "prenom": "Fritz",
-          "age": 15,
-          "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
-        },
-        {
-          "nom": "LUZGART",
-          "prenom": "Alice-Jacqueline",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "MERMELSTEIN",
-          "prenom": "Marcel",
-          "age": 7,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "MERMELSTEIN",
-          "prenom": "Paula",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "REIS",
-          "prenom": "Theodor-Théo",
-          "age": 16,
-          "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
-        },
-        {
-          "nom": "SADOWSKI",
-          "prenom": "Gilles",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "SPIEGEL",
-          "prenom": "Martha",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "SPIEGEL",
-          "prenom": "Senta",
-          "age": 9,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "SPRINGER",
-          "prenom": "Sigmund",
-          "age": 8,
-          "precision": "enfant, déporté et assassiné · né(e) en Autriche"
-        },
-        {
-          "nom": "SZULKLAPER",
-          "prenom": "Sarah",
-          "age": 11,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "TETELBAUM",
-          "prenom": "Herman",
-          "age": 10,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "TETELBAUM",
-          "prenom": "Max",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "WELTNER",
-          "prenom": "Charles",
-          "age": 9,
-          "precision": "enfant, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "WERTHEIMER",
-          "prenom": "Otto",
-          "age": 12,
-          "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
-        },
-        {
-          "nom": "ZUCKERBERG",
-          "prenom": "Emil",
-          "age": 5,
-          "precision": "enfant, déporté et assassiné · né(e) en Belgique"
-        },
-        {
-          "nom": "FEIGER",
-          "prenom": "Lucie",
-          "age": 49,
-          "precision": "adulte, déporté et assassiné · né(e) en France"
-        },
-        {
-          "nom": "FRIEDLER",
-          "prenom": "Mina",
-          "age": 32,
-          "precision": "adulte, déporté et assassiné · né(e) en Pologne"
-        },
-        {
-          "nom": "LEVAN-REIFMAN",
-          "prenom": "Sarah",
-          "age": 36,
-          "precision": "adulte, déporté et assassiné · né(e) en Roumanie"
-        },
-        {
-          "nom": "REIFMAN",
-          "prenom": "Eva",
-          "age": 61,
-          "precision": "adulte, déporté et assassiné · né(e) en Roumanie"
-        },
-        {
-          "nom": "REIFMAN",
-          "prenom": "Moïse",
-          "age": 63,
-          "precision": "adulte, déporté et assassiné · né(e) en Roumanie"
-        },
-        {
-          "nom": "ZLATIN",
-          "prenom": "Miron",
-          "age": 39,
-          "precision": "adulte, déporté et assassiné · né(e) en Russie"
-        },
-        {
-          "nom": "FELDBLUM",
-          "prenom": "Laja",
-          "age": 26,
-          "precision": "adulte, seule survivante d’Auschwitz · née en Pologne"
-        }
-      ],
-      "etatNoms": "complet",
-      "dateFin": null,
-      "annee": 1944
-    },
-    {
-      "id": "saint-claude-1944",
-      "type": "represailles",
-      "titre": "Grande rafle de Saint-Claude",
-      "date": "1944-04-09",
-      "commune": "Saint-Claude",
-      "departement": "39",
-      "position": [
-        46.41,
-        5.88
-      ],
-      "nombre": 302,
-      "victimes": "Environ 1 500 hommes rassemblés, 302 déportés ; 186 meurent en déportation selon le Mémorial de Montluc, 162 selon l’office de tourisme du Jura.",
-      "recit": "Le jour de Pâques, en représailles aux actions des maquis du Haut-Jura, Klaus Barbie fait rassembler les hommes de la ville sur la place du Pré. Plus de trois cents sont déportés, dont le maire. Sur la place, 302 pavés de bronze rappellent leurs matricules.",
-      "sources": [
-        {
-          "titre": "Mémorial de la prison de Montluc — les frères Durandot",
-          "url": "https://www.memorial-montluc.fr/fileadmin/user_upload/memorial_national_prison_montluc/Parcours_biographiques/DURANDOT_Les_freres.pdf"
-        },
-        {
-          "titre": "Jura tourisme — Place du 9 avril 1944",
-          "url": "https://geotrek-cd39-aggregator.makina-corpus.net/api/fr/touristiccontents/2071/place-du-9-avril-1944.pdf"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "tulle-1944",
-      "type": "massacre",
-      "titre": "Les pendus de Tulle",
-      "date": "1944-06-09",
-      "commune": "Tulle",
-      "departement": "19",
-      "position": [
-        45.269,
-        1.766
-      ],
-      "nombre": 99,
-      "victimes": "99 hommes de 16 à 60 ans pendus ; 149 déportés à Dachau, dont 101 ne reviennent pas.",
-      "recit": "Après l’attaque de la garnison allemande par les FTP les 7 et 8 juin, la division SS Das Reich reprend Tulle. Tous les hommes sont rassemblés ; 99 sont pendus aux balcons et aux réverbères du quartier de Souilhac, sous les yeux de la population. Le lendemain, la même division massacre Oradour-sur-Glane.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Tulle, ville martyre",
-          "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/Fiche_Tulle_2014.PDF"
-        },
-        {
-          "titre": "Chemins de mémoire — L’attaque de Tulle, 7 et 8 juin 1944",
-          "url": "https://www.cheminsdememoire.gouv.fr/en/attack-tulle-7-and-8-june-1944"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "argenton-1944",
-      "type": "massacre",
-      "titre": "Massacre d’Argenton-sur-Creuse",
-      "date": "1944-06-09",
-      "dateFin": "1944-06-10",
-      "commune": "Argenton-sur-Creuse",
-      "departement": "36",
-      "position": [
-        46.575,
-        1.494
-      ],
-      "nombre": 67,
-      "victimes": "56 habitants et FFI tués le 9 juin, puis 11 hommes fusillés le lendemain. Décompte à confirmer par une source nominative.",
-      "recit": "Au lendemain du débarquement, des résistants passent à l’action à Argenton. Une unité de la division SS Das Reich entre dans la ville et tire sur les habitants rencontrés dans les rues et les maisons ; des otages sont fusillés le jour suivant.",
-      "sources": [
-        {
-          "titre": "Dépositions et rapport du commissaire Pierre Maurel, publiés par le Cercle d’histoire d’Argenton",
-          "url": "https://cercledhistoiredargenton.e-monsite.com/medias/files/9-juin-depositions-et-rapport-p.maurel.pdf"
-        },
-        {
-          "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
-          "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
-        }
-      ],
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "oradour-1944",
-      "type": "massacre",
-      "titre": "Massacre d’Oradour-sur-Glane",
-      "date": "1944-06-10",
-      "commune": "Oradour-sur-Glane",
-      "departement": "87",
-      "position": [
-        45.938,
-        1.02
-      ],
-      "nombre": 643,
-      "victimes": "643 victimes, hommes, femmes et enfants (dont 247 enfants selon les décomptes usuels) ; le village est incendié.",
-      "recit": "Une compagnie de la division SS Das Reich encercle le village et rassemble ses habitants sur le champ de foire. Les hommes sont mitraillés dans des granges ; les femmes et les enfants sont enfermés dans l’église, qui est incendiée. C’est le plus grand massacre de civils commis par l’armée allemande en France. Les ruines sont conservées en l’état.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Le massacre du village d’Oradour-sur-Glane",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-3"
-        },
-        {
-          "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
-          "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Oradour.info — liste alphabétique des victimes (à recouper avec le Centre de la mémoire)",
-        "url": "https://oradour.info/appendix/victimsnameslist.htm"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "mussidan-1944",
-      "type": "massacre",
-      "titre": "Massacre de Mussidan",
-      "date": "1944-06-11",
-      "commune": "Mussidan",
-      "departement": "24",
-      "position": [
-        45.03,
-        0.364
-      ],
-      "nombre": 52,
-      "victimes": "52 otages pris pour cible lors de l’exécution. Quatre échappent d’abord à la mort et deux d’entre eux succombent ensuite à leurs blessures, selon le Centre départemental de la mémoire.",
-      "recit": "Après des combats entre maquisards et troupes allemandes, celles-ci rassemblent les hommes de la ville. Une cinquantaine sont exécutés en représailles.",
-      "sources": [
-        {
-          "titre": "Centre départemental de la mémoire de la Dordogne — Un 11 juin 1944 à Mussidan",
-          "url": "https://cdm24.fr/un-11-juin-1944-a-mussidan/"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "valreas-1944",
-      "type": "massacre",
-      "titre": "Fusillés de Valréas",
-      "date": "1944-06-12",
-      "commune": "Valréas",
-      "departement": "84",
-      "position": [
-        44.379,
-        4.997
-      ],
-      "nombre": 51,
-      "victimes": "51 otages fusillés au mur, selon la notice patrimoniale du ministère de la Culture. Le décompte de 53 signalé dans la liste initiale reste à rapprocher d’une liste nominative.",
-      "recit": "Dans l’enclave des Papes, les troupes allemandes reprennent la ville tenue par les maquis depuis le débarquement. Des résistants et des habitants arrêtés sont fusillés.",
-      "sources": [
-        {
-          "titre": "Ministère de la Culture — Valréas, Mur des fusillés",
-          "url": "https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/politique-et-actions-culturelles/architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/le-label-architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/label-acr-vaucluse/valreas/valreas-mur-des-fusilles"
-        },
-        {
-          "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
-          "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "murat-1944",
-      "type": "represailles",
-      "titre": "Rafles de Murat",
-      "date": "1944-06-24",
-      "commune": "Murat",
-      "departement": "15",
-      "position": [
-        45.124,
-        2.85
-      ],
-      "nombre": 115,
-      "victimes": "115 hommes déportés à Neuengamme lors de la rafle du 24 juin, dont 73 meurent (les décomptes varient de 103 à 120 déportés et de 73 à 80 morts) ; 25 otages fusillés le 14 juin à Soubizergues.",
-      "recit": "Après une embuscade de la Résistance contre des policiers allemands le 12 juin, les troupes allemandes reviennent à Murat le 24 juin. Elles détruisent des maisons et arrêtent les hommes de 16 à 50 ans, qui sont déportés par Compiègne vers Neuengamme.",
-      "sources": [
-        {
-          "titre": "Info.fr — Murat rend hommage aux 25 fusillés et 115 déportés",
-          "url": "https://info.fr/murat-hommage-officiel-25-fusilles-115-deportes-rafles/"
-        },
-        {
-          "titre": "Église protestante unie du Cantal — présentation de B. F. Eisele",
-          "url": "https://cantal.epudf.org/wp-content/uploads/sites/141/2025/12/Britta-Frieder-EISELE-Presentation-photos-18.05.2025.pdf"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "dun-les-places-1944",
-      "type": "massacre",
-      "titre": "Massacre de Dun-les-Places",
-      "date": "1944-06-26",
-      "dateFin": "1944-06-28",
-      "commune": "Dun-les-Places",
-      "departement": "58",
-      "position": [
-        47.287,
-        4.017
-      ],
-      "nombre": 27,
-      "victimes": "27 hommes tués ; le village est pillé et incendié.",
-      "recit": "Après une embuscade du maquis Bernard et de parachutistes britanniques, environ 3 000 soldats allemands occupent le village du Morvan pendant trois jours. Les hommes sont arrêtés sous prétexte d’un contrôle et abattus, dont le curé.",
-      "sources": [
-        {
-          "titre": "Musée de la Résistance en Morvan — Les villages martyrs",
-          "url": "https://www.museeresistancemorvan.fr/fr/th%C3%A8mes/les-villages-martyrs"
-        },
-        {
-          "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
-        }
-      ],
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "ugif-1944",
-      "type": "rafle",
-      "titre": "Rafle des maisons d’enfants de l’UGIF",
-      "date": "1944-07-21",
-      "dateFin": "1944-07-25",
-      "commune": "Paris et sa banlieue",
-      "departement": "75",
-      "position": [
-        48.885,
-        2.36
-      ],
-      "nombre": 232,
-      "victimes": "Environ 250 enfants arrêtés dans les centres de l’UGIF ; 232 sont déportés à Auschwitz par le convoi n° 77 du 31 juillet 1944, avec une cinquantaine d’éducateurs.",
-      "recit": "Quelques semaines avant la libération de Paris, Alois Brunner fait arrêter les enfants des maisons de l’Union générale des israélites de France, où ils étaient officiellement recensés. Les enfants sont conduits à Drancy, puis déportés par le dernier grand convoi parti de France pour Auschwitz.",
-      "sources": [
-        {
-          "titre": "Serge Klarsfeld, French Children of the Holocaust (extrait en ligne)",
-          "url": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/T0414.shtml"
-        },
-        {
-          "titre": "Convoi 77 — histoire et composition du convoi",
-          "url": "https://en.convoi77.org/history-and-make-up-of-the-convoy/"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Convoi 77 — biographies des déportés",
-        "url": "https://en.convoi77.org/"
-      },
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "vassieux-1944",
-      "type": "massacre",
-      "titre": "Vassieux-en-Vercors",
-      "date": "1944-07-21",
-      "dateFin": "1944-07-23",
-      "commune": "Vassieux-en-Vercors",
-      "departement": "26",
-      "position": [
-        44.879,
-        5.373
-      ],
-      "nombre": 72,
-      "victimes": "72 habitants massacrés et le village détruit ; sur l’ensemble du Vercors, plus de 600 résistants et 201 civils tués.",
-      "recit": "Le 21 juillet, des planeurs allemands se posent autour du village, au cœur du maquis du Vercors. Combattants et habitants, qui croient voir arriver les Alliés, sont surpris. Pendant trois jours, les commandos tuent et incendient. Le village est fait Compagnon de la Libération en 1945.",
-      "sources": [
-        {
-          "titre": "Ordre de la Libération — Vassieux-en-Vercors",
-          "url": "https://www.ordredelaliberation.fr/en/node/32"
-        },
-        {
-          "titre": "Chemins de mémoire — Le Vercors",
-          "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-05/DPMA_2021_Vercors_web.pdf"
-        }
-      ],
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "saint-genis-laval-1944",
-      "type": "otages",
-      "titre": "Massacre du fort de Côte-Lorette",
-      "date": "1944-08-20",
-      "commune": "Saint-Genis-Laval",
-      "departement": "69",
-      "position": [
-        45.692,
-        4.793
-      ],
-      "nombre": 120,
-      "victimes": "Environ 120 détenus de la prison de Montluc tués.",
-      "recit": "Quelques jours avant de quitter Lyon, la police allemande vide la prison de Montluc. Les prisonniers, résistants et Juifs, sont conduits au fort de Côte-Lorette et abattus dans la maison du garde, qui est ensuite incendiée. Le cardinal Gerlier proteste publiquement.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Mémorial de la prison de Montluc",
-          "url": "https://www.cheminsdememoire.gouv.fr/en/memorial-montluc-prison"
-        },
-        {
-          "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
-          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "bucheres-1944",
-      "type": "massacre",
-      "titre": "Massacre de Buchères",
-      "date": "1944-08-24",
-      "commune": "Buchères",
-      "departement": "10",
-      "position": [
-        48.237,
-        4.114
-      ],
-      "nombre": 68,
-      "victimes": "68 personnes tuées le 24 août 1944, selon la notice du monument des martyrs dans le rapport communal.",
-      "recit": "Des SS entrent dans le village, au sud de Troyes, en pleine retraite allemande. Ils tuent les habitants qu’ils trouvent et mettent le feu aux maisons.",
-      "sources": [
-        {
-          "titre": "Commune de Buchères — Rapport de présentation du plan local d’urbanisme, notice du monument des martyrs",
-          "url": "https://data.geopf.fr/annexes/gpu/documents/DU_10067/e8004e1201a5c5801102171de87b0104/10067_rapport_20251218.pdf"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "maille-1944",
-      "type": "massacre",
-      "titre": "Massacre de Maillé",
-      "date": "1944-08-25",
-      "commune": "Maillé",
-      "departement": "37",
-      "position": [
-        47.052,
-        0.588
-      ],
-      "nombre": 124,
-      "victimes": "124 habitants tués, de 3 mois à 89 ans, dont 48 enfants ; 52 maisons sur 60 incendiées.",
-      "recit": "Le jour où Paris se libère, des soldats allemands encerclent ce village de Touraine, près d’une voie ferrée sabotée. Ils tuent les habitants maison par maison, puis incendient et bombardent le village. Longtemps oublié, le massacre est reconnu nationalement en 2008 avec l’ouverture de la Maison du Souvenir.",
-      "sources": [
-        {
-          "titre": "Chemins de mémoire — Villages martyrs : Maillé",
-          "url": "https://www.cheminsdememoire.gouv.fr/en/remembering-martyr-villages-maille"
-        },
-        {
-          "titre": "Maison du Souvenir de Maillé",
-          "url": "https://maisondusouvenir.fr/en"
-        }
-      ],
-      "listeNoms": {
-        "titre": "Monument du cimetière de Maillé et Maison du Souvenir (liste à saisir)",
-        "url": "https://maisondusouvenir.fr/en"
-      },
-      "dateFin": null,
-      "noms": [],
-      "etatNoms": "a-saisir",
-      "annee": 1944
-    },
-    {
-      "id": "saulx-1944",
-      "type": "massacre",
-      "titre": "Massacres de la vallée de la Saulx",
-      "date": "1944-08-29",
-      "commune": "Robert-Espagne (et Couvonges, Beurey-sur-Saulx, Mognéville)",
-      "departement": "55",
-      "position": [
-        48.729,
-        5.025
-      ],
-      "nombre": 86,
-      "victimes": "86 habitants tués dans quatre villages, selon la préfecture de la Meuse. Des maisons sont incendiées.",
-      "recit": "En retraite, une division blindée allemande traverse la vallée de la Saulx. Dans quatre villages, les hommes sont rassemblés et abattus, et des maisons sont incendiées.",
-      "sources": [
-        {
-          "titre": "Préfecture de la Meuse — Commémoration des massacres de la vallée de la Saulx",
-          "url": "https://www.meuse.gouv.fr/Actualites/Commemoration-du-75e-anniversaire-des-massacres-de-la-vallee-de-la-Saulx"
-        }
-      ],
-      "dateFin": null,
-      "noms": [],
-      "listeNoms": null,
-      "etatNoms": "a-saisir",
-      "annee": 1944
+     "titre": "Chemins de mémoire — 14 mai 1941 : la rafle du « billet vert »",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/tourisme-memoire/petites-histoires-lieux-memoire/14-mai-1941-rafle-du-billet-vert"
     }
-  ]
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "rafle-11e-1941",
+   "type": "rafle",
+   "titre": "Rafle du 11e arrondissement",
+   "date": "1941-08-20",
+   "dateFin": "1941-08-25",
+   "commune": "Paris 11e",
+   "departement": "75",
+   "position": [
+    48.861,
+    2.379
+   ],
+   "nombre": 4232,
+   "victimes": "4 232 hommes juifs, étrangers et français, arrêtés et internés au camp de Drancy, qui ouvre à cette occasion.",
+   "recit": "À l’aube du 20 août, le quartier est bouclé par la police française et la Feldgendarmerie. Les hommes juifs sont arrêtés dans la rue ou chez eux, puis conduits en autobus à Drancy. Les arrestations s’étendent les jours suivants à d’autres arrondissements de Paris.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Les grandes rafles de Juifs en France",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/sort-juifs-tsiganes-0"
+    },
+    {
+     "titre": "Mémorial de la Shoah — 20 août 1941 : rafle de Paris",
+     "url": "https://www.memorialdelashoah.org/en/20-aout-1941-rafle-de-paris.html"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "chateaubriant-1941",
+   "type": "otages",
+   "titre": "Les fusillés de Châteaubriant",
+   "date": "1941-10-22",
+   "commune": "Châteaubriant",
+   "departement": "44",
+   "position": [
+    47.72,
+    -1.391
+   ],
+   "nombre": 27,
+   "victimes": "27 internés du camp de Choisel fusillés à la carrière de la Sablière, dont Guy Môquet, 17 ans. Le même jour, 16 otages sont fusillés à Nantes et 5 au Mont-Valérien (48 au total).",
+   "recit": "Après l’assassinat du commandant allemand de Nantes, l’occupant ordonne l’exécution d’otages. Les autorités de Vichy participent au choix des noms parmi les internés, surtout communistes, du camp de Choisel. Les 27 sont fusillés en trois groupes dans l’après-midi.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Les fusillés de Châteaubriant",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/MC20.pdf"
+    },
+    {
+     "titre": "Chemins de mémoire — 1941, la politique des otages",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-5"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "nantes-1941",
+   "type": "otages",
+   "titre": "Otages fusillés à Nantes",
+   "date": "1941-10-22",
+   "commune": "Nantes (terrain du Bêle)",
+   "departement": "44",
+   "position": [
+    47.25,
+    -1.52
+   ],
+   "nombre": 16,
+   "victimes": "16 otages fusillés au terrain du Bêle.",
+   "recit": "Le même jour qu’à Châteaubriant, seize hommes détenus à Nantes sont fusillés. Ensemble, ces exécutions sont restées dans la mémoire comme celle des « 50 otages », bien que 48 aient été tués.",
+   "sources": [
+    {
+     "titre": "Nantes Métropole — L’exécution des 50 otages",
+     "url": "https://metropole.nantes.fr/actualites/agenda-culturel/execution-50-otages"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Geneawiki — Nantes, les 16 otages fusillés au terrain du Bêle (liste à vérifier)",
+    "url": "https://fr.geneawiki.com/wiki/44109_-_Nantes_-_Morts_aux_guerres"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "souge-1941",
+   "type": "otages",
+   "titre": "Otages fusillés au camp de Souge",
+   "date": "1941-10-24",
+   "commune": "Martignas-sur-Jalle (camp de Souge)",
+   "departement": "33",
+   "position": [
+    44.845,
+    -0.801
+   ],
+   "nombre": 50,
+   "victimes": "50 otages fusillés.",
+   "recit": "En représailles à l’assassinat d’un conseiller militaire allemand à Bordeaux, cinquante détenus sont fusillés au camp militaire de Souge, près de Bordeaux.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Les fusillés de Châteaubriant (chronologie)",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/MC20.pdf"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "notables-1941",
+   "type": "rafle",
+   "titre": "Rafle des notables",
+   "date": "1941-12-12",
+   "commune": "Paris 7e",
+   "departement": "75",
+   "position": [
+    48.851,
+    2.302
+   ],
+   "nombre": 743,
+   "victimes": "743 hommes juifs français arrêtés, rejoints par 300 Juifs étrangers venus de Drancy ; tous internés au camp de Compiègne-Royallieu, beaucoup déportés le 27 mars 1942 par le premier convoi.",
+   "recit": "La police militaire allemande, aidée de policiers français, arrête à leur domicile des Juifs français : avocats, médecins, commerçants, anciens combattants. Regroupés à l’École militaire, ils sont envoyés le soir même à Compiègne. L’opération est présentée comme une représaille après des attentats contre l’armée allemande.",
+   "sources": [
+    {
+     "titre": "Yad Vashem — Le convoi n° 1, France 1942",
+     "url": "https://yadvashem.org/fr/expositions/convoi-1-france-1942/intro.html"
+    },
+    {
+     "titre": "Bibliothèques numériques du ministère des Armées — notice « La rafle des notables »",
+     "url": "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/eff86f22-dfcd-4cb4-9dab-83f29e4081b8"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "mont-valerien-1941",
+   "type": "otages",
+   "titre": "Otages du 15 décembre 1941",
+   "date": "1941-12-15",
+   "commune": "Suresnes (Mont-Valérien)",
+   "departement": "92",
+   "position": [
+    48.871,
+    2.218
+   ],
+   "nombre": 69,
+   "victimes": "69 otages fusillés au Mont-Valérien ; le même jour, 13 à Caen, 9 à Châteaubriant et 4 à Fontevraud.",
+   "recit": "Après une série d’attentats, l’occupant fait fusiller des otages communistes et juifs, parmi lesquels le journaliste Gabriel Péri. Le Mont-Valérien devient le principal lieu d’exécution de résistants et d’otages en France.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1941
+  },
+  {
+   "id": "vel-dhiv-1942",
+   "type": "rafle",
+   "titre": "Rafle du Vél d’Hiv",
+   "date": "1942-07-16",
+   "dateFin": "1942-07-17",
+   "commune": "Paris 15e",
+   "departement": "75",
+   "position": [
+    48.853,
+    2.289
+   ],
+   "nombre": 13152,
+   "victimes": "13 152 personnes arrêtées (bilan au 20 juillet), dont 4 115 enfants ; 12 884 au premier bilan du 17 juillet. Presque toutes déportées à Auschwitz ; aucun des enfants n’est revenu.",
+   "recit": "Pendant deux jours, la police parisienne arrête des familles juives étrangères à leur domicile, grâce au fichier de la préfecture. Pour la première fois, femmes et enfants sont visés en masse. Les familles sont enfermées plusieurs jours au Vélodrome d’Hiver, dans des conditions terribles, puis envoyées à Drancy, Pithiviers et Beaune-la-Rolande avant leur déportation.",
+   "sources": [
+    {
+     "titre": "Vie publique — Il y a 80 ans, la rafle du Vél’ d’Hiv’",
+     "url": "https://www.vie-publique.fr/parole-dexpert/285291-il-y-80-ans-la-rafle-du-vel-dhiv-de-juillet-1942"
+    },
+    {
+     "titre": "Chemins de mémoire — La rafle du Vel’ d’Hiv",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/sort-juifs-tsiganes-1"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1942,
+   "enfants": 4115,
+   "enfantsNote": "enfants arrêtés ; aucun n’est revenu de déportation"
+  },
+  {
+   "id": "mont-valerien-1942",
+   "type": "otages",
+   "titre": "Otages du 11 août 1942",
+   "date": "1942-08-11",
+   "commune": "Suresnes (Mont-Valérien)",
+   "departement": "92",
+   "position": [
+    48.873,
+    2.214
+   ],
+   "nombre": 88,
+   "victimes": "88 otages communistes fusillés.",
+   "recit": "En représailles à des attentats contre l’armée allemande à Paris, 88 otages communistes sont fusillés au Mont-Valérien.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1942
+  },
+  {
+   "id": "zone-libre-1942",
+   "type": "rafle",
+   "titre": "Grande rafle de la zone libre",
+   "date": "1942-08-26",
+   "commune": "Toute la zone libre (punaise placée à Vichy)",
+   "departement": "03",
+   "position": [
+    46.132,
+    3.425
+   ],
+   "nombre": 6500,
+   "victimes": "Environ 6 500 Juifs étrangers arrêtés le 26 août et les jours suivants (près de 6 600 selon d’autres décomptes), puis livrés aux Allemands et déportés vers Auschwitz.",
+   "recit": "Le gouvernement de Vichy s’est engagé à livrer 10 000 Juifs étrangers de la zone non occupée. Au matin du 26 août, policiers et gendarmes français les arrêtent dans des dizaines de départements, sans aucun soldat allemand. C’est un cas unique en Europe : des Juifs sont livrés depuis un territoire que l’armée allemande n’occupe pas.",
+   "sources": [
+    {
+     "titre": "Hérodote — 26 août 1942, la rafle oubliée de la zone libre",
+     "url": "https://www.herodote.net/26_aout_1942-evenement-19420826.php"
+    },
+    {
+     "titre": "Ville de Grenoble — commémoration de la rafle du 26 août 1942",
+     "url": "https://www.grenoble.fr/uploads/Presse/pse_fichier/aa/2320_919_Invitation-Commemoration-rafle-de-1942.pdf"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1942
+  },
+  {
+   "id": "venissieux-1942",
+   "type": "rafle",
+   "titre": "Camp de Vénissieux : rafle et sauvetage",
+   "date": "1942-08-26",
+   "dateFin": "1942-08-29",
+   "commune": "Vénissieux",
+   "departement": "69",
+   "position": [
+    45.701,
+    4.88
+   ],
+   "nombre": 1016,
+   "victimes": "1 016 Juifs étrangers de la région lyonnaise arrêtés et regroupés au camp de Vénissieux ; 471 sauvés, dont 108 enfants ; les autres (environ 545) déportés à Auschwitz.",
+   "recit": "Les personnes arrêtées dans dix départements de la région de Lyon sont rassemblées au camp de Vénissieux. Des membres de l’Amitié chrétienne, de l’OSE et d’autres œuvres parviennent à faire sortir des adultes et, dans la nuit du 28 au 29 août, 108 enfants dont les parents ont signé une délégation de garde. Les enfants sont ensuite cachés.",
+   "sources": [
+    {
+     "titre": "Comité français pour Yad Vashem — L’exemplarité du général de Saint-Vincent",
+     "url": "https://yadvashem-france.org/wp-content/uploads/2020/08/Lexemplarite-du-general-Pierre-Robert-de-Saint-Vincent.pdf"
+    },
+    {
+     "titre": "Lyon Capitale — Soixante-dix ans après le sauvetage des enfants de Vénissieux",
+     "url": "https://www.lyoncapitale.fr/?p=74758"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1942,
+   "enfants": 108,
+   "enfantsNote": "enfants arrêtés avec leurs parents, tous sortis du camp et sauvés"
+  },
+  {
+   "id": "nice-aout-1942",
+   "type": "rafle",
+   "titre": "Rafle des 26 et 27 août 1942 à Nice",
+   "date": "1942-08-26",
+   "dateFin": "1942-08-27",
+   "commune": "Nice",
+   "departement": "06",
+   "position": [
+    43.703,
+    7.253
+   ],
+   "nombre": 610,
+   "victimes": "610 Juifs étrangers arrêtés dans les Alpes-Maritimes et regroupés à la caserne Auvare ; un convoi de 560 personnes part pour Drancy le 31 août.",
+   "recit": "Dans le cadre de la rafle de la zone libre, la police et la gendarmerie françaises arrêtent les Juifs étrangers réfugiés sur la Côte d’Azur. Ils sont rassemblés à Nice, à la caserne Auvare, puis envoyés en train à Drancy.",
+   "sources": [
+    {
+     "titre": "Archives départementales des Alpes-Maritimes — exposition « De la lumière à l’ombre »",
+     "url": "https://www.pedagogie.ac-nice.fr/cnrd/wp-content/uploads/sites/34/2021/12/Expo-06-archives_de_le_lumiere_ombre.pdf"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1942
+  },
+  {
+   "id": "nord-1942",
+   "type": "rafle",
+   "titre": "Rafle du 11 septembre 1942 dans le Nord et le Pas-de-Calais",
+   "date": "1942-09-11",
+   "commune": "Lille (gare de Fives) et Lens",
+   "departement": "59",
+   "position": [
+    50.631,
+    3.075
+   ],
+   "nombre": 600,
+   "victimes": "Près de 600 Juifs arrêtés, dont environ 230 à Lens et 73 enfants ; regroupés à la gare de Lille-Fives puis déportés par Malines vers Auschwitz.",
+   "recit": "Le Nord et le Pas-de-Calais dépendent alors du commandement allemand de Bruxelles. À 4 heures du matin, la Feldgendarmerie, aidée de la police française, arrête les familles juives de Lens, du bassin minier et de Lille. À la gare de Fives, des cheminots et des infirmières parviennent à soustraire quelques enfants au convoi.",
+   "sources": [
+    {
+     "titre": "Archives du Pas-de-Calais — De la surveillance jusqu’à la persécution",
+     "url": "https://www.archivespasdecalais.fr/layout/set/print/Decouvrir/Decouvrir-en-images/Expositions-virtuelles/Identite-et-citoyennete/A-la-surveillance-jusqu-a-la-persecution"
+    },
+    {
+     "titre": "France Télévisions — « Sauvons les enfants », La ligne bleue",
+     "url": "https://www.francetvpro.fr/contenu-de-presse/37212086"
+    },
+    {
+     "titre": "Times of Israel — Lille, une plaque pour 73 enfants raflés",
+     "url": "https://fr.timesofisrael.com/lille-une-plaque-commemorative-en-memoire-de-73-enfants-rafles/"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1942,
+   "enfants": 73,
+   "enfantsNote": "enfants raflés à Lille ; aucun n’a survécu"
+  },
+  {
+   "id": "souge-1942",
+   "type": "otages",
+   "titre": "Otages du 21 septembre 1942",
+   "date": "1942-09-21",
+   "commune": "Martignas-sur-Jalle (camp de Souge)",
+   "departement": "33",
+   "position": [
+    44.848,
+    -0.805
+   ],
+   "nombre": 70,
+   "victimes": "70 otages fusillés à Souge ; le même jour, 46 au Mont-Valérien (116 au total).",
+   "recit": "Après de nouveaux attentats, 116 militants sont exécutés le même jour, 70 au camp de Souge et 46 au Mont-Valérien.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1942
+  },
+  {
+   "id": "marseille-1943",
+   "type": "rafle",
+   "titre": "Rafles de Marseille et destruction du Vieux-Port (opération Sultan)",
+   "date": "1943-01-22",
+   "dateFin": "1943-01-24",
+   "commune": "Marseille",
+   "departement": "13",
+   "position": [
+    43.297,
+    5.369
+   ],
+   "nombre": 1642,
+   "victimes": "Environ 6 000 arrestations et 20 000 habitants expulsés ; 1 642 déportés, dont 782 Juifs (environ 800 selon d’autres sources), envoyés à Compiègne puis vers Sobibor et Auschwitz. Reconnu comme crime contre l’humanité par la justice française.",
+   "recit": "Sur ordre de Himmler, Allemands et policiers français bouclent le quartier de l’Opéra puis les vieux quartiers au nord du Vieux-Port. Les Juifs arrêtés sont déportés ; les habitants du quartier Saint-Jean sont chassés de chez eux, puis le quartier est dynamité en février.",
+   "sources": [
+    {
+     "titre": "INA — L’opération Sultan, la rafle de Marseille de janvier 1943",
+     "url": "https://fresques.ina.fr/sudorama/fiche-media/00000000463/l-operation-sultan-la-rafle-de-marseille-de-janvier-1943.html"
+    },
+    {
+     "titre": "Justice Info — Rafles à Marseille en 1943 : la justice reconnaît des crimes contre l’humanité",
+     "url": "https://www.justiceinfo.net/fr?p=166224"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1943
+  },
+  {
+   "id": "sainte-catherine-1943",
+   "type": "rafle",
+   "titre": "Rafle de la rue Sainte-Catherine",
+   "date": "1943-02-09",
+   "commune": "Lyon 1er",
+   "departement": "69",
+   "position": [
+    45.767,
+    4.833
+   ],
+   "nombre": 86,
+   "victimes": "86 personnes arrêtées au siège de l’UGIF ; 84 transférées à Drancy, 80 déportées (Auschwitz, Sobibor, Bergen-Belsen) ; 3 survivants.",
+   "recit": "La Gestapo de Klaus Barbie tend un piège dans les locaux du 12, rue Sainte-Catherine, où des Juifs viennent chercher de l’aide. Toute personne qui se présente est arrêtée. Parmi les déportés figure Simon Badinter, père de Robert Badinter.",
+   "sources": [
+    {
+     "titre": "Ville de Lyon — Commémoration de la rafle de la rue Sainte-Catherine",
+     "url": "https://www.lyon.fr/node/784617"
+    },
+    {
+     "titre": "Mémorial de la Shoah — 9 février 1943",
+     "url": "https://www.memorialdelashoah.org/en/9-fevrier-1943-la-rafle-de-la-rue-sainte-catherine-a-lyon.html"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Plaque nominative du 12, rue Sainte-Catherine (Lyon) — liste à saisir depuis une source publiée",
+    "url": "https://www.lyonmag.com/article/21753/la-ville-de-lyon-donne-un-nom-aux-86-deportes-de-la-rue-ste-catherine"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1943
+  },
+  {
+   "id": "nice-1943",
+   "type": "rafle",
+   "titre": "Traque des Juifs à Nice après le départ des Italiens",
+   "date": "1943-09-11",
+   "dateFin": "1943-12-15",
+   "commune": "Nice",
+   "departement": "06",
+   "position": [
+    43.7,
+    7.268
+   ],
+   "nombre": 1820,
+   "victimes": "1 820 personnes envoyées de Nice à Drancy en 28 convois entre le 11 septembre et le 15 décembre 1943 ; les départs continuent jusqu’à l’été 1944.",
+   "recit": "Après la capitulation italienne, l’armée allemande occupe la Côte d’Azur. Un commando SS dirigé par Alois Brunner traque les Juifs réfugiés dans la région : contrôles dans les rues, dans les hôtels, sur dénonciation. Des réseaux de sauvetage, comme le réseau Marcel, cachent alors des centaines d’enfants.",
+   "sources": [
+    {
+     "titre": "INA — Les enfants juifs cachés de Nice",
+     "url": "https://fresques.ina.fr/sudorama/fiche-media/00000000473/les-enfants-juifs-caches-de-nice.html"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1943
+  },
+  {
+   "id": "clermont-1943",
+   "type": "represailles",
+   "titre": "Rafle de l’Université de Strasbourg repliée à Clermont-Ferrand",
+   "date": "1943-11-25",
+   "commune": "Clermont-Ferrand",
+   "departement": "63",
+   "position": [
+    45.787,
+    3.113
+   ],
+   "nombre": 130,
+   "victimes": "Environ 500 étudiants et enseignants arrêtés ; 130 déportés ; le professeur Paul Collomp est abattu.",
+   "recit": "Repliée à Clermont-Ferrand depuis 1939, l’Université de Strasbourg est un foyer de résistance. La Gestapo et l’armée encerclent les bâtiments universitaires et arrêtent étudiants et professeurs ; résistants, Juifs et étrangers sont déportés.",
+   "sources": [
+    {
+     "titre": "Université de Strasbourg — Commémoration de la rafle du 25 novembre 1943",
+     "url": "https://www.unistra.fr/fileadmin/news/fichiers/DP_Commemoration_du_25_novembre_1943.pdf"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1943
+  },
+  {
+   "id": "bordeaux-1944",
+   "type": "rafle",
+   "titre": "Rafle des Juifs de Bordeaux",
+   "date": "1944-01-10",
+   "dateFin": "1944-01-11",
+   "commune": "Bordeaux",
+   "departement": "33",
+   "position": [
+    44.837,
+    -0.574
+   ],
+   "nombre": 317,
+   "victimes": "317 personnes arrêtées selon Yad Vashem et enfermées dans la grande synagogue ; 365 noms ont été lus lors de la commémoration à la synagogue. Déportées pour la plupart par le convoi n° 66 du 20 janvier 1944.",
+   "recit": "Dans la nuit, la police française arrête des familles juives françaises de la Gironde. Elles sont enfermées dans la grande synagogue de Bordeaux, puis transférées à Drancy. Cette rafle marque un tournant : la police française arrête désormais aussi des Juifs français.",
+   "sources": [
+    {
+     "titre": "Yad Vashem — Transport du 12 janvier 1944 depuis Bordeaux",
+     "url": "https://collections.yadvashem.org/en/deportations/5092637"
+    },
+    {
+     "titre": "Jguideeurope — Bordeaux",
+     "url": "https://jguideeurope.org/en/region/france/the-southwest/bordeaux"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Mémorial de la déportation des Juifs de France (S. Klarsfeld), version en ligne",
+    "url": "https://stevemorse.org/france/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "affiche-rouge-1944",
+   "type": "otages",
+   "titre": "Les fusillés de l’« Affiche rouge »",
+   "date": "1944-02-21",
+   "commune": "Suresnes (Mont-Valérien)",
+   "departement": "92",
+   "position": [
+    48.869,
+    2.221
+   ],
+   "nombre": 22,
+   "victimes": "22 résistants des FTP-MOI fusillés ; Olga Bancic est décapitée plus tard en Allemagne.",
+   "recit": "Les membres du groupe de Missak Manouchian, en majorité étrangers, sont jugés par un tribunal allemand et fusillés au Mont-Valérien. La propagande placarde une affiche rouge pour les présenter comme des criminels étrangers ; l’affiche devient au contraire un symbole de la Résistance.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — L’exécution du 21 février 1944 au fort du Mont-Valérien",
+     "url": "https://www.cheminsdememoire.gouv.fr/fr/lexecution-du-21-fevrier-1944-au-fort-du-mont-valerien"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": {
+    "titre": "Chemins de mémoire — Liste des fusillés du 21 février 1944",
+    "url": "https://www.cheminsdememoire.gouv.fr/fr/lexecution-du-21-fevrier-1944-au-fort-du-mont-valerien"
+   },
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "ascq-1944",
+   "type": "massacre",
+   "titre": "Massacre d’Ascq",
+   "date": "1944-04-01",
+   "dateFin": "1944-04-02",
+   "commune": "Ascq (Villeneuve-d’Ascq)",
+   "departement": "59",
+   "position": [
+    50.622,
+    3.163
+   ],
+   "nombre": 86,
+   "victimes": "86 hommes de 15 à 74 ans tués.",
+   "recit": "Dans la nuit des Rameaux, un sabotage fait dérailler un train de la division SS Hitlerjugend près de la gare d’Ascq, sans faire de victime. Les SS arrachent les hommes de leurs maisons et les abattent près de la voie ferrée. La ville nouvelle créée en 1970 porte le nom de Villeneuve-d’Ascq en leur mémoire.",
+   "sources": [
+    {
+     "titre": "Villeneuve-d’Ascq — 80e anniversaire du massacre d’Ascq",
+     "url": "https://www.villeneuvedascq.fr/sites/default/files/2024-02/80e_anniversaire_massacre_ascq-brochure_16_pages_A4-Ok.pdf"
+    },
+    {
+     "titre": "Mémorial Ascq 1944",
+     "url": "https://www.villeneuvedascq.fr/sites/default/files/2024-03/Pr%C3%A9sentation%20du%20M%C3%A9morial%20Ascq%201944.pdf"
+    }
+   ],
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "izieu-1944",
+   "type": "rafle",
+   "titre": "Rafle des enfants d’Izieu",
+   "date": "1944-04-06",
+   "commune": "Izieu",
+   "departement": "01",
+   "position": [
+    45.656,
+    5.639
+   ],
+   "nombre": 51,
+   "victimes": "44 enfants de 4 à 17 ans et 7 adultes arrêtés. Tous sont assassinés sauf une éducatrice, Laja (Léa) Feldblum, seule survivante : la plupart à Auschwitz, tandis que Miron Zlatin et deux adolescents sont fusillés à Reval (Tallinn). Léon Reifman parvient à s’échapper.",
+   "recit": "La colonie d’Izieu, ouverte en 1943 par Sabine et Miron Zlatin avec l’aide de l’OSE, accueille des enfants juifs dans l’Ain, alors en zone italienne. Le 6 avril 1944, pendant les vacances de Pâques, la Gestapo de Lyon, sur ordre de Klaus Barbie, arrête les enfants et leurs éducateurs. Ils passent par la prison de Montluc et Drancy avant leur déportation. Barbie est condamné en 1987 pour crime contre l’humanité, notamment pour cette rafle.",
+   "sources": [
+    {
+     "titre": "Yad Vashem — Les 44 enfants juifs d’Izieu (liste d’après S. Klarsfeld)",
+     "url": "https://wwv.yadvashem.org/yv/en/exhibitions/childrens-homes/izieu/arrested-and-deported.asp"
+    },
+    {
+     "titre": "Maison d’Izieu — commémoration du 6 avril 1944",
+     "url": "https://www.memorializieu.eu/wp-content/uploads/programme-a5-6avril2022.pdf"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Yad Vashem, d’après Serge Klarsfeld, Les Enfants d’Izieu (1985)",
+    "url": "https://wwv.yadvashem.org/yv/en/exhibitions/childrens-homes/izieu/arrested-and-deported.asp"
+   },
+   "noms": [
+    {
+     "nom": "ADELSHEIMER",
+     "prenom": "Sami",
+     "age": 5,
+     "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
+    },
+    {
+     "nom": "AMENT",
+     "prenom": "Hans",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "ARONOWICZ",
+     "prenom": "Nina",
+     "age": 11,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "BALSAM",
+     "prenom": "Jean-Paul",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "BALSAM",
+     "prenom": "Max-Marcel",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "BENASSAYAG",
+     "prenom": "Elie",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BENASSAYAG",
+     "prenom": "Esther",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BENASSAYAG",
+     "prenom": "Jacob",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BENGUIGUI",
+     "prenom": "Jacques",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BENGUIGUI",
+     "prenom": "Jean-Claude",
+     "age": 5,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BENGUIGUI",
+     "prenom": "Richard",
+     "age": 7,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BENTITOU",
+     "prenom": "Barouk-Raoul",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en Algérie"
+    },
+    {
+     "nom": "BULKA",
+     "prenom": "Albert",
+     "age": 4,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "BULKA",
+     "prenom": "Majer",
+     "age": 13,
+     "precision": "enfant, déporté et assassiné · né(e) en Pologne"
+    },
+    {
+     "nom": "FRIEDLER",
+     "prenom": "Lucienne",
+     "age": 5,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "GAMIEL",
+     "prenom": "Egon",
+     "age": 9,
+     "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
+    },
+    {
+     "nom": "GERENSTEIN",
+     "prenom": "Liliane",
+     "age": 11,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "GERENSTEIN",
+     "prenom": "Maurice",
+     "age": 13,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "GOLDBERG",
+     "prenom": "Henri-Chaim",
+     "age": 13,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "GOLDBERG",
+     "prenom": "Joseph",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "HALAUNBRENNER",
+     "prenom": "Claudine",
+     "age": 5,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "HALAUNBRENNER",
+     "prenom": "Mina",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "HALPERN",
+     "prenom": "Georges",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "HIRSCH",
+     "prenom": "Arnold",
+     "age": 17,
+     "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
+    },
+    {
+     "nom": "KARGEMAN",
+     "prenom": "Isidore",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "KROCHMAL",
+     "prenom": "Liane",
+     "age": 6,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "KROCHMAL",
+     "prenom": "Renate",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "LEINER",
+     "prenom": "Max",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "LEVAN-REIFMAN",
+     "prenom": "Claude",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "LOEBMANN",
+     "prenom": "Fritz",
+     "age": 15,
+     "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
+    },
+    {
+     "nom": "LUZGART",
+     "prenom": "Alice-Jacqueline",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "MERMELSTEIN",
+     "prenom": "Marcel",
+     "age": 7,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "MERMELSTEIN",
+     "prenom": "Paula",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "REIS",
+     "prenom": "Theodor-Théo",
+     "age": 16,
+     "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
+    },
+    {
+     "nom": "SADOWSKI",
+     "prenom": "Gilles",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "SPIEGEL",
+     "prenom": "Martha",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "SPIEGEL",
+     "prenom": "Senta",
+     "age": 9,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "SPRINGER",
+     "prenom": "Sigmund",
+     "age": 8,
+     "precision": "enfant, déporté et assassiné · né(e) en Autriche"
+    },
+    {
+     "nom": "SZULKLAPER",
+     "prenom": "Sarah",
+     "age": 11,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "TETELBAUM",
+     "prenom": "Herman",
+     "age": 10,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "TETELBAUM",
+     "prenom": "Max",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "WELTNER",
+     "prenom": "Charles",
+     "age": 9,
+     "precision": "enfant, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "WERTHEIMER",
+     "prenom": "Otto",
+     "age": 12,
+     "precision": "enfant, déporté et assassiné · né(e) en Allemagne"
+    },
+    {
+     "nom": "ZUCKERBERG",
+     "prenom": "Emil",
+     "age": 5,
+     "precision": "enfant, déporté et assassiné · né(e) en Belgique"
+    },
+    {
+     "nom": "FEIGER",
+     "prenom": "Lucie",
+     "age": 49,
+     "precision": "adulte, déporté et assassiné · né(e) en France"
+    },
+    {
+     "nom": "FRIEDLER",
+     "prenom": "Mina",
+     "age": 32,
+     "precision": "adulte, déporté et assassiné · né(e) en Pologne"
+    },
+    {
+     "nom": "LEVAN-REIFMAN",
+     "prenom": "Sarah",
+     "age": 36,
+     "precision": "adulte, déporté et assassiné · né(e) en Roumanie"
+    },
+    {
+     "nom": "REIFMAN",
+     "prenom": "Eva",
+     "age": 61,
+     "precision": "adulte, déporté et assassiné · né(e) en Roumanie"
+    },
+    {
+     "nom": "REIFMAN",
+     "prenom": "Moïse",
+     "age": 63,
+     "precision": "adulte, déporté et assassiné · né(e) en Roumanie"
+    },
+    {
+     "nom": "ZLATIN",
+     "prenom": "Miron",
+     "age": 39,
+     "precision": "adulte, déporté et assassiné · né(e) en Russie"
+    },
+    {
+     "nom": "FELDBLUM",
+     "prenom": "Laja",
+     "age": 26,
+     "precision": "adulte, seule survivante d’Auschwitz · née en Pologne"
+    }
+   ],
+   "etatNoms": "complet",
+   "dateFin": null,
+   "annee": 1944,
+   "enfants": 44,
+   "enfantsNote": "enfants de 4 à 17 ans arrêtés, tous assassinés"
+  },
+  {
+   "id": "saint-claude-1944",
+   "type": "represailles",
+   "titre": "Grande rafle de Saint-Claude",
+   "date": "1944-04-09",
+   "commune": "Saint-Claude",
+   "departement": "39",
+   "position": [
+    46.41,
+    5.88
+   ],
+   "nombre": 302,
+   "victimes": "Environ 1 500 hommes rassemblés, 302 déportés ; 186 meurent en déportation selon le Mémorial de Montluc, 162 selon l’office de tourisme du Jura.",
+   "recit": "Le jour de Pâques, en représailles aux actions des maquis du Haut-Jura, Klaus Barbie fait rassembler les hommes de la ville sur la place du Pré. Plus de trois cents sont déportés, dont le maire. Sur la place, 302 pavés de bronze rappellent leurs matricules.",
+   "sources": [
+    {
+     "titre": "Mémorial de la prison de Montluc — les frères Durandot",
+     "url": "https://www.memorial-montluc.fr/fileadmin/user_upload/memorial_national_prison_montluc/Parcours_biographiques/DURANDOT_Les_freres.pdf"
+    },
+    {
+     "titre": "Jura tourisme — Place du 9 avril 1944",
+     "url": "https://geotrek-cd39-aggregator.makina-corpus.net/api/fr/touristiccontents/2071/place-du-9-avril-1944.pdf"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "tulle-1944",
+   "type": "massacre",
+   "titre": "Les pendus de Tulle",
+   "date": "1944-06-09",
+   "commune": "Tulle",
+   "departement": "19",
+   "position": [
+    45.269,
+    1.766
+   ],
+   "nombre": 99,
+   "victimes": "99 hommes de 16 à 60 ans pendus ; 149 déportés à Dachau, dont 101 ne reviennent pas.",
+   "recit": "Après l’attaque de la garnison allemande par les FTP les 7 et 8 juin, la division SS Das Reich reprend Tulle. Tous les hommes sont rassemblés ; 99 sont pendus aux balcons et aux réverbères du quartier de Souilhac, sous les yeux de la population. Le lendemain, la même division massacre Oradour-sur-Glane.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Tulle, ville martyre",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/Fiche_Tulle_2014.PDF"
+    },
+    {
+     "titre": "Chemins de mémoire — L’attaque de Tulle, 7 et 8 juin 1944",
+     "url": "https://www.cheminsdememoire.gouv.fr/en/attack-tulle-7-and-8-june-1944"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "argenton-1944",
+   "type": "massacre",
+   "titre": "Massacre d’Argenton-sur-Creuse",
+   "date": "1944-06-09",
+   "dateFin": "1944-06-10",
+   "commune": "Argenton-sur-Creuse",
+   "departement": "36",
+   "position": [
+    46.575,
+    1.494
+   ],
+   "nombre": 67,
+   "victimes": "56 habitants et FFI tués le 9 juin, puis 11 hommes fusillés le lendemain. Décompte à confirmer par une source nominative.",
+   "recit": "Au lendemain du débarquement, des résistants passent à l’action à Argenton. Une unité de la division SS Das Reich entre dans la ville et tire sur les habitants rencontrés dans les rues et les maisons ; des otages sont fusillés le jour suivant.",
+   "sources": [
+    {
+     "titre": "Dépositions et rapport du commissaire Pierre Maurel, publiés par le Cercle d’histoire d’Argenton",
+     "url": "https://cercledhistoiredargenton.e-monsite.com/medias/files/9-juin-depositions-et-rapport-p.maurel.pdf"
+    },
+    {
+     "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
+     "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
+    }
+   ],
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "oradour-1944",
+   "type": "massacre",
+   "titre": "Massacre d’Oradour-sur-Glane",
+   "date": "1944-06-10",
+   "commune": "Oradour-sur-Glane",
+   "departement": "87",
+   "position": [
+    45.938,
+    1.02
+   ],
+   "nombre": 643,
+   "victimes": "643 victimes, hommes, femmes et enfants ; le village est incendié.",
+   "recit": "Une compagnie de la division SS Das Reich encercle le village et rassemble ses habitants sur le champ de foire. Les hommes sont mitraillés dans des granges ; les femmes et les enfants sont enfermés dans l’église, qui est incendiée. C’est le plus grand massacre de civils commis par l’armée allemande en France. Les ruines sont conservées en l’état.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Le massacre du village d’Oradour-sur-Glane",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-3"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Oradour.info — liste alphabétique des victimes (à recouper avec le Centre de la mémoire)",
+    "url": "https://oradour.info/appendix/victimsnameslist.htm"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "mussidan-1944",
+   "type": "massacre",
+   "titre": "Massacre de Mussidan",
+   "date": "1944-06-11",
+   "commune": "Mussidan",
+   "departement": "24",
+   "position": [
+    45.03,
+    0.364
+   ],
+   "nombre": 52,
+   "victimes": "52 otages pris pour cible lors de l’exécution. Quatre échappent d’abord à la mort et deux d’entre eux succombent ensuite à leurs blessures, selon le Centre départemental de la mémoire.",
+   "recit": "Après des combats entre maquisards et troupes allemandes, celles-ci rassemblent les hommes de la ville. Une cinquantaine sont exécutés en représailles.",
+   "sources": [
+    {
+     "titre": "Centre départemental de la mémoire de la Dordogne — Un 11 juin 1944 à Mussidan",
+     "url": "https://cdm24.fr/un-11-juin-1944-a-mussidan/"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "valreas-1944",
+   "type": "massacre",
+   "titre": "Fusillés de Valréas",
+   "date": "1944-06-12",
+   "commune": "Valréas",
+   "departement": "84",
+   "position": [
+    44.379,
+    4.997
+   ],
+   "nombre": 51,
+   "victimes": "51 otages fusillés au mur, selon la notice patrimoniale du ministère de la Culture. Le décompte de 53 signalé dans la liste initiale reste à rapprocher d’une liste nominative.",
+   "recit": "Dans l’enclave des Papes, les troupes allemandes reprennent la ville tenue par les maquis depuis le débarquement. Des résistants et des habitants arrêtés sont fusillés.",
+   "sources": [
+    {
+     "titre": "Ministère de la Culture — Valréas, Mur des fusillés",
+     "url": "https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/politique-et-actions-culturelles/architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/le-label-architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/label-acr-vaucluse/valreas/valreas-mur-des-fusilles"
+    },
+    {
+     "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
+     "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "murat-1944",
+   "type": "represailles",
+   "titre": "Rafles de Murat",
+   "date": "1944-06-24",
+   "commune": "Murat",
+   "departement": "15",
+   "position": [
+    45.124,
+    2.85
+   ],
+   "nombre": 115,
+   "victimes": "115 hommes déportés à Neuengamme lors de la rafle du 24 juin, dont 73 meurent (les décomptes varient de 103 à 120 déportés et de 73 à 80 morts) ; 25 otages fusillés le 14 juin à Soubizergues.",
+   "recit": "Après une embuscade de la Résistance contre des policiers allemands le 12 juin, les troupes allemandes reviennent à Murat le 24 juin. Elles détruisent des maisons et arrêtent les hommes de 16 à 50 ans, qui sont déportés par Compiègne vers Neuengamme.",
+   "sources": [
+    {
+     "titre": "Info.fr — Murat rend hommage aux 25 fusillés et 115 déportés",
+     "url": "https://info.fr/murat-hommage-officiel-25-fusilles-115-deportes-rafles/"
+    },
+    {
+     "titre": "Église protestante unie du Cantal — présentation de B. F. Eisele",
+     "url": "https://cantal.epudf.org/wp-content/uploads/sites/141/2025/12/Britta-Frieder-EISELE-Presentation-photos-18.05.2025.pdf"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "dun-les-places-1944",
+   "type": "massacre",
+   "titre": "Massacre de Dun-les-Places",
+   "date": "1944-06-26",
+   "dateFin": "1944-06-28",
+   "commune": "Dun-les-Places",
+   "departement": "58",
+   "position": [
+    47.287,
+    4.017
+   ],
+   "nombre": 27,
+   "victimes": "27 hommes tués ; le village est pillé et incendié.",
+   "recit": "Après une embuscade du maquis Bernard et de parachutistes britanniques, environ 3 000 soldats allemands occupent le village du Morvan pendant trois jours. Les hommes sont arrêtés sous prétexte d’un contrôle et abattus, dont le curé.",
+   "sources": [
+    {
+     "titre": "Musée de la Résistance en Morvan — Les villages martyrs",
+     "url": "https://www.museeresistancemorvan.fr/fr/th%C3%A8mes/les-villages-martyrs"
+    },
+    {
+     "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
+    }
+   ],
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "signes-1944",
+   "type": "otages",
+   "titre": "Le Vallon des Martyrs de Signes",
+   "date": "1944-07-18",
+   "dateFin": "1944-08-12",
+   "commune": "Signes",
+   "departement": "83",
+   "position": [
+    43.291,
+    5.862
+   ],
+   "nombre": 38,
+   "victimes": "38 résistants exécutés : 29 le 18 juillet et 9 le 12 août 1944.",
+   "recit": "Dans un vallon isolé de la commune, des résistants arrêtés en Provence sont exécutés puis enterrés dans deux fosses. Le charnier est découvert en septembre 1944. Le lieu, surnommé depuis le « Vallon des Martyrs », est devenu nécropole nationale en 1996 ; une cérémonie s’y tient chaque 18 juillet.",
+   "sources": [
+    {
+     "titre": "Préfecture des Bouches-du-Rhône — Signes, le Vallon des Martyrs (brochure)",
+     "url": "https://bouches-du-rhone.gouv.fr/contenu/telechargement/56190/402994/file/Brochure%20Signes%202017%20@.pdf"
+    }
+   ],
+   "listeNoms": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "ugif-1944",
+   "type": "rafle",
+   "titre": "Rafle des maisons d’enfants de l’UGIF",
+   "date": "1944-07-21",
+   "dateFin": "1944-07-25",
+   "commune": "Paris et sa banlieue",
+   "departement": "75",
+   "position": [
+    48.885,
+    2.36
+   ],
+   "nombre": 232,
+   "victimes": "Environ 250 enfants arrêtés dans les centres de l’UGIF ; 232 sont déportés à Auschwitz par le convoi n° 77 du 31 juillet 1944, avec une cinquantaine d’éducateurs.",
+   "recit": "Quelques semaines avant la libération de Paris, Alois Brunner fait arrêter les enfants des maisons de l’Union générale des israélites de France, où ils étaient officiellement recensés. Les enfants sont conduits à Drancy, puis déportés par le dernier grand convoi parti de France pour Auschwitz.",
+   "sources": [
+    {
+     "titre": "Serge Klarsfeld, French Children of the Holocaust (extrait en ligne)",
+     "url": "https://phdn.org/archives/holocaust-history.org/klarsfeld/French%20Children/html&graphics/T0414.shtml"
+    },
+    {
+     "titre": "Convoi 77 — histoire et composition du convoi",
+     "url": "https://en.convoi77.org/history-and-make-up-of-the-convoy/"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Convoi 77 — biographies des déportés",
+    "url": "https://en.convoi77.org/"
+   },
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1944,
+   "enfants": 232,
+   "enfantsNote": "enfants déportés à Auschwitz par le convoi n° 77"
+  },
+  {
+   "id": "vassieux-1944",
+   "type": "massacre",
+   "titre": "Vassieux-en-Vercors",
+   "date": "1944-07-21",
+   "dateFin": "1944-07-23",
+   "commune": "Vassieux-en-Vercors",
+   "departement": "26",
+   "position": [
+    44.879,
+    5.373
+   ],
+   "nombre": 72,
+   "victimes": "72 habitants massacrés et le village détruit ; sur l’ensemble du Vercors, plus de 600 résistants et 201 civils tués.",
+   "recit": "Le 21 juillet, des planeurs allemands se posent autour du village, au cœur du maquis du Vercors. Combattants et habitants, qui croient voir arriver les Alliés, sont surpris. Pendant trois jours, les commandos tuent et incendient. Le village est fait Compagnon de la Libération en 1945.",
+   "sources": [
+    {
+     "titre": "Ordre de la Libération — Vassieux-en-Vercors",
+     "url": "https://www.ordredelaliberation.fr/en/node/32"
+    },
+    {
+     "titre": "Chemins de mémoire — Le Vercors",
+     "url": "https://www.cheminsdememoire.gouv.fr/sites/default/files/2021-05/DPMA_2021_Vercors_web.pdf"
+    }
+   ],
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "saint-genis-laval-1944",
+   "type": "otages",
+   "titre": "Massacre du fort de Côte-Lorette",
+   "date": "1944-08-20",
+   "commune": "Saint-Genis-Laval",
+   "departement": "69",
+   "position": [
+    45.692,
+    4.793
+   ],
+   "nombre": 120,
+   "victimes": "Environ 120 détenus de la prison de Montluc tués.",
+   "recit": "Quelques jours avant de quitter Lyon, la police allemande vide la prison de Montluc. Les prisonniers, résistants et Juifs, sont conduits au fort de Côte-Lorette et abattus dans la maison du garde, qui est ensuite incendiée. Le cardinal Gerlier proteste publiquement.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Mémorial de la prison de Montluc",
+     "url": "https://www.cheminsdememoire.gouv.fr/en/memorial-montluc-prison"
+    },
+    {
+     "titre": "Chemins de mémoire — Les crimes de guerre nazis en France",
+     "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-26"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "bucheres-1944",
+   "type": "massacre",
+   "titre": "Massacre de Buchères",
+   "date": "1944-08-24",
+   "commune": "Buchères",
+   "departement": "10",
+   "position": [
+    48.237,
+    4.114
+   ],
+   "nombre": 68,
+   "victimes": "68 personnes tuées le 24 août 1944, selon la notice du monument des martyrs dans le rapport communal.",
+   "recit": "Des SS entrent dans le village, au sud de Troyes, en pleine retraite allemande. Ils tuent les habitants qu’ils trouvent et mettent le feu aux maisons.",
+   "sources": [
+    {
+     "titre": "Commune de Buchères — Rapport de présentation du plan local d’urbanisme, notice du monument des martyrs",
+     "url": "https://data.geopf.fr/annexes/gpu/documents/DU_10067/e8004e1201a5c5801102171de87b0104/10067_rapport_20251218.pdf"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  },
+  {
+   "id": "maille-1944",
+   "type": "massacre",
+   "titre": "Massacre de Maillé",
+   "date": "1944-08-25",
+   "commune": "Maillé",
+   "departement": "37",
+   "position": [
+    47.052,
+    0.588
+   ],
+   "nombre": 124,
+   "victimes": "124 habitants tués, de 3 mois à 89 ans, dont 48 enfants ; 52 maisons sur 60 incendiées.",
+   "recit": "Le jour où Paris se libère, des soldats allemands encerclent ce village de Touraine, près d’une voie ferrée sabotée. Ils tuent les habitants maison par maison, puis incendient et bombardent le village. Longtemps oublié, le massacre est reconnu nationalement en 2008 avec l’ouverture de la Maison du Souvenir.",
+   "sources": [
+    {
+     "titre": "Chemins de mémoire — Villages martyrs : Maillé",
+     "url": "https://www.cheminsdememoire.gouv.fr/en/remembering-martyr-villages-maille"
+    },
+    {
+     "titre": "Maison du Souvenir de Maillé",
+     "url": "https://maisondusouvenir.fr/en"
+    }
+   ],
+   "listeNoms": {
+    "titre": "Monument du cimetière de Maillé et Maison du Souvenir (liste à saisir)",
+    "url": "https://maisondusouvenir.fr/en"
+   },
+   "dateFin": null,
+   "noms": [],
+   "etatNoms": "a-saisir",
+   "annee": 1944,
+   "enfants": 48,
+   "enfantsNote": "enfants parmi les 124 victimes"
+  },
+  {
+   "id": "saulx-1944",
+   "type": "massacre",
+   "titre": "Massacres de la vallée de la Saulx",
+   "date": "1944-08-29",
+   "commune": "Robert-Espagne (et Couvonges, Beurey-sur-Saulx, Mognéville)",
+   "departement": "55",
+   "position": [
+    48.729,
+    5.025
+   ],
+   "nombre": 86,
+   "victimes": "86 habitants tués dans quatre villages, selon la préfecture de la Meuse. Des maisons sont incendiées.",
+   "recit": "En retraite, une division blindée allemande traverse la vallée de la Saulx. Dans quatre villages, les hommes sont rassemblés et abattus, et des maisons sont incendiées.",
+   "sources": [
+    {
+     "titre": "Préfecture de la Meuse — Commémoration des massacres de la vallée de la Saulx",
+     "url": "https://www.meuse.gouv.fr/Actualites/Commemoration-du-75e-anniversaire-des-massacres-de-la-vallee-de-la-Saulx"
+    }
+   ],
+   "dateFin": null,
+   "noms": [],
+   "listeNoms": null,
+   "etatNoms": "a-saisir",
+   "annee": 1944
+  }
+ ]
 }

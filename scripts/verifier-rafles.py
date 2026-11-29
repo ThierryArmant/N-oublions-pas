@@ -39,7 +39,10 @@ for i, n in ids.items():
 
 for e in evts:
     i = e.get("id") or "?"
-    for champ in ("id", "type", "titre", "date", "commune", "departement", "position", "victimes", "nombre", "recit", "sources", "etatNoms", "noms", "annee"):
+    recense = e.get("niveau") == "recense"
+    if e.get("niveau") not in (None, "recense"): err(i, "niveau : laisser absent (fiche détaillée) ou mettre « recense »")
+    obligatoires = ("id", "type", "date", "commune", "departement", "position", "victimes", "nombre", "sources", "annee") if recense else ("id", "type", "titre", "date", "commune", "departement", "position", "victimes", "nombre", "recit", "sources", "etatNoms", "noms", "annee")
+    for champ in obligatoires:
         if champ not in e: err(i, f"champ manquant : {champ}")
     if not re.fullmatch(r"[a-z0-9-]+", i): err(i, "l’identifiant ne doit contenir que des minuscules, chiffres et tirets")
     if e.get("type") not in TYPES: err(i, f"type inconnu : {e.get('type')}")
@@ -59,7 +62,7 @@ for e in evts:
     if not isinstance(e.get("nombre"), int) or e.get("nombre", 0) <= 0: err(i, "« nombre » doit être un entier positif")
     if not re.fullmatch(r"\d{2}|2[AB]|97\d", str(e.get("departement", ""))): err(i, "département : deux chiffres, 2A/2B ou 97x")
     rec = e.get("recit", "")
-    if len(rec) < 120: avert(i, "récit très court")
+    if not recense and len(rec) < 120: avert(i, "récit très court")
     if len(rec) > 900: avert(i, "récit long (plus de 900 caractères) : rester à 3-6 phrases")
     srcs = e.get("sources") or []
     if not srcs: err(i, "au moins une source est obligatoire")
@@ -67,11 +70,15 @@ for e in evts:
         if not (isinstance(s, dict) and s.get("titre") and str(s.get("url", "")).startswith("https://")):
             err(i, f"source mal formée (titre + url https) : {s}")
     if srcs and all("wikipedia.org" in s.get("url", "") for s in srcs):
-        avert(i, "ne cite que Wikipédia : ajouter une source de référence")
+        avert(i, "ne cite que Wikipédia : NON PUBLIÉ sur le site tant qu’une source de référence n’est pas ajoutée")
+    elif any("wikipedia.org" in s.get("url", "") for s in srcs):
+        avert(i, "cite Wikipédia : cette source n’est pas affichée sur le site ; la retirer une fois la source de référence trouvée")
+    if "enfants" in e and not (isinstance(e["enfants"], int) and e["enfants"] > 0): err(i, "« enfants » doit être un entier positif (ou absent)")
+    if e.get("enfants") and not e.get("enfantsNote"): avert(i, "« enfants » sans « enfantsNote » : préciser (arrêtés, tués, déportés, sauvés…)")
     ln = e.get("listeNoms")
     if ln is not None and not (isinstance(ln, dict) and ln.get("titre") and str(ln.get("url", "")).startswith("https://")):
         err(i, "listeNoms mal formé (titre + url https, ou null)")
-    etat = e.get("etatNoms")
+    etat = e.get("etatNoms", "aucune-liste" if recense else None)
     if etat not in ETATS: err(i, f"etatNoms inconnu : {etat}")
     noms = e.get("noms") or []
     if etat == "complet" and not noms: err(i, "etatNoms = complet mais aucun nom saisi")
