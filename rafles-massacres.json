@@ -606,7 +606,7 @@
         2.221
       ],
       "nombre": 22,
-      "victimes": "22 résistants des FTP-MOI fusillés ; Olga Bancic est décapitée plus tard en Allemagne.",
+      "victimes": "22 membres du groupe Manouchian fusillés, parmi 25 résistants exécutés ce jour-là ; Olga Bancic est guillotinée à Stuttgart le 10 mai 1944.",
       "recit": "Les membres du groupe de Missak Manouchian, en majorité étrangers, sont jugés par un tribunal allemand et fusillés au Mont-Valérien. La propagande placarde une affiche rouge pour les présenter comme des criminels étrangers ; l’affiche devient au contraire un symbole de la Résistance.",
       "sources": [
         {
@@ -681,7 +681,7 @@
         1.1612
       ],
       "nombre": 13,
-      "victimes": "13 personnes exécutées à La Bachellerie lors de l’arrivée d’une colonne allemande le 30 mars, selon la notice de la stèle. Le chiffre porte sur cette commune et cette journée.",
+      "victimes": "13 personnes exécutées selon le résumé de la notice ; la liste qui l’accompagne nomme 14 victimes, dont quatre habitants juifs tués le 31 mars ou le 1er avril.",
       "sources": [
         {
           "titre": "Centre départemental de la mémoire de la Dordogne — Stèle de la Genèbre",
@@ -1157,7 +1157,7 @@
         1.494
       ],
       "nombre": 67,
-      "victimes": "56 habitants et FFI tués le 9 juin, puis 11 hommes fusillés le lendemain. Décompte à confirmer par une source nominative.",
+      "victimes": "67 morts au total les 9 et 10 juin, selon le rapport du commissaire Maurel ; le 10 juin, des otages emmenés vers Limoges sont retrouvés parmi quatorze corps dans une carrière.",
       "recit": "Au lendemain du débarquement, des résistants passent à l’action à Argenton. Une unité de la division SS Das Reich entre dans la ville et tire sur les habitants rencontrés dans les rues et les maisons ; des otages sont fusillés le jour suivant.",
       "sources": [
         {
@@ -1443,13 +1443,13 @@
         48.237,
         4.114
       ],
-      "nombre": 68,
-      "victimes": "68 personnes tuées le 24 août 1944, selon la notice du monument des martyrs dans le rapport communal.",
+      "nombre": 67,
+      "victimes": "67 civils tués selon l’office de tourisme de Troyes Champagne Métropole ; d’autres relevés comptent 68 noms sur le mémorial. Le village est incendié.",
       "recit": "Des SS entrent dans le village, au sud de Troyes, en pleine retraite allemande. Ils tuent les habitants qu’ils trouvent et mettent le feu aux maisons.",
       "sources": [
         {
-          "titre": "Commune de Buchères — Rapport de présentation du plan local d’urbanisme, notice du monument des martyrs",
-          "url": "https://data.geopf.fr/annexes/gpu/documents/DU_10067/e8004e1201a5c5801102171de87b0104/10067_rapport_20251218.pdf"
+          "titre": "Office de tourisme Troyes la Champagne — Buchères",
+          "url": "https://en.troyeslachampagne.com/?p=475"
         }
       ],
       "dateFin": null,
@@ -1498,15 +1498,15 @@
       "type": "massacre",
       "titre": "Massacres de la vallée de la Saulx",
       "date": "1944-08-29",
-      "commune": "Robert-Espagne (et Couvonges, Beurey-sur-Saulx, Mognéville)",
+      "commune": "Robert-Espagne (et Couvonges, Beurey-sur-Saulx, Mognéville, Trémont-sur-Saulx)",
       "departement": "55",
       "position": [
         48.729,
         5.025
       ],
       "nombre": 86,
-      "victimes": "86 habitants tués dans quatre villages, selon la préfecture de la Meuse. Des maisons sont incendiées.",
-      "recit": "En retraite, une division blindée allemande traverse la vallée de la Saulx. Dans quatre villages, les hommes sont rassemblés et abattus, et des maisons sont incendiées.",
+      "victimes": "86 habitants tués dans les villages de la vallée de la Saulx, selon la préfecture de la Meuse ; cinq communes en portent la mémoire. Des maisons sont incendiées.",
+      "recit": "En retraite, une division blindée allemande traverse la vallée de la Saulx. Dans les villages de la vallée, les hommes sont rassemblés et abattus, et des maisons sont incendiées.",
       "sources": [
         {
           "titre": "Préfecture de la Meuse — Commémoration des massacres de la vallée de la Saulx",
