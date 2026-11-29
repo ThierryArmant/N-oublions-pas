@@ -8,7 +8,7 @@ Code de sortie 1 s'il reste au moins une erreur.
 import json, re, sys, datetime, collections, pathlib
 
 FICHIER = pathlib.Path(__file__).resolve().parent.parent / "rafles-massacres.json"
-TYPES = {"rafle", "massacre", "otages", "represailles"}
+TYPES = {"rafle", "massacre", "otages", "represailles", "internement"}
 ETATS = {"complet", "partiel", "a-saisir", "aucune-liste"}
 erreurs, avertissements = [], []
 
@@ -40,8 +40,10 @@ for i, n in ids.items():
 for e in evts:
     i = e.get("id") or "?"
     recense = e.get("niveau") == "recense"
+    camp = e.get("type") == "internement"
     if e.get("niveau") not in (None, "recense"): err(i, "niveau : laisser absent (fiche détaillée) ou mettre « recense »")
     obligatoires = ("id", "type", "date", "commune", "departement", "position", "victimes", "nombre", "sources", "annee") if recense else ("id", "type", "titre", "date", "commune", "departement", "position", "victimes", "nombre", "recit", "sources", "etatNoms", "noms", "annee")
+    if camp: obligatoires = tuple(c for c in obligatoires if c not in ("etatNoms", "noms"))
     for champ in obligatoires:
         if champ not in e: err(i, f"champ manquant : {champ}")
     if not re.fullmatch(r"[a-z0-9-]+", i): err(i, "l’identifiant ne doit contenir que des minuscules, chiffres et tirets")
@@ -59,7 +61,8 @@ for e in evts:
         err(i, "position doit être [latitude, longitude]")
     elif not (41 <= p[0] <= 51.2 and -5.3 <= p[1] <= 9.7):
         err(i, f"position hors de France métropolitaine : {p} (latitude et longitude inversées ?)")
-    if not isinstance(e.get("nombre"), int) or e.get("nombre", 0) <= 0: err(i, "« nombre » doit être un entier positif")
+    if camp and e.get("nombre") is None: avert(i, "camp d’internement : nombre d’internés à sourcer")
+    elif not isinstance(e.get("nombre"), int) or e.get("nombre", 0) <= 0: err(i, "« nombre » doit être un entier positif")
     if not re.fullmatch(r"\d{2}|2[AB]|97\d", str(e.get("departement", ""))): err(i, "département : deux chiffres, 2A/2B ou 97x")
     rec = e.get("recit", "")
     if not recense and len(rec) < 120: avert(i, "récit très court")
@@ -78,7 +81,7 @@ for e in evts:
     ln = e.get("listeNoms")
     if ln is not None and not (isinstance(ln, dict) and ln.get("titre") and str(ln.get("url", "")).startswith("https://")):
         err(i, "listeNoms mal formé (titre + url https, ou null)")
-    etat = e.get("etatNoms", "aucune-liste" if recense else None)
+    etat = e.get("etatNoms", "aucune-liste" if (recense or camp) else None)
     if etat not in ETATS: err(i, f"etatNoms inconnu : {etat}")
     noms = e.get("noms") or []
     if etat == "complet" and not noms: err(i, "etatNoms = complet mais aucun nom saisi")

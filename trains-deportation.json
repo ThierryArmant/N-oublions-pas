@@ -2,7 +2,8 @@
   "miseAJour": "2026-11-29",
   "familles": {
     "juifs": "Convois de déportation des Juifs",
-    "repression": "Transports de la répression (résistants, otages, raflés)"
+    "repression": "Transports de la répression (résistants, otages, raflés)",
+    "tsiganes": "Déportation des Tsiganes"
   },
   "camps": [
     {
@@ -3667,6 +3668,66 @@
       ]
     },
     {
+      "id": "convoi-z-malines-1944",
+      "famille": "tsiganes",
+      "numero": "Convoi Z (Malines)",
+      "nom": "Le convoi des Tsiganes",
+      "dateDepart": "1944-01-15",
+      "dateArrivee": "1944-01-17",
+      "depart": "Malines, caserne Dossin (Belgique)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 351,
+      "survivants": 32,
+      "enfants": 160,
+      "etapes": [
+        {
+          "lieu": "Malines, caserne Dossin (Belgique)",
+          "position": [
+            51.0337,
+            4.4795
+          ],
+          "date": "1944-01-15",
+          "note": "départ ; les personnes arrêtées dans le Nord–Pas-de-Calais y ont été regroupées avec celles de Belgique"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": "1944-01-17",
+          "note": "arrivée ; internement dans le « camp des familles » tsigane de Birkenau"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "À l’automne 1943, plus de 350 hommes, femmes et enfants considérés comme « Tsiganes » sont arrêtés dans le Nord et le Pas-de-Calais, rattachés au commandement militaire allemand de Bruxelles, et en Belgique. Regroupés à la caserne Dossin de Malines, ils forment le convoi Z (pour Zigeuner) qui part le 15 janvier 1944, attelé au même train que le 23e convoi de Juifs de Belgique. C’est le seul convoi de déportation collective de Tsiganes depuis la France. Selon l’historien Denis Peschanski, 351 personnes sont déportées, dont 160 enfants de moins de quinze ans ; la SNCB en compte 352. Arrivés à Birkenau le 17 janvier, ils ne sont pas sélectionnés à l’arrivée mais enfermés dans le camp des familles, où la mortalité est très élevée ; la moitié a disparu avant la liquidation de ce camp, le 2 août 1944. 32 survivent. Ailleurs en France, les « Nomades » ont été internés dans des camps français (Montreuil-Bellay, Saliers, Rivesaltes…) : voir la carte des rafles et lieux de persécution.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Chemins de mémoire (ministère des Armées) — L’internement des Tsiganes en France, 1940-1946",
+          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/sort-juifs-tsiganes-6"
+        },
+        {
+          "titre": "Conseil de l’Europe — Le génocide des Roms en France",
+          "url": "https://www.coe.int/fr/web/roma-genocide/france"
+        },
+        {
+          "titre": "RomArchive — Voix des victimes, Belgique (convoi Z)",
+          "url": "https://romarchive.eu/en/voices-of-the-victims/belgium"
+        },
+        {
+          "titre": "SNCB — La déportation 1940-1945",
+          "url": "https://www.belgiantrain.be/fr/about-sncb/40-45/deportation"
+        },
+        {
+          "titre": "AFMD 44 — Fiche biographique de Paul Taicon (convoi Z)",
+          "url": "https://afmd44.org/wp-content/FichesBIO/pdf/TAICON_PAUL.pdf"
+        }
+      ]
+    },
+    {
       "id": "transport-i-171-1944",
       "famille": "repression",
       "numero": "Transport I.171 (Livre-Mémorial)",
@@ -6107,6 +6168,14 @@
     "source": {
       "titre": "Fondation pour la mémoire de la déportation — Le Livre-Mémorial",
       "url": "https://fondationmemoiredeportation.com/livre-memorial/"
+    },
+    "tsiganes": {
+      "documentes": "convoi Z",
+      "note": "En France, les « Nomades » ont surtout été internés (près de 6 700 personnes dans une trentaine de camps, 1940-1946). Le seul convoi de déportation collective concerne des Tsiganes arrêtés dans le Nord–Pas-de-Calais et en Belgique : le convoi Z.",
+      "source": {
+        "titre": "Mémorial de la Shoah — L’internement des nomades, une histoire française (1940-1946)",
+        "url": "https://www.memorialdelashoah.org/wp-content/uploads/2026/07/nomades-kakemono-cartons.pdf"
+      }
     }
   }
 }
