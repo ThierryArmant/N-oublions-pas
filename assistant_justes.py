@@ -522,7 +522,126 @@ def notices():
         facts="Le bulletin Guerrilleros n° 137 reproduit les chiffres du Livre-Mémorial mis à jour le 24 octobre 2014 : 660 hommes et 64 femmes recensés, dont 160 évasions au total durant un transport ou en déportation, sans ventilation par sexe. L’ajout de 68 identités concerne le passage du décompte masculin de 592 à 660. Ce recensement est distinct du chiffre indiqué pour le départ par les Archives de Toulouse.",
         source=BULLETIN_EFFECTIFS, link=BULLETIN_EFFECTIFS,
     )
-    return [*entries.values(), *portraits(), *temoignages(page), *rubriques_site(page), *notices_cartes(), trajet, vernet, recensement]
+    return [*entries.values(), *portraits(), *temoignages(page), *rubriques_site(page), *notices_cartes(), trajet, vernet, recensement,
+            *notices_connaissances(), *notices_camps(), *notices_bilan_trains(), *notices_pages()]
+
+
+def notices_connaissances():
+    """Repères généraux et mode d’emploi (memo-connaissances.json)."""
+    try:
+        entrees = json.loads((HERE / "memo-connaissances.json").read_text(encoding="utf-8"))["entrees"]
+    except (OSError, ValueError, KeyError):
+        LOGGER.warning("Connaissances de Mémo indisponibles")
+        return
+    try:
+        justes = sum(1 for r in json.loads((HERE / "justes-france.json").read_text(encoding="utf-8"))["personnes"] if len(r) > 10 and r[10])
+    except (OSError, ValueError, KeyError):
+        justes = 0
+    for e in entrees:
+        faits = e["facts"]
+        if e["id"] == "juste-parmi-les-nations" and justes:
+            faits += f" La carte des Justes du site présente {justes} Justes parmi les Nations reconnus en France, avec leur année de reconnaissance."
+        yield dict(label=e["label"], place="", facts=faits, terms=e.get("terms", ""), surname="",
+                   rubrique="Repères et mode d’emploi", source=e.get("source") or e["link"], link=e["link"],
+                   reconnu=e["id"] == "juste-parmi-les-nations")
+
+
+def repere_direct(question):
+    """Questions de définition ou d’aide : réponse directe depuis memo-connaissances.json."""
+    try:
+        entrees = json.loads((HERE / "memo-connaissances.json").read_text(encoding="utf-8"))["entrees"]
+    except (OSError, ValueError, KeyError):
+        return []
+    for e in entrees:
+        if any(re.search(motif, question, re.IGNORECASE) for motif in e.get("questions", [])):
+            item = next((n for n in notices_connaissances() if n["label"] == e["label"]), None)
+            if item:
+                return [(item["facts"], "Voir sur le site", item["link"])] + (
+                    [("", "Consulter la source", e["source"])] if e.get("source") else [])
+    return []
+
+
+def notices_camps():
+    """Une notice par camp ou lieu de destination de la carte des trains."""
+    try:
+        donnees = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    types = donnees.get("types", {})
+    trains = donnees.get("trains", [])
+    for camp in donnees.get("camps", []):
+        convois = [t for t in trains if camp["id"] in t.get("destinations", [])]
+        effectif = sum(t.get("deportes") or 0 for t in convois)
+        effectif_lisible = f"{effectif:,}".replace(",", "\u202f")
+        faits = " · ".join(filter(None, (
+            types.get(camp.get("type"), ""), camp.get("lieu"),
+            f"Ouverture : {camp['ouverture']}" if camp.get("ouverture") else "",
+            f"Libération : {camp['liberation']}" if camp.get("liberation") else "",
+            camp.get("description"),
+            (f"La carte documente {len(convois)} convoi{'s' if len(convois) > 1 else ''} vers ce lieu, "
+             f"soit {effectif_lisible} personnes au départ selon les fiches." if convois else ""),
+        )))
+        source = (camp.get("source") or {}).get("url", "")
+        yield dict(label=camp["nom"], place=camp.get("lieu", ""), facts=faits,
+                   terms="camp camps destination " + types.get(camp.get("type"), ""), surname="",
+                   rubrique="Camps et lieux de destination", source=source,
+                   link=SITE + "trains.html#camp-" + quote(camp["id"]))
+
+
+def notices_bilan_trains():
+    """Encadrés « Où en est la carte ? » et « Les autres victimes de la déportation »."""
+    try:
+        donnees = json.loads((HERE / "trains-deportation.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    trains = donnees.get("trains", [])
+    b = donnees.get("bilanNational")
+    if b:
+        n = lambda x: f"{x:,}".replace(",", "\u202f")
+        doc = lambda f=None: sum(t.get("deportes") or 0 for t in trains if f is None or t.get("famille") == f)
+        familles = donnees.get("familles", {})
+        detail = " ; ".join(f"{familles.get(f, f)} : {sum(t.get('famille') == f for t in trains)} trains, {n(doc(f))} personnes"
+                            for f in familles)
+        faits = (f"Le Livre-Mémorial recense {n(b['total'])} personnes déportées depuis la France, dont {n(b['juifs'])} en tant que Juifs "
+                 f"et {n(b['repression'])} principalement par mesure de répression. Ce total comprend {n(b.get('reich', 0))} départs recensés depuis le Reich "
+                 f"et {n(b.get('nonClasses', 0))} dossiers sans transport identifié, qui ne peuvent pas figurer sur la carte. "
+                 f"La carte des trains documente {len(trains)} trains et {n(doc())} personnes au départ. Détail par famille : {detail}. "
+                 "Le recensement de la carte est en cours.")
+        yield dict(label="Combien de déportés de France ? Le bilan de la carte", place="France",
+                   facts=faits, terms="combien nombre total deportes deportees bilan national juifs repression chiffres carte trains convois",
+                   surname="", rubrique="Repères historiques", source=b.get("source", {}).get("url", ""),
+                   link=SITE + "trains.html#bilan")
+    for v in donnees.get("autresVictimes", []):
+        sources = [s["url"] for s in v.get("sources", []) if s.get("url")]
+        yield dict(label=v["titre"] + " (autres victimes de la déportation)", place="", facts=v["texte"],
+                   terms="deportes deportation victimes autres categories", surname="",
+                   rubrique="Autres victimes de la déportation", source=next(iter(sources), ""),
+                   liens=tuple(sources), link=SITE + "trains.html#autres")
+
+
+PAGES_SITE = (
+    ("bleuet.html", "Le Bleuet de France", "bleuet bleuets fleur symbole pourquoi origine histoire coquelicot souvenir anciens combattants 11 novembre 8 mai"),
+    ("ange-alvarez.html", "Ange Alvarez, fiche historique", "alvarez ange angel evasion"),
+    ("marie-damiani.html", "Marie Damiani", "damiani"),
+    ("luis-ortiz-de-la-torre.html", "Luis Ortiz de la Torre", "ortiz torre luis"),
+)
+
+
+def notices_pages():
+    """Pages autonomes du site, indexées par leur texte visible."""
+    for fichier, titre, termes in PAGES_SITE:
+        try:
+            page = (HERE / fichier).read_text(encoding="utf-8")
+        except OSError:
+            continue
+        corps = re.sub(r"<(script|style|header|nav|footer)\b[^>]*>.*?</\1>", "", page, flags=re.S | re.I)
+        blocs = [nettoyer_html(b) for b in re.findall(r"<(?:h[1-4]|p|li|blockquote|figcaption)\b[^>]*>(.*?)</(?:h[1-4]|p|li|blockquote|figcaption)>", corps, re.S)]
+        faits = "\n\n".join(b for b in blocs if len(b) > 2)
+        if not faits:
+            continue
+        liens = liens_html(corps)
+        yield dict(label=titre, place="", facts=faits, terms=termes, surname="", rubrique="Pages du site",
+                   source=next(iter(liens), SITE + fichier), liens=liens, link=SITE + fichier)
 
 
 def notices_cartes():
@@ -796,7 +915,7 @@ def question_de_suivi(question, historique):
 
 
 def repondre(question, question_initiale, emettre, st, setting):
-    bilan = (convois_enfants_vel_dhiv(question) or bilan_depart_convois(question) or bilan_rafles(question) or bilan_catalogue(question)) if question == question_initiale else []
+    bilan = (repere_direct(question) or convois_enfants_vel_dhiv(question) or bilan_depart_convois(question) or bilan_rafles(question) or bilan_catalogue(question)) if question == question_initiale else []
     if bilan:
         for phrase, libelle, lien in bilan:
             if phrase:

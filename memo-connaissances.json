@@ -1,0 +1,84 @@
+{
+  "_note": "Repères généraux et mode d’emploi indexés par Mémo. Une entrée = une notice : label, terms (mots que l’on peut taper), facts (texte sourcé), link (page du site), source (référence externe facultative). Les chiffres variables sont calculés par le code à partir des données du site, pas écrits ici.",
+  "entrees": [
+    {
+      "id": "aide-memo",
+      "label": "Mémo, mode d’emploi",
+      "terms": "memo aide comment marche fonctionne utiliser utilisation question poser chercher recherche assistant qui es tu toi",
+      "facts": "Mémo est l’assistant de recherche de N’oublions pas !. Il cherche dans les fiches du site : les déportés du Train fantôme (femmes et hommes), les Justes parmi les Nations et les sauveteurs, les témoignages, les rafles et villages martyrs, les trains de la déportation au départ de France et les camps. Pour une personne, indiquez son nom, et si possible son prénom, un lieu, une date ou un matricule. Pour un événement, indiquez le lieu ou la date. Mémo répond à partir des fiches et cite ses sources ; chaque réponse renvoie vers la fiche du site. Quand une information n’est pas documentée, Mémo le dit plutôt que de l’inventer. Vous pouvez relancer la question pour préciser.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/#home",
+      "questions": [
+        "\\bm[ée]mo\\b.*\\b(marche|fonctionne|utilise|sers|aide)",
+        "\\b(qui es[- ]tu|tu es qui|comment (te|vous) (utiliser|poser))",
+        "^\\s*aide\\s*\\??\\s*$"
+      ]
+    },
+    {
+      "id": "plan-du-site",
+      "label": "Ce que contient le site N’oublions pas !",
+      "terms": "site contient contenu rubriques rubrique plan menu sommaire onglets pages trouver quoi",
+      "facts": "N’oublions pas ! est construit par les élèves des classes défense et sécurité globales du collège Jean Giono avec leur professeur. Rubriques : le parcours du Train fantôme (Toulouse, 3 juillet 1944 – Dachau, 28 août 1944) ; les personnes (femmes et hommes du convoi, résistantes) ; les témoignages ; les camps ; la recherche dans les archives ; les Justes parmi les Nations, avec une carte et les récits de sauvetage ; le Bleuet de France ; la carte des rafles, villages martyrs et lieux d’internement ; la carte animée des trains de la déportation partis de France, avec les camps de destination.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/#home",
+      "questions": [
+        "\\b(qu.?y a.?t.?il|que contient|quoi) .*\\bsite\\b",
+        "\\bsite\\b.*\\b(contient|rubriques|sommaire|plan)\\b"
+      ]
+    },
+    {
+      "id": "juste-parmi-les-nations",
+      "label": "Qu’est-ce qu’un Juste parmi les Nations ?",
+      "terms": "juste justes nations definition titre medaille yad vashem reconnaissance reconnu sauveteur sauveteurs signifie veut dire",
+      "facts": "Le titre de Juste parmi les Nations est décerné au nom de l’État d’Israël par l’Institut Yad Vashem de Jérusalem, depuis 1963, à des personnes non juives qui ont aidé des Juifs pendant la Shoah, au péril de leur vie et sans contrepartie. Il est attribué après l’examen d’un dossier et de témoignages. Le site distingue les Justes reconnus des autres sauveteurs dont l’action est documentée sans reconnaissance officielle.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/?vue=justes#justes",
+      "source": "https://yadvashem-france.org/",
+      "questions": [
+        "\\b(qu.?est[- ]ce qu.?|c.?est quoi |d[ée]finition d.?)(un |une |les |le )?justes?\\b",
+        "^\\s*(un |les )?justes? parmi les nations\\s*\\??\\s*$",
+        "\\b(devenir|reconna[iî]t|d[ée]cern|attribu)\\w* .*\\bjustes?\\b",
+        "\\bdevien\\w*[- ]on\\b.*\\bjustes?\\b",
+        "\\bcombien (de|d.)\\s*justes\\b(?!.*\\b(cheminot|vaucluse|avignon|marseille|lyon|paris|département|ville|commune)\\w*)"
+      ]
+    },
+    {
+      "id": "vocabulaire-camps",
+      "label": "Camp de concentration, centre de mise à mort : le vocabulaire",
+      "terms": "camp camps concentration mise mort centre centres extermination difference definition vocabulaire genocide chambres gaz",
+      "facts": "Les historiens distinguent les camps de concentration, où les détenus sont soumis au travail forcé, à la faim et aux violences, des centres de mise à mort, conçus pour assassiner dès leur arrivée les personnes déportées. L’expression « camp d’extermination », longtemps employée, est remplacée par « centre de mise à mort ». Auschwitz-Birkenau et Majdanek étaient à la fois des camps de concentration et des centres de mise à mort ; Sobibor, Treblinka, Belzec et Chelmno étaient des centres de mise à mort. Le fort IX de Kaunas et la prison Patarei de Tallinn étaient des lieux de détention et d’exécution.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/trains.html",
+      "questions": [
+        "\\b(diff[ée]rence|d[ée]finition|qu.?est[- ]ce qu.?|c.?est quoi).*\\b(camp de concentration|centre de mise [àa] mort|camp d.?extermination)"
+      ]
+    },
+    {
+      "id": "persecution-repression",
+      "label": "Déportation de persécution, déportation de répression",
+      "terms": "persecution repression difference deportes deportation juifs resistants otages politiques raciale definition familles",
+      "facts": "On distingue la déportation de persécution, qui frappe des personnes pour ce qu’elles sont (les Juifs, et dans certains cas les Tsiganes), et la déportation de répression, qui frappe des personnes pour ce qu’elles ont fait ou pour l’exemple : résistants, opposants, otages, raflés, condamnés par les tribunaux allemands, déportés « Nuit et Brouillard ». La page des trains les présente en familles distinctes, chacune avec sa couleur.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/trains.html",
+      "questions": [
+        "\\b(diff[ée]rence|d[ée]finition|qu.?est[- ]ce).*\\b(pers[ée]cution|r[ée]pression)\\b"
+      ]
+    },
+    {
+      "id": "livre-memorial",
+      "label": "Le Livre-Mémorial de la Fondation pour la mémoire de la déportation",
+      "terms": "livre memorial fmd fondation memoire deportation liste noms transports reference i bddm",
+      "facts": "Le Livre-Mémorial, établi par la Fondation pour la mémoire de la déportation, recense nominativement les déportés de France arrêtés par mesure de répression et, dans certains cas, de persécution. Chaque transport y porte une référence (par exemple I.261 pour le Train fantôme). La page des trains s’appuie sur ses listes nominatives pour les effectifs et le nombre de rentrés.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/trains.html",
+      "source": "https://www.bddm.org/liv/recherche.php",
+      "questions": [
+        "\\b(qu.?est[- ]ce|c.?est quoi).*\\blivre[- ]m[ée]morial\\b"
+      ]
+    },
+    {
+      "id": "village-martyr",
+      "label": "Rafle, village martyr : de quoi parle la carte ?",
+      "terms": "rafle rafles village villages martyr martyrs massacre massacres otages represailles definition carte signifie",
+      "facts": "Une rafle est une arrestation collective organisée ; la carte distingue les rafles de Juifs et les rafles de représailles. Un village martyr est une localité dont des habitants ont été massacrés par les forces allemandes, souvent en représailles contre la Résistance, comme Oradour-sur-Glane ou Tulle. La carte présente aussi les exécutions d’otages et les camps d’internement des familles dites « nomades ». Les filtres de la carte et la liste en dessous fonctionnent ensemble.",
+      "link": "https://thierryarmant.github.io/N-oublions-pas/rafles.html",
+      "questions": [
+        "\\b(qu.?est[- ]ce qu.?|c.?est quoi |d[ée]finition d.?)(un |une |les )?(village martyr|rafle)s?\\b"
+      ]
+    }
+  ]
+}

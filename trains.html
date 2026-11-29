@@ -518,6 +518,8 @@ function construire(){
   choisirAnnee(0);
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
   if(cible) setTimeout(()=>{animer(cible,true);},400);
+  const h=decodeURIComponent(location.hash.slice(1)), camp=h.startsWith('camp-') && donnees.camps.find(c=>c.id===h.slice(5));
+  if(camp) setTimeout(()=>{ if([...filtreCamp.options].some(o=>o.value===camp.id)){filtreCamp.value=camp.id;actualiser();} ficheCamp(camp); document.getElementById('carte').scrollIntoView({block:'center'}); },400);
 }
 function autresVictimes(){
   const z=document.getElementById('autres'), g=z.querySelector('.grille'), L=donnees.autresVictimes||[]; if(!L.length) return;
