@@ -75,7 +75,7 @@ Le journal est commun : chaque poste y ajoute une ligne datée à la fin de chaq
 
 - [x] Page `rafles.html`, carte, curseur des années, fiches, recherche (29/11/2026).
 - [x] Script de contrôle `scripts/verifier-rafles.py` (29/11/2026).
-- [ ] Liens entre les deux parties du site : depuis une rafle vers les Justes qui ont sauvé des personnes visées (Vél d’Hiv, Vénissieux, Nice), et inversement.
+- [x] Liens entre les deux parties du site : fiches Vél d’Hiv, Vénissieux et Nice 1943 → Justes filtrés par réseau ; filtre réseau des Justes → fiche de la rafle (29/11/2026).
 - [ ] Vérifier chaque saisie du poste A contre sa source avant de la considérer comme acquise (contrôle par échantillon : au moins 10 noms par liste, et tous les chiffres).
 - [ ] Ajouter des événements manquants, après accord du responsable du projet (une ligne au journal pour chaque ajout).
 
@@ -83,3 +83,4 @@ Le journal est commun : chaque poste y ajoute une ligne datée à la fin de chaq
 
 - 29/11/2026 — Lancement. Choix des quatre catégories (rafles de Juifs, villages martyrs, otages, représailles), page à part avec carte et curseur des années. Format des données fixé ci-dessus.
 - 29/11/2026 — Première version en ligne : `rafles.html`, 36 événements (14 rafles de Juifs, 11 massacres de civils, 8 exécutions d’otages et de prisonniers, 3 rafles de représailles), tuile sur l’accueil. Liste complète des noms pour Izieu (51 personnes, d’après Yad Vashem et S. Klarsfeld). Écarts de chiffres signalés dans les fiches (Bordeaux, Saint-Claude, Murat, Marseille).
+- 29/11/2026 — Poste B : répartition du travail écrite ci-dessus, script `scripts/verifier-rafles.py` (0 erreur, 8 avertissements : 6 fiches à sourcer hors Wikipédia, 2 récits courts), liens rafles ↔ Justes. Le poste A peut commencer par les sources des six fiches.

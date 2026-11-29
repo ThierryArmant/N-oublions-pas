@@ -500,6 +500,8 @@ html:not(.vue-justes) #justes{display:none}
 #justes-lieu-filtre{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0;padding:6px 10px;border-left:4px solid #b3202a;background:#fff8ec}
 #justes-lieu-filtre[hidden]{display:none}
 #justes .justes-renvoi{font-weight:650;color:#7a1f1f;text-decoration:underline dotted;text-underline-offset:3px}
+#justes-lien-rafle{margin:6px 0;padding:6px 10px;border-left:4px solid #163754;background:#eef3f8}
+#justes-lien-rafle a{color:#163754;font-weight:600}
 #justes-lieu-filtre button{padding:3px 9px;border:1px solid #7a1f1f;border-radius:5px;background:#fff;color:#7a1f1f;cursor:pointer}
 .memo-accueil{grid-column:1/-1;padding:14px 18px;border-radius:10px;background:#eaf1f7;color:#163754;border-left:4px solid #4778a8}
 .hero .memo-accueil p{margin:0 0 4px;font-size:inherit;max-width:none}
@@ -919,6 +921,7 @@ window.addEventListener("message", (event) => {
 </div>
 <p class="justes-options"><span><label for="justes-dossiers-illustres"><input type="checkbox" id="justes-dossiers-illustres"> Afficher seulement les fiches avec un récit et une photo identifiée</label><button type="button" class="justes-info justes-info-gauche" aria-label="Aide : Ne garde que les fiches qui ont à la fois un récit et une photographie identifiée du Juste." data-aide="Ne garde que les fiches qui ont à la fois un récit et une photographie identifiée du Juste.">i</button></span><span><label for="justes-dans-recits"><input type="checkbox" id="justes-dans-recits"> Chercher aussi un mot dans les récits (lieu, objet, événement…)</label><button type="button" class="justes-info" aria-label="Aide : Cochez pour trouver un mot qui n’apparaît que dans l’histoire du sauvetage : « grenier », « faux papiers », « couvent », « Trocmé »… Les noms des Justes et des personnes aidées sont trouvés sans cocher." data-aide="Cochez pour trouver un mot qui n’apparaît que dans l’histoire du sauvetage : « grenier », « faux papiers », « couvent », « Trocmé »… Les noms des Justes et des personnes aidées sont trouvés sans cocher.">i</button></span></p>
 <p id="justes-lieu-filtre" hidden><span>Lieu choisi sur la carte :</span> <strong></strong><button type="button">Retirer ce filtre</button></p>
+<p id="justes-lien-rafle" hidden></p>
 <p id="justes-compteur" role="status"></p>
 <div id="justes-resultats" class="results"></div>
 <div class="men-pagination" aria-label="Pagination des Justes"><button type="button" id="justes-precedentes">← Précédentes</button><span id="justes-page"></span><button type="button" id="justes-suivantes">Suivantes →</button></div>
@@ -2128,6 +2131,16 @@ hquery.addEventListener('input',()=>{menPage=0;renderHommes()});document.getElem
    const demande = parametresFiches.get('region');
    departement.value = demande && regionsFrance[demande] ? 'region:'+demande : valeur;
  }
+ const rafleDuReseau = {'vel-dhiv':['vel-dhiv-1942','la rafle du Vél d’Hiv (16-17 juillet 1942)'],'venissieux':['venissieux-1942','la rafle d’août 1942 et le camp de Vénissieux'],'marcel':['nice-1943','la traque des Juifs à Nice en 1943']};
+ const lienRafle = document.getElementById('justes-lien-rafle');
+ function majLienRafle(){
+   const r = rafleDuReseau[reseau.value];
+   lienRafle.hidden = !r;
+   if(!r) return;
+   const a = el('a','Comprendre ce contexte : '+r[1]+' →');
+   a.href = 'rafles.html#'+r[0];
+   lienRafle.replaceChildren(a);
+ }
  function remplirReseaux(){
    const valeur = reseau.value || parametresFiches.get('reseau') || '';
    const options = reseauxConnus.map(([cle,label])=>[cle,label,fiches.filter(p=>reseauxFiche(p).includes(cle)).length]).filter(([,,n])=>n);
@@ -2486,7 +2499,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  departement.addEventListener('change',()=>{reprendreRecherche();carteAPI?.zoomTerritoire()});
  taillePage.addEventListener('change',reprendreRecherche);
  dossiersIllustres.addEventListener('change',reprendreRecherche);
- reseau.addEventListener('change',()=>{reprendreRecherche();carteAPI?.majPunaises()});
+ reseau.addEventListener('change',()=>{reprendreRecherche();carteAPI?.majPunaises();majLienRafle()});
  dansRecits.addEventListener('change',reprendreRecherche);
  precedentes.onclick=()=>allerPage(-1);
  suivantes.onclick=()=>allerPage(1);
@@ -2822,6 +2835,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  }).finally(()=>{
    remplirRegions();
    remplirReseaux();
+   majLienRafle();
    reprendreRecherche();
    preparerCarte();
    if(parametresFiches.get('dossier')) {montrerDossier(parametresFiches.get('dossier').toUpperCase());return;}
