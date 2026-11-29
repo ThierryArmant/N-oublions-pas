@@ -53,6 +53,8 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 #panneau .convois button{display:block;width:100%;margin:4px 0;text-align:left}
 .camp-nom{background:#1b1b1bd9;color:#fff;border:0;box-shadow:none;font:600 10px system-ui;padding:2px 5px}
 .camp-nom:before{display:none}
+.nom-camp-carte{position:absolute;white-space:nowrap;pointer-events:none;border-radius:3px}
+#carte.noms-camps-masques .nom-camp-carte{visibility:hidden}
 .depart-marque{background:none;border:0}
 .depart-marque span{display:block;box-sizing:border-box;width:8px;height:8px;margin:3px;border-radius:50%;background:#fff;border:1.5px solid #333}
 .num-etape{background:none;border:0}.num-etape span{display:grid;place-items:center;box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:#fffaf0;border:2px solid var(--c,#333);color:#111;font:700 10px/1 system-ui;box-shadow:0 1px 3px #0006;cursor:pointer}.num-etape.actuelle span{background:var(--c,#333);color:#fff;transform:scale(1.25)}
@@ -435,11 +437,45 @@ function construire(){
   const styleType = {'concentration':'background:#1b1b1b;transform:rotate(45deg)','concentration-mise-a-mort':'background:#b3202a;transform:rotate(45deg)','mise-a-mort':'background:#b3202a','prison-execution':'background:#5a4a3a;border-radius:50%'};
   const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=1100;d.innerHTML='<summary>Les camps</summary><div class="legende-lignes">'+Object.entries(donnees.types).map(([k,l])=>'<div><span class="t" style="'+styleType[k]+'"></span>'+l+'</div>').join('')+'</div><p class="legende-note">Zones : Reich, Pologne occupée, pays baltes occupés.</p>';L.DomEvent.disableClickPropagation(d);return d;}});
   new Legende({position:'topright'}).addTo(carte);
+  const nomsCamps = [];
   for(const c of donnees.camps){
     const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque camp-'+c.type,iconSize:[16,16],html:'<span></span>'}),alt:c.nom+' — '+donnees.types[c.type],riseOnHover:true,zIndexOffset:300}).addTo(carte);
+    const nom = L.DomUtil.create('span','camp-nom nom-camp-carte',carte.getPane('tooltipPane'));
+    nom.textContent=c.nom;
+    nom.setAttribute('aria-hidden','true');
+    nomsCamps.push({camp:c,nom});
+    m.on('tooltipopen',()=>{ for(const {nom} of nomsCamps) nom.style.opacity='0'; });
+    m.on('tooltipclose',()=>{ for(const {nom} of nomsCamps) nom.style.opacity=''; });
     m.bindTooltip(c.nom,{direction:'top',className:'camp-nom',offset:[0,-8]});
     m.on('click',()=>ficheCamp(c));
   }
+
+  function placerNomsCamps(){
+    const taille = carte.getSize();
+    const points = nomsCamps.map(({camp})=>carte.latLngToContainerPoint(camp.position));
+    const occupe = points.map(p=>[p.x-10,p.y-10,p.x+10,p.y+10]);
+    for(const [i,{nom}] of nomsCamps.entries()){
+      const p = points[i], largeur = nom.offsetWidth, hauteur = nom.offsetHeight, marge = 11;
+      const positions = [
+        [p.x+marge,p.y-hauteur/2], [p.x-marge-largeur,p.y-hauteur/2],
+        [p.x-largeur/2,p.y-marge-hauteur], [p.x-largeur/2,p.y+marge]
+      ];
+      const position = positions.find(([x,y])=>
+        x>=3 && y>=3 && x+largeur<=taille.x-3 && y+hauteur<=taille.y-3 &&
+        occupe.every(([g,h,d,b])=>x+largeur+3<=g || x-3>=d || y+hauteur+3<=h || y-3>=b)
+      );
+      nom.style.visibility=position?'':'hidden';
+      if(position){
+        const [x,y]=position;
+        L.DomUtil.setPosition(nom,carte.containerPointToLayerPoint(L.point(x,y)));
+        occupe.push([x,y,x+largeur,y+hauteur]);
+      }
+    }
+  }
+  carte.on('moveend resize',placerNomsCamps);
+  carte.on('zoomstart',()=>carte.getContainer().classList.add('noms-camps-masques'));
+  carte.on('zoomend',()=>carte.getContainer().classList.remove('noms-camps-masques'));
+  placerNomsCamps();
   groupeTrajets = L.layerGroup().addTo(carte);
   document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
   const cur=document.getElementById('annee'), txt=document.getElementById('annee-texte');
