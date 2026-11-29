@@ -1,5 +1,6 @@
 import ipaddress
 import json
+import logging
 import os
 import re
 import socket
@@ -13,6 +14,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
+
+LOGGER = logging.getLogger(__name__)
 
 HERE = Path(__file__).resolve().parent
 SITE = "https://thierryarmant.github.io/N-oublions-pas/"
@@ -418,9 +421,38 @@ def cheminots_reconnus(question):
     return results
 
 
+def extraits_pertinents(question, item, limite):
+    faits = item["facts"]
+    if len(faits) <= limite:
+        return faits
+    mots = tokens(question)
+    morceaux = []
+    feuillet = ""
+    for bloc in faits.split("\n\n"):
+        repere = re.match(r"(Transcription, feuillet \d+ :)\s*", bloc)
+        if repere:
+            feuillet = repere[1] + " "
+            bloc = bloc[repere.end():]
+        for fragment in re.split(r"(?<=[.!?])\s+", bloc):
+            if fragment.strip():
+                morceaux.append((len(mots & tokens(fragment)), feuillet + fragment))
+    meilleurs = sorted(enumerate(morceaux), key=lambda paire: paire[1][0], reverse=True)
+    retenus = []
+    disponible = limite
+    for ordre, (_, fragment) in meilleurs[:8]:
+        if len(fragment) + 1 <= disponible:
+            retenus.append((ordre, fragment))
+            disponible -= len(fragment) + 1
+    texte = "\n".join(fragment for _, fragment in sorted(retenus))
+    return (texte or faits)[:limite]
+
+
 def albert(question, results, key, model):
+    # Répartir le budget entre les références conserve plusieurs témoins dans la requête.
+    limite = min(1800, 6800 // max(len(results), 1))
     context = [
-        {"reference": index, **{field: item[field] for field in ("label", "place", "rubrique")}, "facts": item["facts"][:6500] if item.get("transcrit") else item["facts"][:3000]}
+        {"reference": index, **{field: item[field] for field in ("label", "place", "rubrique")},
+         "facts": extraits_pertinents(question, item, limite)}
         for index, item in enumerate(results, start=1)
     ]
     body = json.dumps({
@@ -446,7 +478,7 @@ def albert(question, results, key, model):
             )},
             {"role": "user", "content": json.dumps({"question": question, "notices": context}, ensure_ascii=False)}
         ],
-        "max_tokens": 850
+        "max_tokens": 500
     }).encode()
     request = Request(API, body, {"Authorization": "Bearer " + key, "Content-Type": "application/json"})
     with urlopen(request, timeout=20) as response:
@@ -581,25 +613,36 @@ def main():
                 return
             key = setting("ALBERT_API_KEY")
             model = setting("ALBERT_MODEL")
+            question_affichee.text(question)
+            notices_locales = results
+            references = list(enumerate(notices_locales[:4], start=1))
+            decision = None
             if key and model:
                 try:
-                    results = enrichir_sources(question, results)
+                    results = enrichir_sources(question, notices_locales)
+                except Exception:
+                    LOGGER.exception("Mémo : échec de la consultation des liens")
+                    results = notices_locales
+                try:
                     decision = albert(question, results, key, model)
-                    if decision["status"] == "refuse":
-                        st.info("Mémo répond aux questions historiques à partir des documents de N’oublions pas !")
-                        return
-                    question_affichee.text(question)
-                    st.write(decision["message"])
-                    if decision["status"] == "clarify":
-                        return
-                    references = [(index, item) for index, item in enumerate(results, start=1)
-                                  if index in decision["citations"]]
-                except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError):
-                    st.info("Mémo est momentanément indisponible.")
+                except (HTTPError, URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as erreur:
+                    LOGGER.warning("Mémo : Albert, %s (HTTP %s)",
+                                   type(erreur).__name__, getattr(erreur, "code", "—"))
+                if decision and decision["status"] == "refuse":
+                    st.info("Mémo répond aux questions historiques à partir des documents de N’oublions pas !")
                     return
+            if decision and decision["status"] == "answer":
+                st.write(decision["message"])
+                references = [(index, item) for index, item in enumerate(results, start=1)
+                              if index in decision["citations"]]
             else:
-                st.info("La rédaction avec Albert est en attente de configuration.")
-                return
+                st.info("La synthèse automatique est indisponible. Voici les extraits et les fiches retrouvés.")
+                transcrits = [(index, item) for index, item in enumerate(notices_locales, start=1)
+                              if item.get("transcrit")]
+                references = (transcrits or references)[:6]
+                for index, item in references:
+                    st.text(f"[{index}] {item['label']}")
+                    st.text(extraits_pertinents(question, item, 750))
         st.subheader("Fiches en rapport avec la réponse")
         for _, item in references:
             if item["rubrique"] == "Sources liées":
