@@ -897,7 +897,7 @@ window.addEventListener("message", (event) => {
 </div>
 <p id="justes-carte-contexte" class="justes-carte-contexte" aria-live="polite"></p>
 <div id="justes-carte" role="region" aria-label="Carte des lieux de sauvetage en France"></div>
-<p class="note"><span id="justes-carte-compte"></span>Le curseur montre les sauvetages en cours l’année choisie, d’après la période indiquée dans chaque fiche. Cliquez sur une punaise pour voir les Justes du lieu, puis sur un nom pour ouvrir sa fiche. La commune est celle de la notice : il s’agit le plus souvent du lieu du sauvetage, parfois du lieu de résidence du Juste. Le tracé des zones est simplifié et donné à titre indicatif : ligne de démarcation (juin 1940 – mars 1943), zone d’occupation italienne (novembre 1942 – septembre 1943), Alsace-Moselle annexée de fait, Nord et Pas-de-Calais rattachés au commandement militaire de Bruxelles.</p>
+<p class="note"><span id="justes-carte-compte"></span>Le curseur montre les sauvetages qui commencent l’année choisie, d’après la période indiquée dans chaque fiche : chaque Juste n’apparaît qu’une fois. Cliquez sur une punaise pour voir les Justes du lieu, puis sur un nom pour ouvrir sa fiche. La commune est celle de la notice : il s’agit le plus souvent du lieu du sauvetage, parfois du lieu de résidence du Juste. Le tracé des zones est simplifié et donné à titre indicatif : ligne de démarcation (juin 1940 – mars 1943), zone d’occupation italienne (novembre 1942 – septembre 1943), Alsace-Moselle annexée de fait, Nord et Pas-de-Calais rattachés au commandement militaire de Bruxelles.</p>
 </details>
 <p class="intro">Recherchez les Justes de France par nom ou département. Les fiches accompagnées d’un récit précisent qui a été aidé, où et comment.</p>
 <div class="justes-filtres" role="search" aria-label="Rechercher dans la galerie des Justes">
@@ -2630,13 +2630,13 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
    if(reseau.value && !reseauxFiche(p).includes(reseau.value)) return false;
    if(!anneeCarte) return true;
    const a = anneesFiche(p);
-   return !!a && a[0] <= anneeCarte && anneeCarte <= a[1];
+   return !!a && a[0] === anneeCarte;
  }
  function contenuPopup(lieu,liste){
    const div = document.createElement('div');
    div.className = 'justes-popup';
    const n = liste.length;
-   div.append(el('strong',lieu.commune+(lieu.territoire ? ' · '+lieu.territoire : '')),el('span',n+(n>1 ? ' Justes' : ' Juste')+(anneeCarte ? ' en '+anneeCarte : '')));
+   div.append(el('strong',lieu.commune+(lieu.territoire ? ' · '+lieu.territoire : '')),el('span',n+(n>1 ? ' Justes' : ' Juste')+(anneeCarte ? ' · sauvetage commencé en '+anneeCarte : '')));
    const ul = document.createElement('ul');
    for(const p of liste.slice(0,12)){
      const li = document.createElement('li');
@@ -2733,7 +2733,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      }
      groupes.clearLayers();
      groupes.addLayers(marqueurs);
-     if(carteNote) carteNote.textContent = justes.toLocaleString('fr-FR')+' Justes sur '+marqueurs.length.toLocaleString('fr-FR')+' lieux'+(anneeCarte ? ' en '+anneeCarte : '')+(reseau.value ? ' pour le filtre « '+reseau.selectedOptions[0].textContent.replace(/ \(\d+\)$/,'')+' »' : '')+'. '+(anneeCarte && sansAnnee ? 'Les '+sansAnnee+' fiches sans année précise n’apparaissent que dans la vue « Toute la période ». ' : '');
+     if(carteNote) carteNote.textContent = justes.toLocaleString('fr-FR')+' Justes sur '+marqueurs.length.toLocaleString('fr-FR')+' lieux'+(anneeCarte ? ' pour les sauvetages commencés en '+anneeCarte : '')+(reseau.value ? ' pour le filtre « '+reseau.selectedOptions[0].textContent.replace(/ \(\d+\)$/,'')+' »' : '')+'. '+(anneeCarte && sansAnnee ? 'Les '+sansAnnee+' fiches sans année précise n’apparaissent que dans la vue « Toute la période ». ' : '');
    }
    function zoomTerritoire(){
      if(!departement.value){carte.setView(...vueFrance);return}
@@ -2755,7 +2755,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      const libelle = anneeCarte ? String(anneeCarte) : 'Toute la période';
      texteAnnee.textContent = libelle;
      curseur.setAttribute('aria-valuetext',libelle);
-     contexte.textContent = anneeCarte ? contextesAnnees[anneeCarte] : 'Faites glisser le curseur ou lancez la lecture pour suivre les sauvetages année par année.';
+     contexte.textContent = anneeCarte ? contextesAnnees[anneeCarte] : 'Faites glisser le curseur ou lancez la lecture pour voir, année par année, où commencent les sauvetages.';
      majZones();
      majPunaises();
    }
