@@ -2146,9 +2146,9 @@ hquery.addEventListener('input',()=>{menPage=0;renderHommes()});document.getElem
    a.href = 'rafles.html#'+r[0];
    lienRafle.replaceChildren(a);
  }
- function remplirReseaux(){
-   const valeur = reseau.value || parametresFiches.get('reseau') || '';
-   const options = reseauxConnus.map(([cle,label])=>[cle,label,fiches.filter(p=>reseauxFiche(p).includes(cle)).length]).filter(([,,n])=>n);
+ function remplirReseaux(valeur = reseau.value){
+   const fichesTerritoire = fiches.filter(correspondTerritoire);
+   const options = reseauxConnus.map(([cle,label])=>[cle,label,fichesTerritoire.filter(p=>reseauxFiche(p).includes(cle)).length]).filter(([,,n])=>n);
    reseau.replaceChildren(new Option('Tous les réseaux et contextes',''),...options.map(([cle,label,n])=>new Option(label+' ('+n+')',cle)));
    reseau.value = options.some(([cle])=>cle===valeur) ? valeur : '';
  }
@@ -2501,7 +2501,13 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  function reprendreRecherche(){page=0;renderJustes()}
  function allerPage(delta){page+=delta;renderJustes();compteur.scrollIntoView({block:'start'})}
  recherche.addEventListener('input',reprendreRecherche);
- departement.addEventListener('change',()=>{reprendreRecherche();carteAPI?.zoomTerritoire()});
+ departement.addEventListener('change',()=>{
+   remplirReseaux();
+   majLienRafle();
+   reprendreRecherche();
+   carteAPI?.majPunaises();
+   carteAPI?.zoomTerritoire();
+ });
  taillePage.addEventListener('change',reprendreRecherche);
  dossiersIllustres.addEventListener('change',reprendreRecherche);
  reseau.addEventListener('change',()=>{reprendreRecherche();carteAPI?.majPunaises();majLienRafle()});
@@ -2567,7 +2573,8 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
    recherche.value = '';
    departement.value = '';
    dossiersIllustres.checked = false;
-   reseau.value = '';
+   remplirReseaux('');
+   majLienRafle();
    afficherFiltreLieu();
    page = 0;
    if(p){
@@ -2590,7 +2597,8 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
    recherche.value = '';
    departement.value = '';
    dossiersIllustres.checked = false;
-   reseau.value = '';
+   remplirReseaux('');
+   majLienRafle();
    afficherFiltreLieu();
    page = 0;
    renderJustes();
@@ -2839,7 +2847,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
    chargement='Index national indisponible. Les fiches locales restent consultables.';
  }).finally(()=>{
    remplirRegions();
-   remplirReseaux();
+   remplirReseaux(parametresFiches.get('reseau') || '');
    majLienRafle();
    reprendreRecherche();
    preparerCarte();
