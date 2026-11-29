@@ -77,6 +77,13 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 .donnees-evenements .filtres{margin-top:10px}
 .donnees-evenements .filtres input[type=search],.donnees-evenements .filtres select{max-width:100%;box-sizing:border-box}
 @media(max-width:820px){.vue-evenements{grid-template-columns:1fr}.donnees-evenements{max-height:none;overflow:visible;padding:0}}
+.sommaire-evenements{margin:0 0 14px}
+.sommaire-evenements h3{margin:0 0 6px;font-size:1rem}
+.sommaire-evenements ul{list-style:none;margin:0;padding:0;max-height:13rem;overflow:auto;background:#fffaf0;border:1px solid var(--line);border-radius:6px}
+.sommaire-evenements li+li{border-top:1px solid var(--line)}
+.sommaire-evenements a{display:block;padding:.5rem .65rem;color:#163754;text-decoration:none;font-size:.88rem}
+.sommaire-evenements a:hover,.sommaire-evenements a:focus-visible{background:#eee3d0;text-decoration:underline}
+#fiches [id]:target{outline:2px solid #b18439;outline-offset:-2px}
 </style></head><body>
 <header><a href="index.html#home">N’oublions pas !</a></header>
 <main>
@@ -122,6 +129,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <div><label for="filtre-texte">Lieu, nom ou mot-clé</label><input id="filtre-texte" type="search" placeholder="ex. Izieu, Bordeaux, Klarsfeld…"></div>
 </div>
 <p id="compteur" role="status"></p>
+<div class="sommaire-evenements" id="sommaire-evenements" hidden></div>
 <div class="fiches" id="fiches"></div>
 
 </section>
@@ -237,6 +245,25 @@ function rendreListe(){
   const tous = typesActifs.size===Object.keys(couleurs).length;
   const filtres = [tous ? '' : [...typesActifs].map(k=>donnees.categories[k]).join(', '), annee ? 'commencés en '+annee : '', filtreEnfants.checked ? 'touchant des enfants' : '', filtreTexte.value.trim() ? '« '+filtreTexte.value.trim()+' »' : ''].filter(Boolean);
   compteur.textContent = (filtres.length ? 'Filtre : '+filtres.join(' · ')+' — ' : '')+fiches.length+(fiches.length>1?' fiches détaillées':' fiche détaillée')+(recenses.length?' et '+recenses.length+' autres lieux recensés':'')+(enfants?' · au moins '+enfants.toLocaleString('fr-FR')+' enfants concernés':'');
+  const sommaire = document.getElementById('sommaire-evenements');
+  sommaire.hidden = !liste.length;
+  sommaire.replaceChildren();
+  if(liste.length){
+    const liens = el('ul');
+    for(const e of liste){
+      const li = el('li');
+      const lien = el('a', e.titre+' · '+e.commune+' ('+e.departement+')');
+      lien.href='#'+e.id;
+      lien.addEventListener('click', event=>{
+        if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        ouvrir(e.id);
+      });
+      li.append(lien);
+      liens.append(li);
+    }
+    sommaire.append(el('h3','Accès direct aux événements affichés'),liens);
+  }
   conteneur.replaceChildren(...fiches.map(e=>fiche(e,donnees.categories)));
   if(recenses.length){
     const d = document.createElement('details'); d.className='recenses';
