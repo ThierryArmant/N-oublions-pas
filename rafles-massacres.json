@@ -4,7 +4,8 @@
     "rafle": "Rafles de Juifs",
     "massacre": "Villages martyrs et massacres de civils",
     "otages": "Exécutions d’otages et de prisonniers",
-    "represailles": "Rafles de représailles"
+    "represailles": "Rafles de représailles",
+    "internement": "Internement des familles dites « nomades »"
   },
   "evenements": [
     {
@@ -1518,6 +1519,85 @@
       "listeNoms": null,
       "etatNoms": "a-saisir",
       "annee": 1944
+    },
+    {
+      "id": "internement-montreuil-bellay",
+      "type": "internement",
+      "titre": "Camp d’internement de Montreuil-Bellay",
+      "date": "1941-11-08",
+      "dateFin": null,
+      "periode": "Novembre 1941 à janvier 1945",
+      "commune": "Montreuil-Bellay (secteur de Méron)",
+      "departement": "49",
+      "position": [
+        47.13,
+        -0.12
+      ],
+      "nombre": null,
+      "victimes": "Des familles, dont des enfants, ont été internées dans ce camp.",
+      "recit": "Des familles, notamment transférées de la Morellerie et de Mulsanne, ont été internées à Montreuil-Bellay. L’internement sur ce site s’est poursuivi après la Libération. Le repère cartographique indique le secteur de Méron.",
+      "sources": [
+        {
+          "titre": "Archives départementales de Maine-et-Loire",
+          "url": "https://archives.maine-et-loire.fr/fileadmin/decouvrir_apprendre/offre_pedagogique/fiches_pedagogiques/18_Camp_Montreuil_Bellay.pdf"
+        },
+        {
+          "titre": "Mémorial des Nomades et Forains de France",
+          "url": "https://memorialdesnomadesdefrance.fr/camp-de-montreuil-bellay-maine-et-loire-1941-1945/"
+        }
+      ],
+      "noms": [],
+      "annee": 1941
+    },
+    {
+      "id": "internement-saliers",
+      "type": "internement",
+      "titre": "Camp d’internement de Saliers",
+      "date": "1942-06-15",
+      "dateFin": null,
+      "periode": "Juin 1942 à octobre 1944",
+      "commune": "Saliers (Arles)",
+      "departement": "13",
+      "position": [
+        43.644,
+        4.5
+      ],
+      "nombre": null,
+      "victimes": "Des familles, dont des enfants, ont été internées dans ce camp.",
+      "recit": "Le régime de Vichy crée à Saliers un camp destiné aux personnes désignées comme « nomades ». Des familles y sont internées en Camargue. Le repère cartographique indique le secteur de Saliers.",
+      "sources": [
+        {
+          "titre": "Mémorial des Nomades et Forains de France",
+          "url": "https://memorialdesnomadesdefrance.fr/camp-de-saliers-arles-bouches-du-rhone-1942-1944/"
+        }
+      ],
+      "noms": [],
+      "annee": 1942
+    },
+    {
+      "id": "internement-rivesaltes",
+      "type": "internement",
+      "titre": "Camp d’internement de Rivesaltes",
+      "date": "1941-01-14",
+      "dateFin": null,
+      "periode": "Janvier 1941 à novembre 1942 (centre d’hébergement)",
+      "commune": "Rivesaltes / Salses-le-Château",
+      "departement": "66",
+      "position": [
+        42.809091,
+        2.891731
+      ],
+      "nombre": null,
+      "victimes": "Des familles, dont des enfants, ont été internées dans ce camp.",
+      "recit": "À partir de janvier 1941, le centre de Rivesaltes enferme plusieurs populations, dont des familles tsiganes françaises, des réfugiés espagnols et des Juifs étrangers. Le repère indique le mémorial actuel.",
+      "sources": [
+        {
+          "titre": "Mémorial du camp de Rivesaltes",
+          "url": "https://www.memorialcamprivesaltes.eu/lhistoire-du-camp-de-rivesaltes"
+        }
+      ],
+      "noms": [],
+      "annee": 1941
     }
   ]
 }

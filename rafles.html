@@ -121,7 +121,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 (() => {
-const couleurs = {rafle:'#b3202a',massacre:'#1f1f1f',otages:'#2d4f7a',represailles:'#8a5a1f'};
+const couleurs = {rafle:'#b3202a',massacre:'#1f1f1f',otages:'#2d4f7a',represailles:'#8a5a1f',internement:'#35675d'};
 const mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
 const el = (t,txt,cls) => {const e=document.createElement(t); if(txt!=null) e.textContent=txt; if(cls) e.className=cls; return e;};
 const norm = s => String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -174,7 +174,7 @@ function fiche(e,cat){
   art.style.setProperty('--couleur',couleurs[e.type]);
   art.append(el('h3',e.titre));
   const meta = el('div',null,'meta');
-  meta.append(el('span',cat[e.type],'type'),dateFr(e.date,e.dateFin)+' · '+e.commune+' ('+e.departement+')');
+  meta.append(el('span',cat[e.type],'type'),(e.periode || dateFr(e.date,e.dateFin))+' · '+e.commune+' ('+e.departement+')');
   art.append(meta);
   art.append(el('p',e.victimes,'chiffre'));
   if(e.enfants){const p=el('p',null,'enfants');p.append(el('strong','Enfants : '),String(e.enfants.toLocaleString('fr-FR'))+(e.enfantsNote?' — '+e.enfantsNote:''));art.append(p);}
@@ -232,7 +232,7 @@ function rendreListe(){
     const ul = el('ul');
     for(const e of recenses){
       const li = el('li'); li.id = e.id;
-      li.append(el('strong',dateFr(e.date,e.dateFin)+' · '+e.commune+' ('+e.departement+')'),' — '+e.victimes+' ');
+      li.append(el('strong',(e.periode || dateFr(e.date,e.dateFin))+' · '+e.commune+' ('+e.departement+')'),' — '+e.victimes+' ');
       for(const s of e.sources.filter(sourceDediee)){const a=el('a','source ↗');a.href=s.url;a.target='_blank';a.rel='noopener';li.append(a,' ');}
       ul.append(li);
     }
@@ -256,7 +256,7 @@ function ouvrir(id){
 }
 
 const punaise = (type,n) => L.divIcon({className:'punaise',iconSize:[24,34],iconAnchor:[12,33],popupAnchor:[0,-28],
-  html:'<svg viewBox="0 0 24 34" width="24" height="34" aria-hidden="true"><path d="M12 33V17" stroke="#4b4033" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="10" r="8" fill="'+couleurs[type]+'" stroke="#111" stroke-width="1.2"/><circle cx="9.2" cy="7.2" r="2.6" fill="#fff" opacity=".5"/></svg><b>'+n.toLocaleString('fr-FR')+'</b>'});
+  html:'<svg viewBox="0 0 24 34" width="24" height="34" aria-hidden="true"><path d="M12 33V17" stroke="#4b4033" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="10" r="8" fill="'+couleurs[type]+'" stroke="#111" stroke-width="1.2"/><circle cx="9.2" cy="7.2" r="2.6" fill="#fff" opacity=".5"/></svg><b>'+(n==null?'':n.toLocaleString('fr-FR'))+'</b>'});
 
 function construireCarte(){
   const vue = [[46.6,2.5],window.innerWidth<650 ? 5 : 6];
@@ -308,7 +308,7 @@ function construireCarte(){
         : L.marker(e.position,{icon:punaise(e.type,e.nombre),title:e.titre});
       m.bindPopup(()=>{
         const d = el('div',null,'popup');
-        d.append(el('strong',e.titre||e.commune),el('span',dateFr(e.date,e.dateFin)+' · '+e.commune),el('span',e.victimes));
+        d.append(el('strong',e.titre||e.commune),el('span',(e.periode || dateFr(e.date,e.dateFin))+' · '+e.commune),el('span',e.victimes));
         if(e.enfants) d.append(el('span','Enfants : '+e.enfants.toLocaleString('fr-FR')));
         const b = el('button','Lire la fiche'); b.type='button'; b.onclick=()=>ouvrir(e.id); d.append(b);
         return d;
@@ -347,7 +347,7 @@ function construireCarte(){
   document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
   choisir(0);
 }
-fetch('rafles-massacres.json?v=202611291130').then(r=>r.json()).then(d=>{
+fetch('rafles-massacres.json?v=20261129-internement').then(r=>r.json()).then(d=>{
   attente = d.evenements.filter(e=>!publiable(e)).length;
   d.evenements = d.evenements.filter(publiable);
   donnees = d;
