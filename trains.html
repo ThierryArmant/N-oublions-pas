@@ -72,12 +72,41 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .indicatif{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:4px;background:#f1ebde;color:#5d5444;font-size:.75rem;font-weight:600}
 footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 @media(max-width:820px){.cadre{grid-template-columns:1fr}#panneau{border-left:0;border-top:1px solid #cfc6b2;max-height:none}}
+.train-hero{
+  min-height:270px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(24px,4vw,52px);
+  border:1px solid var(--line);
+  border-radius:10px;
+  background-color:#ece0c7;
+  background-image:linear-gradient(90deg,#f6f3ec 0%,#f6f3eced 29%,#f6f3ecce 52%,#f6f3ec00 82%),url("assets/trains/europe-train-sepia.webp");
+  background-size:cover;
+  background-position:center,right center;
+}
+.train-hero .lead{max-width:58ch;margin:0;color:#333534}
+.train-hero h1{max-width:15ch}
+@media(max-width:620px){
+  .train-hero{
+    padding:24px 18px 116px;
+    background-image:linear-gradient(180deg,#f6f3ec 0%,#f6f3ecf4 54%,#f6f3ec10 85%),url("assets/trains/europe-train-sepia.webp");
+    background-position:center,right bottom;
+    background-size:cover,auto 65%;
+    background-repeat:no-repeat;
+  }
+  .train-hero .lead{font-size:1rem}
+}
+
 </style></head><body>
 <header><a href="index.html">← N’oublions pas ! · Accueil</a><a href="rafles.html">Rafles et villages martyrs</a></header>
 <main>
+<section class="train-hero" aria-labelledby="titre-trains">
 <div class="eyebrow">Au départ de France, 1942–1944</div>
-<h1>Les trains de la déportation</h1>
+<h1 id="titre-trains">Les trains de la déportation</h1>
 <p class="lead">Les convois partis de France vers les camps, sur une carte de l’Europe de l’époque. Touchez un train pour suivre son trajet : chaque étape connue apparaît sur la carte avec son numéro, et la liste des étapes suit le train. Touchez une étape, dans la liste ou sur la carte, pour y replacer le train. Les chiffres viennent des mémoriaux et des fondations de mémoire cités dans chaque fiche.</p>
+
+</section>
 
 <section class="bloc" aria-label="Carte des trajets">
 <div class="barre">
