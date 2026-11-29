@@ -74,12 +74,13 @@ Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une
 - [ ] **Convois des Juifs liés aux fiches déjà en ligne** : convoi n° 66 (20 janvier 1944, Juifs de Bordeaux), convoi n° 71 (13 avril 1944, enfants d’Izieu), les convois des familles du Vél d’Hiv (juillet-septembre 1942), le convoi parti de Lille par Malines (septembre 1942). Remplir `liens` avec l’identifiant de la fiche rafle correspondante.
 - [ ] **Tous les convois de Juifs, de 1 à 79**, dans l’ordre chronologique, à partir du Mémorial de la Shoah, de Yad Vashem et du Mémorial d’Auschwitz : date, gare de départ, destination, nombre de déportés, survivants en 1945, enfants si la source le donne.
 - [ ] **Transports de la répression** d’après le Livre-Mémorial (bddm.org) : commencer par les grands transports vers Buchenwald, Dachau, Mauthausen, Neuengamme, Ravensbrück, Sachsenhausen et Natzweiler, puis compléter. Toujours citer le numéro du Livre-Mémorial (I.xxx).
+- [ ] **Illustration de la tuile d’accueil** « Les trains de la déportation » (lien `class="home-camps home-trains"` dans `index.html`, aujourd’hui un simple fond dégradé), dans le style des autres tuiles ; mettre à jour la ligne de crédit.
 - [ ] Pour chaque train : étapes intermédiaires seulement si une source les donne (gare frontière, arrêts, transferts).
 
 ## Tâches du poste B
 
-- [ ] Page `trains.html` : carte de l’Europe 1942-1944 (frontières simplifiées), camps, animation du trajet au clic, curseur des années, filtres par famille et par camp, fiches sous la carte liées aux filtres.
-- [ ] Premiers trains documentés : le Train fantôme (I.261), le convoi n° 1, le convoi des « 45000 », le convoi des « 31000 », le convoi n° 77.
+- [x] Page `trains.html` (29/11/2026) : carte de l’Europe 1942-1944 (frontières simplifiées), camps, animation du trajet au clic, curseur des années, filtres par famille et par camp, fiches sous la carte liées aux filtres.
+- [x] Premiers trains documentés : le Train fantôme (I.261, 20 étapes attestées), le convoi n° 1, le convoi des « 45000 », le convoi des « 31000 », le convoi n° 77.
 - [ ] Liens entre la page des trains, la page des rafles et la partie Train fantôme du site.
 - [ ] Contrôle de chaque lot du poste A.
 
@@ -87,3 +88,4 @@ Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une
 
 - 29/11/2026 — Lancement de la page des trains au départ de France. Format des données fixé ci-dessus. Le poste A peut commencer par les convois liés aux fiches déjà en ligne.
 - 29/11/2026 — Poste A (Codex) : convois 66 et 71 documentés et rattachés aux fiches Bordeaux et Izieu. Écarts des décomptes de survivants signalés (tableau de Bobigny et tableau diffusé par le Mémorial de la Shoah). Trajets indicatifs, dates d’arrivée et nombre total d’enfants à confirmer. Prochain lot : Vél d’Hiv et Lille par Malines.
+- 29/11/2026 — Poste B : page `trains.html` en ligne (carte de l’Europe 1942-1944 simplifiée, 18 camps, animation du trajet, curseur des années, filtres famille et camp liés à la liste), tuile d’accueil et liens depuis la partie Train fantôme. Cinq premiers trains documentés. Les convois n° 66 et 71 saisis par le poste A restent à contrôler.

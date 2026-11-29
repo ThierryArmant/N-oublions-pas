@@ -152,6 +152,171 @@
   ],
   "trains": [
     {
+      "id": "convoi-1-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 1",
+      "nom": "",
+      "dateDepart": "1942-03-27",
+      "dateArrivee": "1942-03-30",
+      "depart": "Le Bourget-Drancy et Compiègne",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1112,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Le Bourget (camp de Drancy)",
+          "position": [
+            48.932,
+            2.427
+          ],
+          "date": "1942-03-27",
+          "note": "565 Juifs du camp de Drancy montent dans le train à 17 h"
+        },
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1942-03-27",
+          "note": "le train prend les internés du camp de Royallieu"
+        },
+        {
+          "lieu": "Auschwitz",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": "1942-03-30",
+          "note": "arrivée à 5 h 33"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Premier convoi de déportation des Juifs de France, composé de 1 112 hommes, Français et étrangers. Une partie a été arrêtée lors des rafles parisiennes de 1941, dont celle des notables. Le train part du Bourget avec les internés de Drancy, prend à Compiègne ceux du camp de Royallieu et arrive à Auschwitz trois jours plus tard. Trois hommes parviennent à s’évader en route.",
+      "liens": [
+        "notables-1941",
+        "rafle-11e-1941"
+      ],
+      "sources": [
+        {
+          "titre": "Yad Vashem — Le convoi n° 1, France 1942 (exposition)",
+          "url": "https://yadvashem.org/fr/expositions/convoi-1-france-1942/intro.html"
+        },
+        {
+          "titre": "Yad Vashem — Transport 1, Drancy-Auschwitz, 27/03/1942",
+          "url": "https://collections.yadvashem.org/en/deportations/5092580"
+        }
+      ]
+    },
+    {
+      "id": "convoi-45000-1942",
+      "famille": "repression",
+      "numero": "Convoi du 6 juillet 1942",
+      "nom": "Convoi des « 45000 »",
+      "dateDepart": "1942-07-06",
+      "dateArrivee": "1942-07-08",
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1170,
+      "survivants": 119,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1942-07-06",
+          "note": "départ du camp de Royallieu"
+        },
+        {
+          "lieu": "Auschwitz",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": "1942-07-08",
+          "note": "arrivée ; matricules 45157 à 46326"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le seul grand convoi d’otages « politiques » envoyé à Auschwitz : 1 170 hommes, en majorité des militants communistes et syndicalistes arrêtés comme otages, avec une cinquantaine de Juifs. Ils reçoivent à l’arrivée des matricules autour de 45000, d’où leur nom. La plupart meurent dans les premiers mois ; 119 reviennent en France.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Claudine Cardon-Hamet — Déportés politiques à Auschwitz, le convoi des 45000",
+          "url": "https://deportes-politiques-auschwitz.fr/"
+        },
+        {
+          "titre": "AFMD Loire-Atlantique — 80 ans de la libération d’Auschwitz",
+          "url": "https://afmd44.org/wp-content/publications/80-ans-de-la-liberation-dAuschwitz.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-31000-1943",
+      "famille": "repression",
+      "numero": "Convoi du 24 janvier 1943",
+      "nom": "Convoi des « 31000 »",
+      "dateDepart": "1943-01-24",
+      "dateArrivee": null,
+      "depart": "Compiègne (femmes venues du fort de Romainville)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 230,
+      "survivants": 49,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Romainville (fort)",
+          "position": [
+            48.885,
+            2.437
+          ],
+          "date": "1943-01-22",
+          "note": "détention des femmes avant le départ"
+        },
+        {
+          "lieu": "Compiègne",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1943-01-24",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Premier grand convoi de femmes résistantes et victimes de la répression : 230 femmes, dont Danielle Casanova et Charlotte Delbo, envoyées à Auschwitz-Birkenau. Leurs matricules commencent par 31000. C’est le seul convoi de femmes résistantes dirigé vers Auschwitz. Seules 49 reviennent en 1945.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Ville de Paris — Les « 31 000 », femmes résistantes déportées",
+          "url": "https://www.paris.fr/evenements/les-31-000-femmes-resistantes-deportees-76785"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Les 230 femmes du convoi du 24 janvier 1943",
+          "url": "https://www.memorialdelashoah.org/en/antenne-toulouse-mars-2026.html"
+        }
+      ]
+    },
+    {
       "id": "convoi-66-1944",
       "famille": "juifs",
       "numero": "Convoi n° 66",
@@ -256,6 +421,275 @@
         {
           "titre": "MahJ et Maison d’Izieu — Dossier « Les enfants d’Izieu »",
           "url": "https://www.mahj.org/sites/default/files/2023-10/DP%20Izieu%20d%C3%A9f.pdf"
+        }
+      ]
+    },
+    {
+      "id": "train-fantome-1944",
+      "famille": "repression",
+      "numero": "Transport I.261 (Livre-Mémorial)",
+      "nom": "Le Train fantôme",
+      "dateDepart": "1944-07-03",
+      "dateArrivee": "1944-08-28",
+      "depart": "Toulouse",
+      "destinations": [
+        "dachau",
+        "ravensbruck"
+      ],
+      "deportes": 724,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Toulouse (gare Raynal)",
+          "position": [
+            43.611,
+            1.457
+          ],
+          "date": "1944-07-03",
+          "note": "départ ; 403 internés du Vernet, prisonniers de Saint-Michel et femmes"
+        },
+        {
+          "lieu": "Bordeaux",
+          "position": [
+            44.826,
+            -0.556
+          ],
+          "date": "1944-07-03",
+          "note": "premier passage"
+        },
+        {
+          "lieu": "Parcoul-Médillac",
+          "position": [
+            45.196,
+            0.034
+          ],
+          "date": "1944-07-04",
+          "note": "le train est mitraillé"
+        },
+        {
+          "lieu": "Angoulême",
+          "position": [
+            45.65,
+            0.165
+          ],
+          "date": "1944-07-08",
+          "note": "gare détruite par les bombardements ; retour vers Bordeaux"
+        },
+        {
+          "lieu": "Bordeaux (synagogue)",
+          "position": [
+            44.832,
+            -0.582
+          ],
+          "date": "1944-07-08",
+          "note": "les hommes sont enfermés 28 jours dans la synagogue"
+        },
+        {
+          "lieu": "Montauban",
+          "position": [
+            44.014,
+            1.355
+          ],
+          "date": "1944-08-10",
+          "note": "évasions"
+        },
+        {
+          "lieu": "Remoulins",
+          "position": [
+            43.94,
+            4.56
+          ],
+          "date": "1944-08-13",
+          "note": ""
+        },
+        {
+          "lieu": "Nîmes",
+          "position": [
+            43.832,
+            4.366
+          ],
+          "date": "1944-08-16",
+          "note": ""
+        },
+        {
+          "lieu": "Roquemaure",
+          "position": [
+            44.05,
+            4.775
+          ],
+          "date": "1944-08-18",
+          "note": "le train est abandonné : 17 km à pied"
+        },
+        {
+          "lieu": "Sorgues",
+          "position": [
+            44.008,
+            4.873
+          ],
+          "date": "1944-08-18",
+          "note": "les habitants apportent eau et nourriture ; une vingtaine d’évasions"
+        },
+        {
+          "lieu": "Pierrelatte",
+          "position": [
+            44.377,
+            4.696
+          ],
+          "date": "1944-08-19",
+          "note": "le train est mitraillé par un avion"
+        },
+        {
+          "lieu": "Montélimar",
+          "position": [
+            44.557,
+            4.75
+          ],
+          "date": "1944-08-19",
+          "note": ""
+        },
+        {
+          "lieu": "Valence",
+          "position": [
+            44.933,
+            4.892
+          ],
+          "date": "1944-08-20",
+          "note": "arrêt d’un jour, évasions"
+        },
+        {
+          "lieu": "Lyon",
+          "position": [
+            45.76,
+            4.86
+          ],
+          "date": "1944-08-22",
+          "note": ""
+        },
+        {
+          "lieu": "Chalon-sur-Saône",
+          "position": [
+            46.781,
+            4.854
+          ],
+          "date": "1944-08-23",
+          "note": ""
+        },
+        {
+          "lieu": "Dijon",
+          "position": [
+            47.323,
+            5.027
+          ],
+          "date": "1944-08-24",
+          "note": ""
+        },
+        {
+          "lieu": "Neufchâteau",
+          "position": [
+            48.355,
+            5.696
+          ],
+          "date": "1944-08-25",
+          "note": "trois évasions"
+        },
+        {
+          "lieu": "Merrey",
+          "position": [
+            48.064,
+            5.6
+          ],
+          "date": "1944-08-25",
+          "note": "environ 80 évasions"
+        },
+        {
+          "lieu": "Sarrebruck",
+          "position": [
+            49.241,
+            6.991
+          ],
+          "date": "1944-08-26",
+          "note": "entrée dans le Reich"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": "1944-08-28",
+          "note": "arrivée en pleine nuit"
+        }
+      ],
+      "trajet": "atteste",
+      "recit": "Parti de Toulouse le 3 juillet 1944 avec 724 déportés selon les Archives de Vaucluse — résistants, internés du camp du Vernet, détenus politiques, étrangers —, le train met près de deux mois à atteindre Dachau au lieu de trois jours. Bloqué par les bombardements et les sabotages, il revient à Bordeaux, où les hommes sont enfermés dans la synagogue, puis remonte la vallée du Rhône. Le 18 août, les déportés marchent de Roquemaure à Sorgues sous la chaleur. À l’arrivée, le 28 août, il reste 536 prisonniers ; les 36 femmes sont envoyées à Ravensbrück. Plus de 250 déportés du convoi ne reviendront pas.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Amicale des déportés du Train fantôme — historique et étapes",
+          "url": "https://www.lesdeportesdutrainfantome.org/historique.htm"
+        },
+        {
+          "titre": "Archives départementales de Vaucluse — Déportations et répression en 1944",
+          "url": "https://archives.vaucluse.fr/nos-offres/documents-a-savourer/histoires-darchives-1881/lannee-1944-en-vaucluse/deportations-et-repression/pdf"
+        },
+        {
+          "titre": "Archives départementales de Vaucluse — La marche du Train fantôme",
+          "url": "https://archives.vaucluse.fr/informations-transversales/toutes-les-actualites-1209/la-marche-du-train-fantome-8524/pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-77-1944",
+      "famille": "juifs",
+      "numero": "Convoi n° 77",
+      "nom": "",
+      "dateDepart": "1944-07-31",
+      "dateArrivee": "1944-08-03",
+      "depart": "Drancy (gare de Bobigny)",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1310,
+      "survivants": null,
+      "enfants": 324,
+      "etapes": [
+        {
+          "lieu": "Bobigny (camp de Drancy)",
+          "position": [
+            48.908,
+            2.44
+          ],
+          "date": "1944-07-31",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": "1944-08-03",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Dernier grand convoi parti de Drancy, dix-sept jours avant la libération du camp : 986 hommes et femmes et 324 enfants selon l’association Convoi 77. Beaucoup d’enfants viennent des maisons de l’UGIF raflées par Alois Brunner quelques jours plus tôt. Plus de la moitié des déportés sont assassinés dès l’arrivée. Le nombre de survivants varie selon les sources (de 251 à environ 350).",
+      "liens": [
+        "ugif-1944"
+      ],
+      "sources": [
+        {
+          "titre": "Convoi 77 — Histoire et composition du convoi",
+          "url": "https://en.convoi77.org/history-and-make-up-of-the-convoy/"
+        },
+        {
+          "titre": "Yad Vashem — Transport 77, Drancy-Auschwitz, 31/07/1944",
+          "url": "https://collections.yadvashem.org/en/deportations/5092649"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Projet européen Convoi 77",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/03/presentation-du-projet-europen-fr-def1.pdf"
         }
       ]
     }

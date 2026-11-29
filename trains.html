@@ -1,0 +1,236 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Les trains de la déportation · N’oublions pas !</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--ink:#202a2e;--paper:#f6f3ec;--line:#ded8cc;--juifs:#8e1b2c;--repression:#1f4e79}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+header{background:var(--ink);color:#fff;padding:18px max(20px,calc((100vw - 1150px)/2))}
+header a{color:#fff;text-decoration:none;margin-right:18px}
+main{max-width:1150px;margin:auto;padding:30px 20px 70px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
+h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
+.eyebrow{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--juifs);font-weight:700}
+.lead{font-size:19px;max-width:820px}
+.note{font-size:.82rem;color:#4f5a5e;line-height:1.5}
+.bloc{margin:22px 0;border:1px solid #bdb9a9;border-radius:10px;background:#f7f1e4;overflow:hidden}
+.barre{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px 16px;background:#f2e9d4}
+.barre label{font:600 .85rem system-ui;color:#4f4636}
+.barre select{min-height:36px;font:inherit;border:1px solid #bdb19a;border-radius:6px;padding:4px 8px;background:#fff}
+.curseur{flex:1 1 240px;display:grid;gap:2px}
+.curseur input{width:100%;accent-color:var(--juifs)}
+.graduations{display:flex;justify-content:space-between;font:600 .75rem system-ui;color:#5d5444}
+#annee-texte{min-width:9ch;font:700 clamp(18px,2.4vw,26px) Georgia,serif;color:#5a1a22}
+.familles{display:flex;gap:6px 16px;flex-wrap:wrap}
+.familles label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.familles i{display:inline-block;width:22px;height:4px;border-radius:2px}
+.cadre{display:grid;grid-template-columns:minmax(0,1fr) 300px}
+#carte{height:clamp(440px,72vh,700px);background:#d8d3c4}
+#carte .leaflet-tile-pane{filter:grayscale(.6) sepia(.6) saturate(.7) contrast(.92) brightness(1.02)}
+#panneau{border-left:1px solid #cfc6b2;background:#fffaf0;padding:14px 16px;max-height:clamp(440px,72vh,700px);overflow:auto}
+#panneau h3{margin:0 0 4px;font-size:1.15rem}
+#panneau .vide{color:#6a6255;font-size:.92rem}
+#panneau ol{margin:10px 0 0;padding-left:20px;font-size:.88rem}
+#panneau li{padding:3px 0;color:#7a7264;transition:color .2s}
+#panneau li.passe{color:#202a2e}
+#panneau li.actuelle{color:#8e1b2c;font-weight:700}
+#panneau li small{display:block;color:#6a6255;font-weight:400}
+#panneau .boutons{display:flex;gap:8px;margin-top:8px}
+#panneau button{padding:5px 10px;border:1px solid #8e1b2c;border-radius:5px;background:#fff;color:#8e1b2c;font:600 .85rem system-ui;cursor:pointer}
+.camp-marque{background:none;border:0}
+.camp-marque span{display:block;width:12px;height:12px;background:#1b1b1b;border:2px solid #f4ead2;transform:rotate(45deg);box-shadow:0 1px 3px #0008}
+.camp-nom{background:#1b1b1bd9;color:#fff;border:0;box-shadow:none;font:600 11px system-ui;padding:1px 5px}
+.camp-nom:before{display:none}
+.depart-marque{background:none;border:0}
+.depart-marque span{display:block;width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid #333}
+.train-mobile{background:none;border:0;font-size:22px;line-height:1;filter:drop-shadow(0 1px 2px #000a)}
+.bulle-zone{font-size:12px;max-width:240px;white-space:normal}
+.legende{background:#fffaf0e8;border:1px solid #bdb9a9;border-radius:6px;padding:6px 10px;font:12px/1.4 system-ui;max-width:240px}
+.legende summary{cursor:pointer;font-weight:700}
+.legende div{display:flex;align-items:center;gap:6px;margin-top:4px}
+.legende i{display:inline-block;width:14px;height:12px;border:1px solid #555;flex:none}
+#compteur{font-weight:600;margin:20px 0 10px}
+.fiches{display:grid;gap:12px}
+.fiche{background:#fff;border:1px solid var(--line);border-left:6px solid var(--couleur);border-radius:8px;padding:14px 18px}
+.fiche h3{margin:0 0 2px;font-size:1.25rem}
+.fiche .meta{color:#59666b;font-size:.92rem}
+.fiche .chiffres{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0;font-size:.95rem}
+.fiche .chiffres b{font-size:1.1rem}
+.fiche button.voir{padding:6px 12px;border:0;border-radius:6px;background:var(--couleur);color:#fff;font:600 .9rem system-ui;cursor:pointer}
+.fiche details{margin-top:8px}.fiche summary{cursor:pointer;color:#7a1f1f;font-weight:650}
+.fiche ul{margin:6px 0;padding-left:20px;font-size:.88rem}.fiche a{color:#8b4138;overflow-wrap:anywhere}
+.fiche .liens a{display:inline-block;margin:4px 8px 0 0;padding:3px 9px;border-radius:5px;background:#eef3f8;color:#163754;text-decoration:none;font-size:.85rem;font-weight:600}
+.fiche:target{box-shadow:0 0 0 3px #e2b45a}
+.indicatif{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:4px;background:#f1ebde;color:#5d5444;font-size:.75rem;font-weight:600}
+footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
+@media(max-width:820px){.cadre{grid-template-columns:1fr}#panneau{border-left:0;border-top:1px solid #cfc6b2;max-height:none}}
+</style></head><body>
+<header><a href="index.html">← N’oublions pas ! · Accueil</a><a href="rafles.html">Rafles et villages martyrs</a></header>
+<main>
+<div class="eyebrow">Au départ de France, 1942–1944</div>
+<h1>Les trains de la déportation</h1>
+<p class="lead">Les convois partis de France vers les camps, sur une carte de l’Europe de l’époque. Touchez un train pour suivre son trajet : chaque étape connue apparaît avec sa date. Les chiffres viennent des mémoriaux et des fondations de mémoire cités dans chaque fiche.</p>
+
+<section class="bloc" aria-label="Carte des trajets">
+<div class="barre">
+<div class="curseur"><label for="annee">Année de départ</label><input type="range" id="annee" min="1941" max="1944" step="1" value="1941"><div class="graduations" aria-hidden="true"><span>Tout</span><span>1942</span><span>1943</span><span>1944</span></div></div>
+<output id="annee-texte" for="annee">Toute la période</output>
+<div class="familles" id="familles" role="group" aria-label="Familles de trains"></div>
+<div><label for="filtre-camp">Camp de destination</label><br><select id="filtre-camp"><option value="">Tous les camps</option></select></div>
+</div>
+<div class="cadre">
+<div id="carte" role="region" aria-label="Carte de l’Europe et trajets des trains"></div>
+<aside id="panneau" aria-live="polite"><p class="vide">Choisissez un train dans la liste sous la carte ou cliquez sur un trajet pour l’animer.</p></aside>
+</div>
+<p class="note" style="margin:0;padding:9px 16px 12px"><span id="compte-carte"></span> Frontières de 1942-1944 en tracé simplifié, à valeur indicative. Trait plein : trajet dont les étapes sont attestées par une source. Tirets : seules la gare de départ et l’arrivée sont connues, le tracé entre les deux est approximatif.</p>
+</section>
+
+<h2 style="margin-bottom:0">Les convois</h2>
+<p id="compteur" role="status"></p>
+<div class="fiches" id="fiches"></div>
+<p class="note" style="margin-top:28px">Sources : chaque fiche cite les siennes (Mémorial de la Shoah, Mémorial d’Auschwitz, Yad Vashem, Fondation pour la mémoire de la déportation, mémoriaux des camps, associations de mémoire des convois). La page s’enrichit au fur et à mesure que les convois sont documentés.</p>
+</main>
+<footer>N’oublions pas ! · Classes de défense et de sécurité globale du collège Jean Giono d’Orange</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(() => {
+const couleurs = {juifs:'#8e1b2c',repression:'#1f4e79'};
+const mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const el = (t,txt,cls) => {const e=document.createElement(t); if(txt!=null) e.textContent=txt; if(cls) e.className=cls; return e;};
+const dateFr = d => {if(!d) return ''; const [a,m,j]=d.split('-').map(Number); return (j===1?'1er':j)+' '+mois[m-1]+' '+a;};
+const nb = n => n==null ? '—' : n.toLocaleString('fr-FR');
+const sourceDediee = s => !/wikipedia\.org/i.test(s.url||'');
+
+// Europe 1942-1944, tracé simplifié
+const zones = [
+ {nom:'Grand Reich allemand (frontières de 1942)', couleur:'#7d7d7d', points:[[53.6,7.0],[54.8,8.6],[54.8,9.9],[54.4,11.0],[54.2,12.3],[54.6,13.4],[54.2,14.2],[54.2,15.5],[54.6,16.8],[54.75,18.4],[54.4,19.6],[55.3,21.0],[55.1,22.8],[54.4,22.8],[53.3,23.4],[53.0,22.0],[52.6,20.5],[52.2,19.6],[51.4,19.3],[50.6,19.6],[50.0,19.5],[49.6,18.9],[49.5,18.3],[49.0,17.2],[48.6,16.9],[48.0,17.1],[47.0,16.5],[46.6,16.0],[46.4,15.0],[46.5,13.7],[46.7,12.4],[47.0,11.0],[47.4,10.0],[47.6,9.6],[47.6,8.5],[47.6,7.6],[47.45,7.2],[47.75,6.9],[48.4,7.0],[48.8,6.3],[49.0,5.95],[49.5,5.8],[50.1,6.1],[50.6,6.2],[50.8,5.95],[51.8,6.0],[52.3,7.0],[53.3,7.2]],
+  info:'Allemagne, Autriche, Sudètes et Bohême-Moravie, territoires polonais annexés, Alsace-Moselle et Luxembourg annexés de fait'},
+ {nom:'Gouvernement général (Pologne occupée)', couleur:'#a06a4a', points:[[52.6,20.5],[52.3,22.0],[52.2,23.4],[51.6,23.6],[51.1,24.1],[50.6,24.1],[49.9,26.0],[49.3,26.3],[48.5,26.0],[48.6,23.9],[49.0,22.7],[49.4,21.0],[49.4,20.0],[49.6,18.9],[50.0,19.5],[50.6,19.6],[51.4,19.3],[52.2,19.6]],
+  info:'Territoire polonais sous administration allemande : camps de Sobibor et de Majdanek'},
+ {nom:'Reichskommissariat Ostland (pays baltes, Biélorussie occupés)', couleur:'#8a7a3a', points:[[59.6,23.0],[59.6,28.0],[57.5,28.2],[56.0,28.4],[55.0,30.0],[53.5,30.0],[52.0,26.0],[52.2,23.4],[53.3,23.4],[54.4,22.8],[55.1,22.8],[55.3,21.0],[56.4,21.0],[57.5,21.5],[58.4,22.0]],
+  info:'Territoires soviétiques occupés : Kaunas et Reval (Tallinn), destinations du convoi n° 73'}
+];
+
+let donnees=null, annee=0, carte=null, groupeTrajets=null, animation=null, trainActif=null;
+const famillesActives = new Set(Object.keys(couleurs));
+const filtreCamp = document.getElementById('filtre-camp');
+const conteneur = document.getElementById('fiches'), compteur = document.getElementById('compteur'), panneau = document.getElementById('panneau');
+const casesFamilles = {};
+const correspond = t => famillesActives.has(t.famille) && (!annee || Number(t.dateDepart.slice(0,4))===annee) && (!filtreCamp.value || (t.destinations||[]).includes(filtreCamp.value));
+const nomCamp = id => (donnees.camps.find(c=>c.id===id)||{nom:id}).nom;
+const titre = t => t.nom ? t.nom+' · '+t.numero : t.numero;
+
+function fiche(t){
+  const art = el('article',null,'fiche'); art.id=t.id; art.style.setProperty('--couleur',couleurs[t.famille]);
+  art.append(el('h3',titre(t)));
+  const m = el('div',null,'meta');
+  m.append(donnees.familles[t.famille]+' · départ le '+dateFr(t.dateDepart)+' de '+t.depart+' → '+(t.destinations||[]).map(nomCamp).join(', ')+(t.dateArrivee?' (arrivée le '+dateFr(t.dateArrivee)+')':''));
+  if(t.trajet!=='atteste') m.append(el('span','trajet approximatif','indicatif'));
+  art.append(m);
+  const c = el('div',null,'chiffres');
+  const ch = (l,v) => {const s=el('span');s.append(l+' : ',el('b',nb(v)));c.append(s);};
+  ch('Déportés',t.deportes); if(t.enfants) ch('dont enfants',t.enfants); ch('Survivants en 1945',t.survivants);
+  art.append(c);
+  art.append(el('p',t.recit));
+  const b = el('button','▶ Suivre le trajet sur la carte','voir'); b.type='button'; b.onclick=()=>animer(t,true); art.append(b);
+  const liens = el('div',null,'liens');
+  for(const id of t.liens||[]){const a=el('a','Fiche liée : '+id.replace(/-/g,' ')+' →');a.href='rafles.html#'+id;liens.append(a);}
+  if(t.id==='train-fantome-1944'){const a=el('a','Les femmes et les hommes du Train fantôme →');a.href='index.html#personnes';liens.append(a);}
+  if(liens.childNodes.length) art.append(liens);
+  const d = document.createElement('details'); d.append(el('summary','Sources'));
+  const ul = el('ul'); for(const s of t.sources.filter(sourceDediee)){const li=el('li'),a=el('a',s.titre+' ↗');a.href=s.url;a.target='_blank';a.rel='noopener';li.append(a);ul.append(li);}
+  d.append(ul); art.append(d);
+  return art;
+}
+function rendreListe(){
+  const liste = donnees.trains.filter(correspond);
+  const dep = liste.reduce((s,t)=>s+(t.deportes||0),0);
+  compteur.textContent = liste.length+(liste.length>1?' convois':' convoi')+' · '+nb(dep)+' déportés'+(annee?' · départs en '+annee:'')+(filtreCamp.value?' · vers '+nomCamp(filtreCamp.value):'');
+  conteneur.replaceChildren(...liste.map(fiche));
+}
+function majTrajets(){
+  groupeTrajets.clearLayers();
+  const liste = donnees.trains.filter(correspond);
+  for(const t of liste){
+    const pts = t.etapes.map(e=>e.position);
+    const ligne = L.polyline(pts,{color:couleurs[t.famille],weight:t===trainActif?5:3,opacity:t===trainActif?.95:.55,dashArray:t.trajet==='atteste'?null:'7 7'});
+    ligne.bindTooltip(titre(t)+' — '+dateFr(t.dateDepart),{sticky:true});
+    ligne.on('click',()=>animer(t,false));
+    groupeTrajets.addLayer(ligne);
+    const d = L.marker(pts[0],{icon:L.divIcon({className:'depart-marque',iconSize:[16,16],html:'<span></span>'}),title:t.depart});
+    d.on('click',()=>animer(t,false)); groupeTrajets.addLayer(d);
+  }
+  document.getElementById('compte-carte').textContent = liste.length+(liste.length>1?' convois affichés.':' convoi affiché.');
+}
+function actualiser(){
+  for(const k in casesFamilles) casesFamilles[k].checked = famillesActives.has(k);
+  majTrajets(); rendreListe();
+}
+function distance(a,b){return Math.hypot(a[0]-b[0],(a[1]-b[1])*Math.cos((a[0]+b[0])/2*Math.PI/180));}
+function animer(t,defiler){
+  if(animation){cancelAnimationFrame(animation.id);animation.couche&&carte.removeLayer(animation.couche);animation.train&&carte.removeLayer(animation.train);}
+  trainActif=t; majTrajets();
+  if(defiler) document.getElementById('carte').scrollIntoView({behavior:'smooth',block:'center'});
+  const pts=t.etapes.map(e=>e.position);
+  carte.fitBounds(L.latLngBounds(pts).pad(.25),{maxZoom:7});
+  // panneau
+  panneau.replaceChildren();
+  panneau.append(el('h3',titre(t)),el('div',dateFr(t.dateDepart)+(t.dateArrivee?' → '+dateFr(t.dateArrivee):''),'note'));
+  const ol=el('ol'); const lis=t.etapes.map(e=>{const li=el('li');li.append(e.lieu+(e.date?' — '+dateFr(e.date):''));if(e.note) li.append(el('small',e.note));ol.append(li);return li;});
+  panneau.append(ol);
+  const bt=el('div',null,'boutons'); const rejouer=el('button','↺ Rejouer'); rejouer.type='button'; rejouer.onclick=()=>animer(t,false);
+  const fiche=el('button','Lire la fiche'); fiche.type='button'; fiche.onclick=()=>{const a=document.getElementById(t.id); if(!a){famillesActives.add(t.famille);annee=0;filtreCamp.value='';choisirAnnee(0);} document.getElementById(t.id)?.scrollIntoView({behavior:'smooth'});};
+  bt.append(rejouer,fiche); panneau.append(bt);
+  if(t.trajet!=='atteste') panneau.append(el('p','Trajet approximatif : seules la gare de départ et l’arrivée sont attestées.','note'));
+  // animation
+  const longueurs=[0]; for(let i=1;i<pts.length;i++) longueurs.push(longueurs[i-1]+distance(pts[i-1],pts[i]));
+  const total=longueurs[longueurs.length-1]||1, duree=Math.min(12000,Math.max(4000,pts.length*600));
+  const couche=L.polyline([pts[0]],{color:couleurs[t.famille],weight:6,opacity:1}).addTo(carte);
+  const train=L.marker(pts[0],{icon:L.divIcon({className:'train-mobile',iconSize:[24,24],iconAnchor:[12,12],html:'🚂'}),interactive:false}).addTo(carte);
+  animation={couche,train,id:0}; const debut=performance.now();
+  const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function pas(now){
+    const f = reduit ? 1 : Math.min(1,(now-debut)/duree), d=f*total;
+    let i=1; while(i<longueurs.length-1 && longueurs[i]<d) i++;
+    const seg=(longueurs[i]-longueurs[i-1])||1, r=Math.max(0,Math.min(1,(d-longueurs[i-1])/seg));
+    const p=[pts[i-1][0]+(pts[i][0]-pts[i-1][0])*r, pts[i-1][1]+(pts[i][1]-pts[i-1][1])*r];
+    couche.setLatLngs([...pts.slice(0,i),p]); train.setLatLng(p);
+    lis.forEach((li,k)=>{li.classList.toggle('passe',k<i||f===1);li.classList.toggle('actuelle',k===i&&f<1);});
+    if(f<1) animation.id=requestAnimationFrame(pas); else lis[lis.length-1].classList.add('actuelle');
+  }
+  animation.id=requestAnimationFrame(pas);
+  history.replaceState(null,'','#'+t.id);
+}
+let choisirAnnee=()=>{};
+function construire(){
+  carte = L.map('carte',{center:[50.5,12],zoom:window.innerWidth<700?3:4,minZoom:3,maxZoom:10,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
+  for(const z of zones) L.polygon(z.points,{color:z.couleur,weight:1.5,fillColor:z.couleur,fillOpacity:.22}).bindTooltip(z.nom+' — '+z.info,{sticky:true,className:'bulle-zone'}).addTo(carte);
+  const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=900;d.innerHTML='<summary>L’Europe de 1942-1944</summary>'+zones.map(z=>'<div><i style="background:'+z.couleur+'55;border-color:'+z.couleur+'"></i>'+z.nom+'</div>').join('')+'<div><i style="background:#1b1b1b;transform:rotate(45deg);width:10px;height:10px"></i>Camp</div>';L.DomEvent.disableClickPropagation(d);return d;}});
+  new Legende({position:'topright'}).addTo(carte);
+  for(const c of donnees.camps){
+    const n = donnees.trains.filter(t=>(t.destinations||[]).includes(c.id)).length;
+    const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque',iconSize:[16,16],html:'<span></span>'}),title:c.nom}).addTo(carte);
+    m.bindTooltip(c.nom,{permanent:n>0,direction:'right',className:'camp-nom',offset:[8,0]});
+    m.bindPopup(c.nom+'<br>'+n+(n>1?' convois documentés':' convoi documenté')+' depuis la France');
+  }
+  groupeTrajets = L.layerGroup().addTo(carte);
+  document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
+  const cur=document.getElementById('annee'), txt=document.getElementById('annee-texte');
+  choisirAnnee = v => {annee = v>=1942 ? v : 0; cur.value=annee||1941; const lib=annee?String(annee):'Toute la période'; txt.textContent=lib; cur.setAttribute('aria-valuetext',lib); actualiser();};
+  cur.addEventListener('input',()=>choisirAnnee(Number(cur.value)));
+  const fam=document.getElementById('familles');
+  for(const [k,l] of Object.entries(donnees.familles)){const lab=el('label'),c=document.createElement('input'),i=el('i');c.type='checkbox';c.checked=true;casesFamilles[k]=c;c.onchange=()=>{c.checked?famillesActives.add(k):famillesActives.delete(k);actualiser();};i.style.background=couleurs[k];lab.append(c,i,l);fam.append(lab);}
+  const utilises = new Set(donnees.trains.flatMap(t=>t.destinations||[]));
+  for(const c of donnees.camps.filter(c=>utilises.has(c.id))) filtreCamp.append(new Option(c.nom,c.id));
+  filtreCamp.addEventListener('change',actualiser);
+  choisirAnnee(0);
+  const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
+  if(cible) setTimeout(()=>{animer(cible,true);},400);
+}
+fetch('trains-deportation.json?v=202611291200').then(r=>r.json()).then(d=>{
+  d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
+  donnees=d; construire();
+}).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
+})();
+</script>
+</body></html>
