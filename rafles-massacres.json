@@ -1074,10 +1074,6 @@
         {
           "titre": "Dépositions et rapport du commissaire Pierre Maurel, publiés par le Cercle d’histoire d’Argenton",
           "url": "https://cercledhistoiredargenton.e-monsite.com/medias/files/9-juin-depositions-et-rapport-p.maurel.pdf"
-        },
-        {
-          "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
-          "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
         }
       ],
       "noms": [],
@@ -1158,10 +1154,6 @@
         {
           "titre": "Ministère de la Culture — Valréas, Mur des fusillés",
           "url": "https://www.culture.gouv.fr/regions/drac-provence-alpes-cote-d-azur/politique-et-actions-culturelles/architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/le-label-architecture-contemporaine-remarquable-en-provence-alpes-cote-d-azur/label-acr-vaucluse/valreas/valreas-mur-des-fusilles"
-        },
-        {
-          "titre": "Wikipédia — Liste de massacres perpétrés par les forces allemandes en France (point de départ, à vérifier)",
-          "url": "https://fr.wikipedia.org/wiki/Liste_de_massacres_perp%C3%A9tr%C3%A9s_par_les_forces_allemandes_en_France_durant_la_Seconde_Guerre_mondiale"
         }
       ],
       "dateFin": null,
@@ -1436,6 +1428,95 @@
       "noms": [],
       "listeNoms": null,
       "etatNoms": "a-saisir",
+      "annee": 1944
+    },
+    {
+      "id": "les-crottes-1944",
+      "niveau": "recense",
+      "type": "massacre",
+      "date": "1944-03-03",
+      "commune": "Labastide-de-Virac",
+      "departement": "07",
+      "position": [
+        44.3551,
+        4.4236
+      ],
+      "nombre": 15,
+      "victimes": "15 habitants du hameau des Crottes fusillés, selon le Musée de la Résistance en ligne.",
+      "sources": [
+        {
+          "titre": "Musée de la Résistance en ligne — Monument commémoratif du hameau des Crottes",
+          "url": "https://www.museedelaresistanceenligne.org/media.php?media=3052&popin=true"
+        },
+        {
+          "titre": "Préfecture de l’Ardèche — Commémoration du massacre du hameau des Crottes",
+          "url": "https://www.ardeche.gouv.fr/layout/set/print/Actualites/Archives-des-actualites/Annee-2018/74eme-anniversaire-du-Massacre-du-Hameau-des-Crottes"
+        }
+      ],
+      "annee": 1944
+    },
+    {
+      "id": "brantome-1944-03-26",
+      "niveau": "recense",
+      "type": "otages",
+      "date": "1944-03-26",
+      "commune": "Brantôme en Périgord",
+      "departement": "24",
+      "position": [
+        45.379187,
+        0.642777
+      ],
+      "nombre": 26,
+      "victimes": "25 otages extraits de la prison de Limoges et fusillés. Le monument porte 26 noms avec celui d’un garçon tué à proximité, selon le Centre départemental de la mémoire.",
+      "sources": [
+        {
+          "titre": "Centre départemental de la mémoire de la Dordogne — Monument de Brantôme",
+          "url": "https://cdm24.fr/locations/monument-au-morts-de-brantome/"
+        }
+      ],
+      "annee": 1944
+    },
+    {
+      "id": "la-bachellerie-1944-03-30",
+      "niveau": "recense",
+      "type": "massacre",
+      "date": "1944-03-30",
+      "commune": "La Bachellerie",
+      "departement": "24",
+      "position": [
+        45.1313,
+        1.1612
+      ],
+      "nombre": 13,
+      "victimes": "13 personnes exécutées à La Bachellerie lors de l’arrivée d’une colonne allemande le 30 mars, selon la notice de la stèle. Le chiffre porte sur cette commune et cette journée.",
+      "sources": [
+        {
+          "titre": "Centre départemental de la mémoire de la Dordogne — Stèle de la Genèbre",
+          "url": "https://cdm24.fr/stele-de-la-genebre/"
+        }
+      ],
+      "annee": 1944
+    },
+    {
+      "id": "rouffignac-1944",
+      "niveau": "recense",
+      "type": "represailles",
+      "date": "1944-03-31",
+      "dateFin": "1944-04-02",
+      "commune": "Rouffignac-Saint-Cernin-de-Reilhac",
+      "departement": "24",
+      "position": [
+        45.0486,
+        0.9696
+      ],
+      "nombre": 6,
+      "victimes": "Six personnes fusillées ou déportées lors des représailles et de l’incendie du village, selon le Centre départemental de la mémoire.",
+      "sources": [
+        {
+          "titre": "Centre départemental de la mémoire de la Dordogne — Espace du 31 mars 1944",
+          "url": "https://cdm24.fr/brehmer-a-rouffignac/"
+        }
+      ],
       "annee": 1944
     }
   ]
