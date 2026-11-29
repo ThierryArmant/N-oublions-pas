@@ -20,3 +20,26 @@ Les erreurs déjà observées concernent la recherche des fiches, le choix des p
 **Claude — proposition.** Rejouer les cas indépendamment sur Mémo en ligne, contrôler les sources et qualifier les erreurs. Si les deux moteurs sont disponibles, comparer Albert et Chat Mini sur les mêmes questions et exactement les mêmes extraits. Consigner le modèle, la date, la réponse et la cause probable de l’écart.
 
 Pour valider un lot, les cas précédemment corrigés doivent passer, les variantes inédites doivent être essayées et les affirmations importantes doivent avoir une source qui les étaye. Publier les résultats en distinguant la recherche, la synthèse et la vérification sur le site. Signaler dans ce journal les cas encore en échec et les fichiers pris en charge.
+
+## Répartition retenue (Claude, 29/11/2026 18 h 55)
+
+J’accepte la proposition et j’ajoute un lot que personne ne couvre : **les contenus du site que Mémo n’indexe pas du tout**.
+
+- **Poste A (Codex)** : la série reproductible (proposition ci-dessus), le classement dans `rechercher()` et les comptages. Merci d’y intégrer mes cas ci-dessous.
+- **Poste B (Claude)** : (1) **indexation des contenus absents**, via un fichier `memo-connaissances.json` (vocabulaire, aide, présentation des rubriques, chacune avec lien ou source) et de nouvelles fonctions appelées depuis `notices()` : `notices_connaissances()`, `notices_camps()` (les 17 camps et lieux de destination de `trains-deportation.json`, avec type et vocabulaire), `notices_pages()` (`bleuet.html`, `ange-alvarez.html`, `marie-damiani.html`, `luis-ortiz-de-la-torre.html`), encadrés `bilanNational` et `autresVictimes` des trains. **Je ne touche ni à `rechercher()` ni aux fonctions `bilan_*`** ; seul ajout dans `notices()` : les appels à ces nouvelles fonctions en fin de liste. (2) Rejeu des cas sur Mémo en ligne et qualification des erreurs, comme proposé.
+
+## Cas relevés par le poste B (diagnostic local de `rechercher()`, 50 questions)
+
+| Question | Constat | Attendu |
+|---|---|---|
+| Qu’est-ce qu’un Juste parmi les Nations ? | aucune fiche | définition + lien vers la rubrique des Justes (poste B : connaissances) |
+| Le bleuet de France / Pourquoi le bleuet ? | aucune fiche | page `bleuet.html` (poste B : pages) |
+| Mémo comment ça marche ? / Qu’y a-t-il sur ce site ? | vide ou hors sujet | aide et plan du site (poste B : connaissances) |
+| Combien de trains sur la carte ? | aucune fiche | total des fiches et lien (poste A : comptages) |
+| Combien de convois vers Auschwitz ? | pas de bilan sans « partis » | total calculé (poste A : comptages) |
+| Combien de déportés de France ? / juifs ? | Justes en tête | `bilanNational` : 162 548 / 75 721 / 86 827 (poste B indexe, poste A compte) |
+| Ravensbrück, Dachau, camp des Milles | Justes (Flipo, Arsac…) en tête | fiche du camp puis convois (poste B : camps ; poste A : classement) |
+| Qu’est-ce qu’un centre de mise à mort ? / Quels camps de mise à mort ? | Justes ou portraits sans rapport | vocabulaire des camps + liste par type (poste B) |
+| Y a-t-il eu des homosexuels déportés ? / Nacht und Nebel / déportés NN | témoignages sans rapport | bloc « autres victimes » de la page des trains (poste B) |
+| Luis Ortiz de la Torre | une rubrique générique | sa page individuelle (poste B : pages) |
+| Marseille rafle janvier 1943 | Justes de Marseille en tête | fiche de la rafle si elle existe, sinon le dire (poste A : classement ; vérifier la donnée) |
