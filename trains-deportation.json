@@ -260,6 +260,210 @@
       ]
     },
     {
+      "id": "convoi-13-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 13",
+      "nom": "",
+      "dateDepart": "1942-07-31",
+      "dateArrivee": null,
+      "depart": "Gare de Pithiviers",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1049,
+      "survivants": 16,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Pithiviers",
+          "position": [
+            48.17361,
+            2.24167
+          ],
+          "date": "1942-07-31",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Un témoignage publié par le Mémorial de la Shoah suit des membres d’une famille arrêtée au Vél d’Hiv, internée à Pithiviers, puis déportée par ce convoi. Le tableau de Bobigny indique 1 049 personnes déportées et 16 survivants en 1945.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Témoignage sur la déportation d’une famille raflée au Vél d’Hiv",
+          "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/2016-17/sevigne.pdf"
+        }
+      ]
+    },
+    {
+      "id": "convoi-14-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 14",
+      "nom": "",
+      "dateDepart": "1942-08-03",
+      "dateArrivee": null,
+      "depart": "Gare de Pithiviers",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1034,
+      "survivants": 6,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Pithiviers",
+          "position": [
+            48.17361,
+            2.24167
+          ],
+          "date": "1942-08-03",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Des familles arrêtées au Vél d’Hiv avaient été transférées à Pithiviers. Un témoignage publié par le Mémorial de la Shoah documente le départ d’une mère par ce train, deux jours après la déportation de son mari et d’une de leurs filles par le convoi 13.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Témoignage sur la déportation d’une famille raflée au Vél d’Hiv",
+          "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/2016-17/sevigne.pdf"
+        },
+        {
+          "titre": "Yad Vashem — Convoi 14",
+          "url": "https://collections.yadvashem.org/fr/deportations/5092585"
+        }
+      ]
+    },
+    {
+      "id": "convoi-15-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 15",
+      "nom": "",
+      "dateDepart": "1942-08-05",
+      "dateArrivee": null,
+      "depart": "Beaune-la-Rolande",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1014,
+      "survivants": 6,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Beaune-la-Rolande",
+          "position": [
+            48.071,
+            2.43
+          ],
+          "date": "1942-08-05",
+          "note": "départ, repère communal"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi quitte Beaune-la-Rolande, l’un des deux camps du Loiret où des familles arrêtées au Vél d’Hiv ont été internées. Le Mémorial de la Shoah rappelle que les enfants ont été séparés de leurs parents lors de ces départs.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Mémorial de la Shoah — Convois partis des camps du Loiret",
+          "url": "https://www.memorialdelashoah.org/archives-et-documentation/quest-ce-que-la-shoah/questions-frequentes.html"
+        }
+      ]
+    },
+    {
+      "id": "convoi-16-1942",
+      "famille": "juifs",
+      "numero": "Convoi n° 16",
+      "nom": "",
+      "dateDepart": "1942-08-07",
+      "dateArrivee": null,
+      "depart": "Gare de Pithiviers",
+      "destinations": [
+        "auschwitz"
+      ],
+      "deportes": 1069,
+      "survivants": 7,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Gare de Pithiviers",
+          "position": [
+            48.17361,
+            2.24167
+          ],
+          "date": "1942-08-07",
+          "note": "départ"
+        },
+        {
+          "lieu": "Auschwitz-Birkenau",
+          "position": [
+            50.036,
+            19.178
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce convoi quitte Pithiviers pour Auschwitz-Birkenau après le transfert de familles arrêtées au Vél d’Hiv. Le tableau de Bobigny indique 1 069 personnes déportées et sept survivants en 1945.",
+      "liens": [
+        "vel-dhiv-1942"
+      ],
+      "sources": [
+        {
+          "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Yad Vashem — Convoi 16",
+          "url": "https://collections.yadvashem.org/fr/deportations/5092587"
+        }
+      ]
+    },
+    {
       "id": "convoi-20-1942",
       "famille": "juifs",
       "numero": "Convoi n° 20",
