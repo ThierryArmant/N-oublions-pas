@@ -6,7 +6,7 @@
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
 header{background:var(--ink);color:#fff;padding:18px max(20px,calc((100vw - 1150px)/2))}
 header a{color:#fff;text-decoration:none;margin-right:18px}
-main{max-width:1150px;margin:auto;padding:30px 20px 70px}
+main{max-width:1600px;margin:auto;padding:30px 20px 70px}
 h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
 h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .eyebrow{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--juifs);font-weight:700}
@@ -23,10 +23,15 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .familles{display:flex;gap:6px 16px;flex-wrap:wrap}
 .familles label{display:flex;align-items:center;gap:6px;cursor:pointer}
 .familles i{display:inline-block;width:22px;height:4px;border-radius:2px}
-.cadre{display:grid;grid-template-columns:minmax(0,1fr) 300px}
-#carte{height:clamp(440px,72vh,700px);background:#d8d3c4}
+.cadre{--hauteur-carte:clamp(480px,76vh,820px);display:grid;grid-template-columns:minmax(0,3fr) minmax(340px,2fr)}
+.colonne-convois{display:flex;flex-direction:column;height:var(--hauteur-carte);min-width:0;background:#fffaf0;border-left:1px solid #cfc6b2}
+.liste-convois{flex:1;min-height:0;overflow:auto;padding:12px 16px;overflow-wrap:anywhere}
+.liste-convois h2{margin:0}
+.liste-convois #compteur{margin:6px 0 12px;font-size:.9rem}
+.liste-convois .fiche.active{outline:2px solid var(--couleur);outline-offset:-2px}
+#carte{height:var(--hauteur-carte);background:#d8d3c4}
 #carte .leaflet-tile-pane{filter:grayscale(.6) sepia(.6) saturate(.7) contrast(.92) brightness(1.02)}
-#panneau{border-left:1px solid #cfc6b2;background:#fffaf0;padding:14px 16px;max-height:clamp(440px,72vh,700px);overflow:auto}
+#panneau{background:#fffaf0;padding:12px 16px;border-bottom:1px solid #cfc6b2;max-height:34%;overflow:auto}
 #panneau h3{margin:0 0 4px;font-size:1.15rem}
 #panneau .vide{color:#6a6255;font-size:.92rem}
 #panneau ol{margin:10px 0 0;padding-left:20px;font-size:.88rem}
@@ -89,7 +94,7 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .fiche:target{box-shadow:0 0 0 3px #e2b45a}
 .indicatif{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:4px;background:#f1ebde;color:#5d5444;font-size:.75rem;font-weight:600}
 footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
-@media(max-width:820px){.cadre{grid-template-columns:1fr}#panneau{border-left:0;border-top:1px solid #cfc6b2;max-height:none}}
+@media(max-width:820px){.cadre{grid-template-columns:1fr;--hauteur-carte:clamp(360px,66vh,650px)}.colonne-convois{height:auto;border-left:0}.liste-convois{overflow:visible}#panneau{border-top:1px solid #cfc6b2;max-height:180px}}
 .train-hero{
   min-height:270px;
   display:flex;
@@ -163,7 +168,14 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 </div>
 <div class="cadre">
 <div id="carte" role="region" aria-label="Carte de l’Europe et trajets des trains"></div>
-<aside id="panneau" aria-live="polite"><p class="vide">Choisissez un train dans la liste sous la carte ou cliquez sur un trajet pour l’animer. Touchez un camp pour afficher sa fiche.</p></aside>
+<div class="colonne-convois">
+<aside id="panneau" aria-live="polite"><p class="vide">Choisissez un train dans la liste ou cliquez sur un trajet pour l’animer. Touchez un camp pour afficher sa fiche.</p></aside>
+<section class="liste-convois" aria-labelledby="titre-convois" tabindex="0">
+<h2 id="titre-convois">Les convois</h2>
+<p id="compteur" role="status"></p>
+<div class="fiches" id="fiches"></div>
+</section>
+</div>
 </div>
 <p class="note" style="margin:0;padding:9px 16px 12px"><span id="compte-carte"></span> Frontières de 1942-1944 en tracé simplifié, à valeur indicative. Trait plein : trajet dont les étapes sont attestées par une source. Tirets : seules la gare de départ et l’arrivée sont connues, le tracé entre les deux est approximatif.</p>
 </section>
@@ -185,9 +197,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
     </div>
   </dl>
 </section>
-<h2 style="margin-bottom:0">Les convois</h2>
-<p id="compteur" role="status"></p>
-<div class="fiches" id="fiches"></div>
+
 <p class="note" style="margin-top:28px"><strong>Vocabulaire.</strong> Les historiens distinguent aujourd’hui les <em>camps de concentration</em>, où les détenus sont soumis au travail forcé, à la faim et aux violences, des <em>centres de mise à mort</em>, conçus pour assassiner dès leur arrivée les personnes déportées. L’expression « camp d’extermination », longtemps employée, est remplacée par « centre de mise à mort ». Auschwitz-Birkenau et Majdanek étaient à la fois des camps de concentration et des centres de mise à mort.</p>
 <p class="note">Sources : chaque fiche cite les siennes (Mémorial de la Shoah, Mémorial d’Auschwitz, Yad Vashem, Fondation pour la mémoire de la déportation, mémoriaux des camps, associations de mémoire des convois). La page s’enrichit au fur et à mesure que les convois sont documentés.</p>
 </main>
@@ -222,7 +232,7 @@ const nomCamp = id => (donnees.camps.find(c=>c.id===id)||{nom:id}).nom;
 const titre = t => t.nom ? t.nom+' · '+t.numero : t.numero;
 
 function fiche(t){
-  const art = el('article',null,'fiche'); art.id=t.id; art.style.setProperty('--couleur',couleurs[t.famille]);
+  const art = el('article',null,'fiche'); art.id=t.id; art.classList.toggle('active',t===trainActif); art.style.setProperty('--couleur',couleurs[t.famille]);
   art.append(el('h3',titre(t)));
   const m = el('div',null,'meta');
   m.append(donnees.familles[t.famille]+' · départ le '+dateFr(t.dateDepart)+' de '+t.depart+' → '+(t.destinations||[]).map(nomCamp).join(', ')+(t.dateArrivee?' (arrivée le '+dateFr(t.dateArrivee)+')':''));
@@ -257,6 +267,7 @@ function infoConvoi(t){
   return texte;
 }
 function majTrajets(){
+  for(const fiche of conteneur.children) fiche.classList.toggle('active',fiche.id===trainActif?.id);
   groupeTrajets.clearLayers();
   const liste = donnees.trains.filter(correspond);
   const departs = new Map();
@@ -301,7 +312,7 @@ function actualiser(){
   for(const k in casesFamilles) casesFamilles[k].checked = famillesActives.has(k);
   if(trainActif && !correspond(trainActif)){
     effacerAnimation(); trainActif=null; history.replaceState(null,'',location.pathname+location.search);
-    panneau.replaceChildren(el('p','Choisissez un train dans la liste sous la carte ou cliquez sur un trajet pour l’animer.','vide'));
+    panneau.replaceChildren(el('p','Choisissez un train dans la liste ou cliquez sur un trajet pour l’animer.','vide'));
   }
   majTrajets(); rendreListe();
 }
@@ -312,7 +323,7 @@ function distance(a,b){return Math.hypot(a[0]-b[0],(a[1]-b[1])*Math.cos((a[0]+b[
 function animer(t,defiler){
   effacerAnimation();
   trainActif=t; majTrajets();
-  if(defiler) document.getElementById('carte').scrollIntoView({behavior:'smooth',block:'center'});
+  if(defiler && window.matchMedia('(max-width:820px)').matches) document.getElementById('carte').scrollIntoView({behavior:'smooth',block:'center'});
   const pts=t.etapes.map(e=>e.position);
   carte.fitBounds(L.latLngBounds(pts).pad(.25),{maxZoom:7});
   // panneau
