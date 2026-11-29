@@ -2793,7 +2793,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
  }
  function preparerCarte(){
    if(!carteZone) return;
-   fetch('justes-carte.json').then(r=>{if(!r.ok) throw Error();return r.json()}).then(exactes=>{
+   fetch('justes-carte.json?v=202611290900').then(r=>{if(!r.ok) throw Error();return r.json()}).then(exactes=>{
      const parNom = {};
      for(const k of Object.keys(exactes)){const n=norm(k.split('|')[0]);(parNom[n]=parNom[n]||[]).push(k)}
      carteCoordonnees = {exactes,parNom};
