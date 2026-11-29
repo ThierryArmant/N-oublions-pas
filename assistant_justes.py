@@ -615,7 +615,7 @@ def rechercher(question, limit=6):
 
 def cheminots_reconnus(question):
     mots = tokens(question)
-    termes = concepts(mots - RECHERCHE_STOP - {"france", "atil", "yatil", "aussi"})
+    termes = concepts(mots - RECHERCHE_STOP - {"france", "atil", "yatil", "aussi", "connais", "connaissez", "connait", "vous", "bonjour"})
     vaucluse = bool(termes & {"vaucluse", "vauclusien", "vauclusiens", "vauclusienne", "vauclusiennes", "84"})
     if vaucluse:
         termes -= {"vaucluse", "vauclusien", "vauclusiens", "vauclusienne", "vauclusiennes", "84"}
