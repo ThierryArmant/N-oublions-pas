@@ -83,7 +83,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <p id="contexte" aria-live="polite"></p>
 <div class="types" id="types" role="group" aria-label="Types d’événements affichés"></div>
 <div id="carte" role="region" aria-label="Carte des rafles et massacres"></div>
-<p class="note"><span id="compte-carte"></span> Le curseur montre les événements qui commencent l’année choisie. Le tracé des zones est simplifié et donné à titre indicatif. Pour une rafle qui touche toute une région, la punaise est placée sur la ville indiquée dans la fiche.</p>
+<p class="note"><span id="compte-carte"></span> Les filtres de la carte (types, année, enfants) et ceux de la liste sous la carte agissent ensemble : la liste montre exactement les événements affichés sur la carte. Le tracé des zones est simplifié et donné à titre indicatif. Pour une rafle qui touche toute une région, la punaise est placée sur la ville indiquée dans la fiche.</p>
 </section>
 
 <div class="filtres" role="search" aria-label="Rechercher un événement">
@@ -140,7 +140,7 @@ const etats = {'complet':'Liste complète','partiel':'Liste partielle','a-saisir
    1944:'Les arrestations continuent jusqu’à l’été. Débarquements en Normandie (6 juin) et en Provence (15 août) ; le dernier grand convoi quitte Drancy le 17 août. La plus grande partie du pays est libérée à l’automne.'
  };
 
-let donnees = null, annee = 0, attente = 0;
+let donnees = null, annee = 0, attente = 0, choisirAnnee = () => {};
 const typesActifs = new Set(Object.keys(couleurs));
 const filtreType = document.getElementById('filtre-type');
 const filtreTexte = document.getElementById('filtre-texte');
@@ -188,18 +188,23 @@ function fiche(e,cat){
   art.append(det);
   return art;
 }
-function visibleListe(e){
-  if(filtreType.value && e.type!==filtreType.value) return false;
+const casesTypes = {};
+let majPunaises = () => {};
+function correspond(e){
+  if(!typesActifs.has(e.type)) return false;
+  if(annee && e.annee!==annee) return false;
   if(filtreEnfants.checked && !e.enfants) return false;
   const q = norm(filtreTexte.value.trim());
   if(!q) return true;
   return norm([e.titre,e.commune,e.victimes,e.recit,(e.noms||[]).map(n=>n.prenom+' '+n.nom).join(' '),e.sources.map(s=>s.titre).join(' ')].join(' ')).includes(q);
 }
 function rendreListe(){
-  const liste = donnees.evenements.filter(visibleListe);
+  const liste = donnees.evenements.filter(correspond);
   const fiches = liste.filter(e=>e.niveau!=='recense'), recenses = liste.filter(e=>e.niveau==='recense');
   const enfants = liste.reduce((s,e)=>s+(e.enfants||0),0);
-  compteur.textContent = fiches.length+(fiches.length>1?' fiches détaillées':' fiche détaillée')+(recenses.length?' et '+recenses.length+' autres lieux recensés':'')+(enfants?' · au moins '+enfants.toLocaleString('fr-FR')+' enfants concernés':'');
+  const tous = typesActifs.size===Object.keys(couleurs).length;
+  const filtres = [tous ? '' : [...typesActifs].map(k=>donnees.categories[k]).join(', '), annee ? 'commencés en '+annee : '', filtreEnfants.checked ? 'touchant des enfants' : '', filtreTexte.value.trim() ? '« '+filtreTexte.value.trim()+' »' : ''].filter(Boolean);
+  compteur.textContent = (filtres.length ? 'Filtre : '+filtres.join(' · ')+' — ' : '')+fiches.length+(fiches.length>1?' fiches détaillées':' fiche détaillée')+(recenses.length?' et '+recenses.length+' autres lieux recensés':'')+(enfants?' · au moins '+enfants.toLocaleString('fr-FR')+' enfants concernés':'');
   conteneur.replaceChildren(...fiches.map(e=>fiche(e,donnees.categories)));
   if(recenses.length){
     const d = document.createElement('details'); d.className='recenses';
@@ -214,8 +219,15 @@ function rendreListe(){
     d.append(ul); conteneur.append(d);
   }
 }
+function actualiser(){
+  const cles = Object.keys(couleurs);
+  filtreType.value = typesActifs.size===1 ? [...typesActifs][0] : '';
+  for(const k of cles) if(casesTypes[k]) casesTypes[k].checked = typesActifs.has(k);
+  majPunaises(); rendreListe();
+}
 function ouvrir(id){
-  filtreType.value=''; filtreTexte.value=''; filtreEnfants.checked=false; rendreListe();
+  const e = donnees.evenements.find(x=>x.id===id);
+  if(e && !correspond(e)){ filtreTexte.value=''; filtreEnfants.checked=false; for(const k of Object.keys(couleurs)) typesActifs.add(k); if(annee && e.annee!==annee) choisirAnnee(0); actualiser(); }
   const art = document.getElementById(id);
   if(!art) return;
   art.closest('details.recenses')?.setAttribute('open','');
@@ -266,9 +278,9 @@ function construireCarte(){
   const groupe = L.markerClusterGroup({maxClusterRadius:30,showCoverageOnHover:false,spiderfyOnMaxZoom:true,
     iconCreateFunction:g=>L.divIcon({className:'grappe',iconSize:[34,34],html:'<span>'+g.getChildCount()+'</span>'})});
   carte.addLayer(groupe);
-  function majPunaises(){
+  majPunaises = function(){
     carte.closePopup();
-    const visibles = donnees.evenements.filter(e=>typesActifs.has(e.type) && (!annee || e.annee===annee) && (!filtreEnfants.checked || e.enfants));
+    const visibles = donnees.evenements.filter(correspond);
     groupe.clearLayers();
     groupe.addLayers(visibles.map(e=>{
       const m = e.niveau==='recense'
@@ -294,7 +306,7 @@ function construireCarte(){
     const lib = annee ? String(annee) : 'Toute la période';
     texte.textContent = lib; curseur.setAttribute('aria-valuetext',lib);
     contexte.textContent = annee ? contextesAnnees[annee] : 'Faites glisser le curseur ou lancez la lecture pour suivre les événements année par année.';
-    majZones(); majPunaises();
+    majZones(); majPunaises(); rendreListe();
   }
   function stop(){clearInterval(minuterie);minuterie=null;lecture.textContent='▶ Lecture';lecture.setAttribute('aria-pressed','false');}
   curseur.addEventListener('input',()=>{stop();choisir(Number(curseur.value))});
@@ -307,11 +319,11 @@ function construireCarte(){
   const types = document.getElementById('types');
   for(const [cle,lib] of Object.entries(donnees.categories)){
     const lab = document.createElement('label'), c = document.createElement('input'), p = document.createElement('i');
-    c.type='checkbox'; c.checked=true; c.onchange=()=>{c.checked?typesActifs.add(cle):typesActifs.delete(cle);majPunaises()};
+    c.type='checkbox'; c.checked=true; casesTypes[cle]=c; c.onchange=()=>{c.checked?typesActifs.add(cle):typesActifs.delete(cle);actualiser()};
     p.style.background = couleurs[cle];
     lab.append(c,p,lib); types.append(lab);
   }
-  filtreEnfants.addEventListener('change',majPunaises);
+  choisirAnnee = choisir;
   document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
   choisir(0);
 }
@@ -320,9 +332,9 @@ fetch('rafles-massacres.json?v=202611291130').then(r=>r.json()).then(d=>{
   d.evenements = d.evenements.filter(publiable);
   donnees = d;
   for(const [cle,lib] of Object.entries(d.categories)) filtreType.append(new Option(lib,cle));
-  filtreType.addEventListener('change',rendreListe);
-  filtreTexte.addEventListener('input',rendreListe);
-  filtreEnfants.addEventListener('change',rendreListe);
+  filtreType.addEventListener('change',()=>{typesActifs.clear(); for(const k of (filtreType.value?[filtreType.value]:Object.keys(couleurs))) typesActifs.add(k); actualiser();});
+  filtreTexte.addEventListener('input',actualiser);
+  filtreEnfants.addEventListener('change',actualiser);
   rendreListe();
   construireCarte();
   if(location.hash.length>1) ouvrir(decodeURIComponent(location.hash.slice(1)));
