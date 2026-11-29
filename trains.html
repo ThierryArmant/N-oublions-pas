@@ -70,6 +70,11 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .bulle-convoi .infos-convoi{display:flex;align-items:baseline;gap:.5em}
 .convois-depart button{display:block;margin:4px 0;cursor:pointer;text-align:left}
 .legende i{display:inline-block;width:14px;height:12px;border:1px solid #555;flex:none}
+#bilan{margin:22px 0 6px;padding:14px 16px;background:#fbf6ea;border:1px solid #d9cdb3;border-radius:8px}
+#bilan h3{margin:0 0 6px;font-size:1.05rem}#bilan p{margin:4px 0;font-size:.92rem}
+#bilan .ligne{display:grid;grid-template-columns:minmax(150px,230px) 1fr auto;gap:10px;align-items:center;margin:8px 0;font-size:.9rem}
+#bilan .barre{height:12px;background:#e6dcc6;border-radius:6px;overflow:hidden}#bilan .barre i{display:block;height:100%}
+@media(max-width:600px){#bilan .ligne{grid-template-columns:1fr auto}#bilan .barre{grid-column:1/-1;order:3}}
 #compteur{font-weight:600;margin:20px 0 10px}
 .fiches{display:grid;gap:12px}
 .fiche{background:#fff;border:1px solid var(--line);border-left:6px solid var(--couleur);border-radius:8px;padding:14px 18px}
@@ -155,6 +160,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <p class="note" style="margin:0;padding:9px 16px 12px"><span id="compte-carte"></span> Frontières de 1942-1944 en tracé simplifié, à valeur indicative. Trait plein : trajet dont les étapes sont attestées par une source. Tirets : seules la gare de départ et l’arrivée sont connues, le tracé entre les deux est approximatif.</p>
 </section>
 
+<div id="bilan" hidden></div>
 <h2 style="margin-bottom:0">Les convois</h2>
 <p id="compteur" role="status"></p>
 <div class="fiches" id="fiches"></div>
@@ -380,9 +386,23 @@ function construire(){
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
   if(cible) setTimeout(()=>{animer(cible,true);},400);
 }
-fetch('trains-deportation.json?v=202611291420').then(r=>r.json()).then(d=>{
+function bilan(){
+  const b=donnees.bilanNational, z=document.getElementById('bilan'); if(!b) return;
+  const doc=f=>donnees.trains.filter(t=>!f||t.famille===f).reduce((s,t)=>s+(t.deportes||0),0);
+  z.replaceChildren(el('h3','Où en est la carte ?'));
+  z.append(el('p','Le Livre-Mémorial de la Fondation pour la mémoire de la déportation recense '+nb(b.total)+' personnes déportées depuis la France. Les trains documentés sur cette page en comptent '+nb(doc())+'.'));
+  for(const [k,l,ref] of [['juifs','Déportation des Juifs',b.juifs],['repression','Déportation de répression',b.repression]]){
+    const n=doc(k), pc=Math.min(100,Math.round(n/ref*100)), li=el('div',null,'ligne'), ba=el('div',null,'barre'), i=document.createElement('i');
+    i.style.width=pc+'%'; i.style.background=couleurs[k]; ba.append(i);
+    li.append(el('span',l),ba,el('span',nb(n)+' sur '+nb(ref)+' ('+pc+' %)')); z.append(li);
+  }
+  z.append(el('p','La déportation des Juifs se fait par grands convois, presque tous documentés ici. La répression compte des centaines de transports, souvent petits, et des départs isolés : la carte les ajoute au fur et à mesure. Une partie du total ne figurera jamais sur la carte : '+nb(b.reich)+' départs recensés depuis le Reich et non depuis la France, et '+nb(b.nonClasses)+' dossiers sans transport identifié. Des convois mixtes peuvent aussi être classés dans une famille différente.','note'));
+  const a=el('a','Source : '+b.source.titre+' ↗'); a.href=b.source.url; a.target='_blank'; a.rel='noopener';
+  const p=el('p',null,'note'); p.append(a); z.append(p); z.hidden=false;
+}
+fetch('trains-deportation.json?v=202611291440').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
-  donnees=d; construire();
+  donnees=d; construire(); bilan();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});
 })();
 </script>

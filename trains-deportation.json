@@ -6082,5 +6082,17 @@
     "concentration-mise-a-mort": "Camp de concentration et centre de mise à mort",
     "mise-a-mort": "Centre de mise à mort",
     "prison-execution": "Prison et lieu d’exécution"
+  },
+  "bilanNational": {
+    "total": 162548,
+    "juifs": 75721,
+    "repression": 86827,
+    "reich": 13128,
+    "nonClasses": 1537,
+    "note": "Personnes déportées depuis la France recensées par le Livre-Mémorial : 75 721 en tant que Juifs, 86 827 principalement par mesure de répression.",
+    "source": {
+      "titre": "Fondation pour la mémoire de la déportation — Le Livre-Mémorial",
+      "url": "https://fondationmemoiredeportation.com/livre-memorial/"
+    }
   }
 }
