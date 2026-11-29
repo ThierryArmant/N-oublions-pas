@@ -1184,11 +1184,19 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce train part de la gare du Bourget-Drancy à destination d’Auschwitz-Birkenau. Le tableau de Bobigny recense 991 personnes déportées et 1 survivants en 1945.",
+      "recit": "Ce train part de la gare du Bourget-Drancy à destination d’Auschwitz-Birkenau. Le tableau de Bobigny recense 991 personnes déportées et 1 survivants en 1945. Le Mémorial de Serge Klarsfeld identifie dans ce convoi 236 personnes venant du camp des Milles, déjà comprises dans son effectif.",
       "sources": [
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Serge Klarsfeld — Préface du Mémorial de la déportation des Juifs de France, édition 2012",
+          "url": "https://stevemorse.org/france/intro2012/Preface_Memorial_2012_francais.pdf"
+        },
+        {
+          "titre": "Site-mémorial du Camp des Milles — Les déportations d’août et septembre 1942",
+          "url": "https://www.campdesmilles.org/upload/campdesmilles-dossier-presentation.pdf"
         }
       ]
     },
@@ -1227,7 +1235,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Les enfants internés dans les camps du Loiret après la rafle du Vél d’Hiv sont transférés à Drancy en août. Le Mémorial de la Shoah rattache ce train à la série de convois qui les déportent vers Auschwitz-Birkenau.",
+      "recit": "Les enfants internés dans les camps du Loiret après la rafle du Vél d’Hiv sont transférés à Drancy en août. Le Mémorial de la Shoah rattache ce train à la série de convois qui les déportent vers Auschwitz-Birkenau. Le Mémorial de Serge Klarsfeld relève un groupe de 301 adultes venant de la zone non occupée, dont des internés des Milles, sans distinguer leur nombre.",
       "liens": [
         "vel-dhiv-1942"
       ],
@@ -1239,6 +1247,14 @@
         {
           "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
           "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        },
+        {
+          "titre": "Serge Klarsfeld — Préface du Mémorial de la déportation des Juifs de France, édition 2012",
+          "url": "https://stevemorse.org/france/intro2012/Preface_Memorial_2012_francais.pdf"
+        },
+        {
+          "titre": "Site-mémorial du Camp des Milles — Les déportations d’août et septembre 1942",
+          "url": "https://www.campdesmilles.org/upload/campdesmilles-dossier-presentation.pdf"
         }
       ]
     },
@@ -1277,7 +1293,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Le convoi emporte notamment des enfants de moins de douze ans arrêtés lors de la rafle du Vél d’Hiv, après leur internement dans les camps du Loiret. Le Mémorial de la Shoah a lu 1 012 noms. Le tableau publié par la gare de Bobigny indique 1 000 déportés et cinq survivants en 1945.",
+      "recit": "Le convoi emporte notamment des enfants de moins de douze ans arrêtés lors de la rafle du Vél d’Hiv, après leur internement dans les camps du Loiret. Le Mémorial de la Shoah a lu 1 012 noms. Le tableau publié par la gare de Bobigny indique 1 000 déportés et cinq survivants en 1945. Le Mémorial de Serge Klarsfeld identifie dans ce convoi 237 personnes venant du camp des Milles, déjà comprises dans son effectif.",
       "liens": [
         "vel-dhiv-1942"
       ],
@@ -1293,6 +1309,14 @@
         {
           "titre": "Mémorial de la Shoah — Lecture des noms du convoi 21",
           "url": "https://www.memorialdelashoah.org/yom-hashoah-2019.html"
+        },
+        {
+          "titre": "Serge Klarsfeld — Préface du Mémorial de la déportation des Juifs de France, édition 2012",
+          "url": "https://stevemorse.org/france/intro2012/Preface_Memorial_2012_francais.pdf"
+        },
+        {
+          "titre": "Site-mémorial du Camp des Milles — Les déportations d’août et septembre 1942",
+          "url": "https://www.campdesmilles.org/upload/campdesmilles-dossier-presentation.pdf"
         }
       ]
     },
@@ -1485,7 +1509,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce départ depuis Le Bourget-Drancy s’inscrit dans la déportation des enfants séparés de leurs parents après la rafle du Vél d’Hiv. La destination du train est Auschwitz-Birkenau.",
+      "recit": "Ce départ depuis Le Bourget-Drancy s’inscrit dans la déportation des enfants séparés de leurs parents après la rafle du Vél d’Hiv. La destination du train est Auschwitz-Birkenau. Le Mémorial de Serge Klarsfeld identifie dans ce convoi 108 personnes venant du camp des Milles, déjà comprises dans son effectif.",
       "liens": [
         "vel-dhiv-1942"
       ],
@@ -1497,6 +1521,14 @@
         {
           "titre": "Mémorial de la Shoah de Drancy — Du Loiret à Drancy, la séparation des familles",
           "url": "https://drancy.memorialdelashoah.org/activites/expositions/expositions-temporaires/lexposition.html"
+        },
+        {
+          "titre": "Serge Klarsfeld — Préface du Mémorial de la déportation des Juifs de France, édition 2012",
+          "url": "https://stevemorse.org/france/intro2012/Preface_Memorial_2012_francais.pdf"
+        },
+        {
+          "titre": "Site-mémorial du Camp des Milles — Les déportations d’août et septembre 1942",
+          "url": "https://www.campdesmilles.org/upload/campdesmilles-dossier-presentation.pdf"
         }
       ]
     },
@@ -1682,11 +1714,19 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce train part de la gare du Bourget-Drancy à destination d’Auschwitz-Birkenau. Le tableau de Bobigny recense 1000 personnes déportées et 34 survivants en 1945.",
+      "recit": "Ce train part de la gare du Bourget-Drancy à destination d’Auschwitz-Birkenau. Le tableau de Bobigny recense 1000 personnes déportées et 34 survivants en 1945. Le Mémorial de Serge Klarsfeld identifie dans ce convoi 488 personnes venant du camp des Milles, déjà comprises dans son effectif.",
       "sources": [
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Serge Klarsfeld — Préface du Mémorial de la déportation des Juifs de France, édition 2012",
+          "url": "https://stevemorse.org/france/intro2012/Preface_Memorial_2012_francais.pdf"
+        },
+        {
+          "titre": "Site-mémorial du Camp des Milles — Les déportations d’août et septembre 1942",
+          "url": "https://www.campdesmilles.org/upload/campdesmilles-dossier-presentation.pdf"
         }
       ]
     },
@@ -1725,11 +1765,23 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Ce train part de la gare du Bourget-Drancy à destination d’Auschwitz-Birkenau. Le tableau de Bobigny recense 1000 personnes déportées et 43 survivants en 1945.",
+      "recit": "Ce train part de la gare du Bourget-Drancy à destination d’Auschwitz-Birkenau. Le tableau de Bobigny recense 1000 personnes déportées et 43 survivants en 1945. Le Mémorial de Serge Klarsfeld identifie dans ce convoi 70 personnes venant du camp des Milles, déjà comprises dans son effectif.",
       "sources": [
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Serge Klarsfeld — Préface du Mémorial de la déportation des Juifs de France, édition 2012",
+          "url": "https://stevemorse.org/france/intro2012/Preface_Memorial_2012_francais.pdf"
+        },
+        {
+          "titre": "Site-mémorial du Camp des Milles — Les déportations d’août et septembre 1942",
+          "url": "https://www.campdesmilles.org/upload/campdesmilles-dossier-presentation.pdf"
+        },
+        {
+          "titre": "Yad Vashem — Transfert de Saint-Sulpice à Drancy, 2 septembre 1942, et rapport du rabbin Georges Apeloig",
+          "url": "https://collections.yadvashem.org/fr/deportations/11148206"
         }
       ]
     },
