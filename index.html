@@ -460,7 +460,7 @@ html:not(.vue-justes) #justes{display:none}
 .justes-carte-bloc>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 16px;cursor:pointer;font:700 clamp(18px,2.2vw,23px)/1.25 Georgia,serif;color:#3a2f22;background:linear-gradient(120deg,#efe4cb,#e4dcc6)}
 .justes-carte-bloc>summary small{font:400 .85rem system-ui;color:#5d5444}
 #justes-carte{height:clamp(380px,68vh,640px);background:#efe6d2}
-#justes-carte .leaflet-tile-pane{filter:sepia(.6) saturate(.75) contrast(.96) brightness(.98)}
+#justes-carte .leaflet-tile-pane{filter:grayscale(.55) sepia(.65) saturate(.7) contrast(.92) brightness(1.03)}
 .justes-carte-bloc .note{margin:0;padding:9px 16px 12px;font-size:.8rem;line-height:1.45}
 .justes-punaise{background:none;border:0}
 .justes-punaise svg{filter:drop-shadow(1px 2px 1.5px #0006)}
@@ -2488,7 +2488,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      return;
    }
    const carte = L.map(carteZone,{center:[46.6,2.5],zoom:window.innerWidth<650 ? 5 : 6,minZoom:4,maxZoom:15,scrollWheelZoom:false,maxBounds:[[38,-12],[54,16]]});
-   L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · © <a href="https://carto.com/attributions">CARTO</a>'}).addTo(carte);
+   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
    const infobulle = (couche,texte) => couche.bindTooltip(texte,{sticky:true,className:'justes-zone-bulle'});
    const libre = L.layerGroup([
      infobulle(L.polygon(zoneLibre,{stroke:false,fillColor:'#e2c77a',fillOpacity:.32}),'Zone dite « libre » (juin 1940 – novembre 1942), sous l’autorité du régime de Vichy, puis occupée à son tour'),
@@ -2507,7 +2507,7 @@ Object.assign(dossiersFrance, {"4553":["1944","Fournir des papiers et aménager 
      [pastille('#4d4d4d')+'Alsace-Moselle annexée']:annexee,
      [pastille('#a0824a')+'Nord rattaché à Bruxelles']:nord,
      [pastille('#888')+'Zone interdite (ligne du Nord-Est)']:nordEst
-   },{collapsed:window.innerWidth<650,position:'topright'}).addTo(carte);
+   },{collapsed:true,position:'topright'}).addTo(carte);
    const groupes = L.markerClusterGroup({maxClusterRadius:42,showCoverageOnHover:false,spiderfyOnMaxZoom:true,
      iconCreateFunction:grappe=>{
        const total = grappe.getAllChildMarkers().reduce((s,m)=>s+m.options.nombre,0);
