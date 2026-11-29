@@ -7,147 +7,258 @@
   "camps": [
     {
       "id": "auschwitz",
-      "nom": "Auschwitz-Birkenau",
       "position": [
         50.036,
         19.178
-      ]
+      ],
+      "nom": "Auschwitz-Birkenau",
+      "lieu": "Oświęcim, territoire polonais annexé au Reich (Pologne)",
+      "type": "concentration-mise-a-mort",
+      "ouverture": "juin 1940 (Birkenau à partir de 1941-1942)",
+      "liberation": "27 janvier 1945, par l’Armée rouge",
+      "description": "Le plus grand complexe de camps nazis : camp de concentration et, à Birkenau, centre de mise à mort. La plupart des Juifs déportés de France y sont envoyés ; une grande partie est assassinée dans les chambres à gaz dès l’arrivée.",
+      "source": {
+        "titre": "Mémorial et musée d’Auschwitz-Birkenau",
+        "url": "https://www.auschwitz.org/en/history/"
+      }
     },
     {
       "id": "sobibor",
-      "nom": "Sobibor",
       "position": [
         51.447,
         23.594
-      ]
+      ],
+      "nom": "Sobibor",
+      "lieu": "Gouvernement général (Pologne)",
+      "type": "mise-a-mort",
+      "ouverture": "mai 1942",
+      "liberation": "démantelé à la fin de 1943, après la révolte des détenus du 14 octobre 1943",
+      "description": "Centre de mise à mort de l’« Aktion Reinhard » : presque tous les déportés y sont assassinés dès leur arrivée. Deux convois partis de France en mars 1943 y sont dirigés.",
+      "source": {
+        "titre": "Mémorial et musée de Sobibor",
+        "url": "https://www.sobibor-memorial.eu/en/history"
+      }
     },
     {
       "id": "majdanek",
-      "nom": "Majdanek (Lublin)",
       "position": [
         51.222,
         22.6
-      ]
-    },
-    {
-      "id": "kaunas",
-      "nom": "Kaunas (IXe fort)",
-      "position": [
-        54.95,
-        23.878
-      ]
-    },
-    {
-      "id": "reval",
-      "nom": "Reval (Tallinn)",
-      "position": [
-        59.437,
-        24.745
-      ]
+      ],
+      "nom": "Majdanek (Lublin)",
+      "lieu": "Gouvernement général (Pologne)",
+      "type": "concentration-mise-a-mort",
+      "ouverture": "octobre 1941",
+      "liberation": "23 juillet 1944, par l’Armée rouge",
+      "description": "Camp de concentration à la périphérie de Lublin, doté de chambres à gaz : il est aussi un lieu de mise à mort des Juifs.",
+      "source": {
+        "titre": "Musée national de Majdanek",
+        "url": "https://www.majdanek.eu/en"
+      }
     },
     {
       "id": "dachau",
-      "nom": "Dachau",
       "position": [
         48.27,
         11.468
-      ]
+      ],
+      "nom": "Dachau",
+      "lieu": "Bavière (Allemagne)",
+      "type": "concentration",
+      "ouverture": "mars 1933",
+      "liberation": "29 avril 1945, par l’armée américaine",
+      "description": "Premier camp de concentration du régime nazi, modèle des suivants. Des milliers de déportés de France y arrivent, dont ceux du Train fantôme en août 1944.",
+      "source": {
+        "titre": "Mémorial du camp de concentration de Dachau",
+        "url": "https://www.kz-gedenkstaette-dachau.de/en/"
+      }
     },
     {
       "id": "buchenwald",
-      "nom": "Buchenwald",
       "position": [
         51.022,
         11.248
-      ]
+      ],
+      "nom": "Buchenwald",
+      "lieu": "Thuringe, près de Weimar (Allemagne)",
+      "type": "concentration",
+      "ouverture": "juillet 1937",
+      "liberation": "11 avril 1945",
+      "description": "L’un des plus grands camps de concentration ; des dizaines de milliers de déportés de France, résistants et otages, y passent, souvent avant d’être envoyés dans ses kommandos.",
+      "source": {
+        "titre": "Mémorial de Buchenwald",
+        "url": "https://www.buchenwald.de/en/"
+      }
     },
     {
       "id": "dora",
-      "nom": "Dora (Mittelbau)",
       "position": [
         51.535,
         10.749
-      ]
+      ],
+      "nom": "Dora (Mittelbau)",
+      "lieu": "Thuringe, près de Nordhausen (Allemagne)",
+      "type": "concentration",
+      "ouverture": "août 1943 (kommando de Buchenwald, camp autonome à l’automne 1944)",
+      "liberation": "11 avril 1945, par l’armée américaine",
+      "description": "Les détenus y creusent des tunnels et fabriquent les fusées V2 dans des conditions qui causent une mortalité très élevée.",
+      "source": {
+        "titre": "Mémorial de Mittelbau-Dora",
+        "url": "https://www.dora.de/en/"
+      }
     },
     {
       "id": "ravensbruck",
-      "nom": "Ravensbrück",
       "position": [
         53.19,
         13.169
-      ]
+      ],
+      "nom": "Ravensbrück",
+      "lieu": "Brandebourg (Allemagne)",
+      "type": "concentration",
+      "ouverture": "mai 1939",
+      "liberation": "30 avril 1945, par l’Armée rouge",
+      "description": "Principal camp de concentration pour femmes. Les femmes du Train fantôme y sont envoyées depuis Dachau.",
+      "source": {
+        "titre": "Mémorial de Ravensbrück",
+        "url": "https://www.ravensbrueck-sbg.de/en/"
+      }
     },
     {
       "id": "sachsenhausen",
-      "nom": "Sachsenhausen",
       "position": [
         52.766,
         13.264
-      ]
+      ],
+      "nom": "Sachsenhausen",
+      "lieu": "Oranienburg, près de Berlin (Allemagne)",
+      "type": "concentration",
+      "ouverture": "juillet 1936",
+      "liberation": "22 avril 1945, par l’Armée rouge",
+      "description": "Camp de concentration proche de Berlin, siège de l’inspection des camps.",
+      "source": {
+        "titre": "Mémorial de Sachsenhausen",
+        "url": "https://www.sachsenhausen-sbg.de/en/"
+      }
     },
     {
       "id": "neuengamme",
-      "nom": "Neuengamme",
       "position": [
         53.43,
         10.227
-      ]
+      ],
+      "nom": "Neuengamme",
+      "lieu": "Hambourg (Allemagne)",
+      "type": "concentration",
+      "ouverture": "décembre 1938",
+      "liberation": "début mai 1945, après l’évacuation des détenus",
+      "description": "Le plus grand camp de concentration du nord-ouest de l’Allemagne ; les hommes raflés à Murat en juin 1944 y sont déportés.",
+      "source": {
+        "titre": "Mémorial de Neuengamme",
+        "url": "https://www.kz-gedenkstaette-neuengamme.de/en/"
+      }
     },
     {
       "id": "bergen-belsen",
-      "nom": "Bergen-Belsen",
       "position": [
         52.758,
         9.907
-      ]
+      ],
+      "nom": "Bergen-Belsen",
+      "lieu": "Basse-Saxe (Allemagne)",
+      "type": "concentration",
+      "ouverture": "1943 (camp de détention, devenu camp de concentration)",
+      "liberation": "15 avril 1945, par l’armée britannique",
+      "description": "À la fin de la guerre, des dizaines de milliers de détenus évacués d’autres camps y meurent de faim et de maladie.",
+      "source": {
+        "titre": "Mémorial de Bergen-Belsen",
+        "url": "https://bergen-belsen.stiftung-ng.de/en/"
+      }
     },
     {
       "id": "mauthausen",
-      "nom": "Mauthausen",
       "position": [
         48.257,
         14.501
-      ]
+      ],
+      "nom": "Mauthausen",
+      "lieu": "Haute-Autriche",
+      "type": "concentration",
+      "ouverture": "août 1938",
+      "liberation": "5 mai 1945, par l’armée américaine",
+      "description": "Camp de concentration où les détenus travaillent dans une carrière de granit ; de nombreux républicains espagnols réfugiés en France y sont déportés.",
+      "source": {
+        "titre": "Mémorial de Mauthausen",
+        "url": "https://www.mauthausen-memorial.org/en"
+      }
     },
     {
       "id": "flossenburg",
-      "nom": "Flossenbürg",
       "position": [
         49.735,
         12.356
-      ]
+      ],
+      "nom": "Flossenbürg",
+      "lieu": "Bavière (Allemagne)",
+      "type": "concentration",
+      "ouverture": "mai 1938",
+      "liberation": "23 avril 1945, par l’armée américaine",
+      "description": "Camp de concentration installé près d’une carrière de granit, avec de nombreux kommandos.",
+      "source": {
+        "titre": "Mémorial de Flossenbürg",
+        "url": "https://www.gedenkstaette-flossenbuerg.de/en/"
+      }
     },
     {
       "id": "gross-rosen",
-      "nom": "Gross-Rosen",
       "position": [
         50.995,
         16.278
-      ]
+      ],
+      "nom": "Gross-Rosen",
+      "lieu": "Basse-Silésie (Pologne)",
+      "type": "concentration",
+      "ouverture": "été 1940 (camp autonome en mai 1941)",
+      "liberation": "février 1945, par l’Armée rouge",
+      "description": "Camp de concentration de Basse-Silésie, au réseau de kommandos très étendu.",
+      "source": {
+        "titre": "Musée de Gross-Rosen",
+        "url": "https://www.gross-rosen.eu/en/"
+      }
     },
     {
       "id": "stutthof",
-      "nom": "Stutthof",
       "position": [
         54.329,
         19.155
-      ]
+      ],
+      "nom": "Stutthof",
+      "lieu": "près de Dantzig (Pologne)",
+      "type": "concentration",
+      "ouverture": "septembre 1939",
+      "liberation": "9 mai 1945",
+      "description": "Premier camp de concentration installé hors des frontières allemandes de 1937.",
+      "source": {
+        "titre": "Musée de Stutthof",
+        "url": "https://stutthof.org/en/"
+      }
     },
     {
       "id": "natzweiler",
-      "nom": "Natzweiler-Struthof",
       "position": [
         48.454,
         7.254
-      ]
-    },
-    {
-      "id": "hinzert",
-      "nom": "Hinzert",
-      "position": [
-        49.698,
-        6.906
-      ]
+      ],
+      "nom": "Natzweiler-Struthof",
+      "lieu": "Alsace annexée (France)",
+      "type": "concentration",
+      "ouverture": "mai 1941",
+      "liberation": "évacué en septembre 1944, découvert par les Alliés le 23 novembre 1944",
+      "description": "Seul camp de concentration établi sur le territoire de la France actuelle ; de nombreux résistants « Nacht und Nebel » y sont détenus.",
+      "source": {
+        "titre": "Centre européen du résistant déporté, Struthof",
+        "url": "https://www.struthof.fr/"
+      }
     }
   ],
   "trains": [
@@ -1431,5 +1542,10 @@
         }
       ]
     }
-  ]
+  ],
+  "types": {
+    "concentration": "Camp de concentration",
+    "concentration-mise-a-mort": "Camp de concentration et centre de mise à mort",
+    "mise-a-mort": "Centre de mise à mort"
+  }
 }

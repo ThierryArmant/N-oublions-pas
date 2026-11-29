@@ -37,7 +37,14 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 #panneau .boutons{display:flex;gap:8px;margin-top:8px}
 #panneau button{padding:5px 10px;border:1px solid #8e1b2c;border-radius:5px;background:#fff;color:#8e1b2c;font:600 .85rem system-ui;cursor:pointer}
 .camp-marque{background:none;border:0}
-.camp-marque span{display:block;width:12px;height:12px;background:#1b1b1b;border:2px solid #f4ead2;transform:rotate(45deg);box-shadow:0 1px 3px #0008}
+.camp-marque span{display:block;width:13px;height:13px;border:2px solid #f4ead2;transform:rotate(45deg);box-shadow:0 1px 3px #0008;cursor:pointer}
+.camp-concentration span{background:#1b1b1b}
+.camp-concentration-mise-a-mort span{background:#b3202a;border-color:#1b1b1b;outline:2px solid #f4ead2}
+.camp-mise-a-mort span{background:#b3202a;transform:none;border-radius:2px}
+.legende .t{display:inline-block;width:11px;height:11px;flex:none;border:2px solid #f4ead2;box-shadow:0 0 0 1px #555}
+#panneau .type{display:inline-block;margin:2px 0 6px;padding:2px 8px;border-radius:4px;color:#fff;font-size:.8rem;font-weight:700}
+#panneau dl{margin:6px 0;font-size:.9rem}#panneau dt{font-weight:700;margin-top:6px}#panneau dd{margin:0}
+#panneau .convois button{display:block;width:100%;margin:4px 0;text-align:left}
 .camp-nom{background:#1b1b1bd9;color:#fff;border:0;box-shadow:none;font:600 11px system-ui;padding:1px 5px}
 .camp-nom:before{display:none}
 .depart-marque{background:none;border:0}
@@ -81,7 +88,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 </div>
 <div class="cadre">
 <div id="carte" role="region" aria-label="Carte de l’Europe et trajets des trains"></div>
-<aside id="panneau" aria-live="polite"><p class="vide">Choisissez un train dans la liste sous la carte ou cliquez sur un trajet pour l’animer.</p></aside>
+<aside id="panneau" aria-live="polite"><p class="vide">Choisissez un train dans la liste sous la carte ou cliquez sur un trajet pour l’animer. Touchez un camp pour afficher sa fiche.</p></aside>
 </div>
 <p class="note" style="margin:0;padding:9px 16px 12px"><span id="compte-carte"></span> Frontières de 1942-1944 en tracé simplifié, à valeur indicative. Trait plein : trajet dont les étapes sont attestées par une source. Tirets : seules la gare de départ et l’arrivée sont connues, le tracé entre les deux est approximatif.</p>
 </section>
@@ -89,7 +96,8 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <h2 style="margin-bottom:0">Les convois</h2>
 <p id="compteur" role="status"></p>
 <div class="fiches" id="fiches"></div>
-<p class="note" style="margin-top:28px">Sources : chaque fiche cite les siennes (Mémorial de la Shoah, Mémorial d’Auschwitz, Yad Vashem, Fondation pour la mémoire de la déportation, mémoriaux des camps, associations de mémoire des convois). La page s’enrichit au fur et à mesure que les convois sont documentés.</p>
+<p class="note" style="margin-top:28px"><strong>Vocabulaire.</strong> Les historiens distinguent aujourd’hui les <em>camps de concentration</em>, où les détenus sont soumis au travail forcé, à la faim et aux violences, des <em>centres de mise à mort</em>, conçus pour assassiner dès leur arrivée les personnes déportées. L’expression « camp d’extermination », longtemps employée, est remplacée par « centre de mise à mort ». Auschwitz-Birkenau et Majdanek étaient à la fois des camps de concentration et des centres de mise à mort.</p>
+<p class="note">Sources : chaque fiche cite les siennes (Mémorial de la Shoah, Mémorial d’Auschwitz, Yad Vashem, Fondation pour la mémoire de la déportation, mémoriaux des camps, associations de mémoire des convois). La page s’enrichit au fur et à mesure que les convois sont documentés.</p>
 </main>
 <footer>N’oublions pas ! · Classes de défense et de sécurité globale du collège Jean Giono d’Orange</footer>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -228,17 +236,37 @@ function animer(t,defiler){
   history.replaceState(null,'','#'+t.id);
 }
 let choisirAnnee=()=>{}, allerEtape=()=>{};
+function ficheCamp(c){
+  effacerAnimation(); trainActif=null; majTrajets();
+  panneau.replaceChildren();
+  const coul = c.type==='concentration' ? '#1b1b1b' : '#b3202a';
+  const ty = el('span',donnees.types[c.type],'type'); ty.style.background=coul;
+  panneau.append(el('h3',c.nom),ty);
+  const dl=el('dl');
+  for(const [k,v] of [['Lieu',c.lieu],['Ouverture',c.ouverture],['Libération',c.liberation]]){dl.append(el('dt',k),el('dd',v));}
+  panneau.append(dl,el('p',c.description));
+  const trains = donnees.trains.filter(t=>(t.destinations||[]).includes(c.id));
+  const bloc = el('div',null,'convois');
+  bloc.append(el('strong',trains.length ? trains.length+(trains.length>1?' convois documentés depuis la France :':' convoi documenté depuis la France :') : 'Aucun convoi documenté pour l’instant sur cette page.'));
+  for(const t of trains){const b=el('button',titre(t)+' — '+dateFr(t.dateDepart));b.type='button';b.onclick=()=>animer(t,false);bloc.append(b);}
+  if(trains.length){const f=el('button','Afficher seulement les convois vers '+c.nom);f.type='button';f.onclick=()=>{filtreCamp.value=c.id;actualiser();};bloc.append(f);}
+  panneau.append(bloc);
+  const a=el('a','Source : '+c.source.titre+' ↗'); a.href=c.source.url; a.target='_blank'; a.rel='noopener';
+  const p=el('p',null,'note'); p.append(a); panneau.append(p);
+  panneau.scrollTop=0;
+}
 function construire(){
   carte = L.map('carte',{center:[50.5,12],zoom:window.innerWidth<700?3:4,minZoom:3,maxZoom:10,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
   for(const z of zones) L.polygon(z.points,{color:z.couleur,weight:1.5,fillColor:z.couleur,fillOpacity:.22}).bindTooltip(z.nom+' — '+z.info,{sticky:true,className:'bulle-zone'}).addTo(carte);
-  const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=900;d.innerHTML='<summary>L’Europe de 1942-1944</summary>'+zones.map(z=>'<div><i style="background:'+z.couleur+'55;border-color:'+z.couleur+'"></i>'+z.nom+'</div>').join('')+'<div><i style="background:#1b1b1b;transform:rotate(45deg);width:10px;height:10px"></i>Camp</div>';L.DomEvent.disableClickPropagation(d);return d;}});
+  const styleType = {'concentration':'background:#1b1b1b;transform:rotate(45deg)','concentration-mise-a-mort':'background:#b3202a;transform:rotate(45deg)','mise-a-mort':'background:#b3202a'};
+  const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=900;d.innerHTML='<summary>Les camps</summary>'+Object.entries(donnees.types).map(([k,l])=>'<div><span class="t" style="'+styleType[k]+'"></span>'+l+'</div>').join('')+'<div style="margin-top:6px;color:#5d5444">Touchez un camp pour sa fiche. Zones colorées : Reich, Pologne occupée, pays baltes occupés.</div>';L.DomEvent.disableClickPropagation(d);return d;}});
   new Legende({position:'topright'}).addTo(carte);
   for(const c of donnees.camps){
     const n = donnees.trains.filter(t=>(t.destinations||[]).includes(c.id)).length;
-    const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque',iconSize:[16,16],html:'<span></span>'}),title:c.nom}).addTo(carte);
+    const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque camp-'+c.type,iconSize:[16,16],html:'<span></span>'}),title:c.nom+' — '+donnees.types[c.type],zIndexOffset:300}).addTo(carte);
     m.bindTooltip(c.nom,{permanent:n>0,direction:'right',className:'camp-nom',offset:[8,0]});
-    m.bindPopup(c.nom+'<br>'+n+(n>1?' convois documentés':' convoi documenté')+' depuis la France');
+    m.on('click',()=>ficheCamp(c));
   }
   groupeTrajets = L.layerGroup().addTo(carte);
   document.getElementById('carte').addEventListener('click',()=>carte.scrollWheelZoom.enable(),{once:true});
@@ -254,7 +282,7 @@ function construire(){
   const cible = location.hash.slice(1) && donnees.trains.find(t=>t.id===decodeURIComponent(location.hash.slice(1)));
   if(cible) setTimeout(()=>{animer(cible,true);},400);
 }
-fetch('trains-deportation.json?v=202611291300').then(r=>r.json()).then(d=>{
+fetch('trains-deportation.json?v=202611291330').then(r=>r.json()).then(d=>{
   d.trains = d.trains.filter(t=>(t.sources||[]).some(sourceDediee)).sort((a,b)=>a.dateDepart.localeCompare(b.dateDepart));
   donnees=d; construire();
 }).catch(()=>{compteur.textContent='Les données ne sont pas disponibles pour le moment.'});

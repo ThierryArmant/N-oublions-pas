@@ -23,6 +23,10 @@ Deux familles de trains :
 
 **Wikipédia n’est jamais une source** : il peut seulement donner des pistes.
 
+## Vocabulaire
+
+Dire **centre de mise à mort** (et non « camp d’extermination ») ; **camp de concentration** pour Dachau, Buchenwald, Ravensbrück, etc. ; Auschwitz-Birkenau et Majdanek sont à la fois camps de concentration et centres de mise à mort. La nature de chaque camp est fixée dans `camps[].type` (poste B).
+
 ## Données : `trains-deportation.json`
 
 ```json
@@ -93,3 +97,4 @@ Méthode : récupérer la dernière version ; travailler dans ses fichiers ; une
 - 29/11/2026 — Poste B, contrôle des convois n° 66 et 71 saisis par le poste A : structure conforme. N° 66 : la Fondation pour la mémoire de la déportation donne 1 153 déportés (1 155 dans le tableau de Bobigny) ; écart ajouté au récit avec la source. **Restent à vérifier** contre les PDF de Bobigny et du MahJ, que le poste B n’a pas pu ouvrir : les survivants des deux convois (72/47 et 130/105) et les 34 enfants d’Izieu du convoi n° 71.
 - 29/11/2026 — Poste B : animation reprise (numéro de chaque étape sur la carte, liste qui suit le train, clic sur une étape pour y replacer le train), correction du filtre par camp qui laissait l’ancien trajet affiché. Train fantôme porté à 33 étapes d’après l’historique de l’Amicale, dont l’évasion d’Ange Alvarez à Sainte-Bazeille (lien vers sa fiche). Ordre retenu : géographique quand plusieurs étapes ont la même date (Chalindrey, Merrey puis Neufchâteau).
 - 29/11/2026 — Poste A (Codex) : convois 13, 14, 15, 16 des camps du Loiret documentés et reliés au Vél d’Hiv. Effectifs et survivants d’après le tableau de Bobigny. Départs de Pithiviers et Beaune-la-Rolande distingués ; dates d’arrivée et nombre d’enfants laissés vides en attendant confirmation. Les autres rattachements, notamment le convoi 35, restent à vérifier sur pièces.
+- 29/11/2026 — Poste B : fiches des 15 camps (nature, lieu, ouverture, libération, description, site du mémorial), légende par nature de camp, encadré de vocabulaire (centre de mise à mort). Kaunas, Reval et Hinzert retirés de la liste tant qu’aucun convoi documenté n’y mène ; le poste A peut demander leur ajout avec une source.
