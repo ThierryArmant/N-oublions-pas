@@ -4358,6 +4358,50 @@
       ]
     },
     {
+      "id": "transport-i-231-1944",
+      "famille": "repression",
+      "numero": "Transport I.231 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-22",
+      "dateArrivee": null,
+      "depart": "Grenoble",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 359,
+      "survivants": 241,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Grenoble",
+          "position": [
+            45.191,
+            5.714
+          ],
+          "date": "1944-06-22",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial répertorie les matricules de ce transport à Buchenwald.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.231",
+          "url": "https://www.bddm.org/liv/details.php?id=I.231."
+        }
+      ]
+    },
+    {
       "id": "convoi-76-1944",
       "famille": "juifs",
       "numero": "Convoi n° 76",
@@ -4830,6 +4874,64 @@
       ]
     },
     {
+      "id": "transport-i-252-1944",
+      "famille": "repression",
+      "numero": "Transport I.252 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-30",
+      "dateArrivee": "1944-08-06",
+      "depart": "Toulouse (gare Raynal)",
+      "destinations": [
+        "buchenwald",
+        "ravensbruck"
+      ],
+      "deportes": 1191,
+      "survivants": 695,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Toulouse (gare Raynal)",
+          "position": [
+            43.611,
+            1.457
+          ],
+          "date": "1944-07-30",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": "1944-08-06",
+          "note": "arrivée"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": "1944-08-07",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le train emporte des personnes arrêtées par mesure de répression et de persécution. La fiche nominative de la Fondation date le départ du 30 juillet, tandis que son index et la notice de l’AFMD Allier indiquent le 31 juillet.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.252",
+          "url": "https://www.bddm.org/liv/details.php?id=I.252."
+        },
+        {
+          "titre": "AFMD Allier — Parcours de Georges Chabridon",
+          "url": "https://www.afmd-allier.com/PBCPPlayer.asp?ID=1080407"
+        }
+      ]
+    },
+    {
       "id": "convoi-77-1944",
       "famille": "juifs",
       "numero": "Convoi n° 77",
@@ -4927,6 +5029,60 @@
         {
           "titre": "Mémorial de la Shoah — Tableau des convois",
           "url": "https://www.memorialdelashoah.org/upload/minisites/voyages/f-m-s/medias/2010/expo_bourdonniere.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-263-1944",
+      "famille": "repression",
+      "numero": "Transport I.263 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-11",
+      "dateArrivee": "1944-08-18",
+      "depart": "Lyon-Perrache",
+      "destinations": [
+        "natzweiler",
+        "ravensbruck"
+      ],
+      "deportes": 286,
+      "survivants": 121,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Lyon-Perrache",
+          "position": [
+            45.748,
+            4.825
+          ],
+          "date": "1944-08-11",
+          "note": "départ"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": "1944-08-18",
+          "note": "arrivée"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": "1944-08-22",
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Cette fiche recense les 222 hommes dirigés vers le Struthof et les 64 femmes dirigées vers Ravensbrück. Le groupe déporté vers Auschwitz dans ce même train mixte figure dans la fiche du convoi n° 78.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.263",
+          "url": "https://www.bddm.org/liv/details.php?id=I.263."
         }
       ]
     },
@@ -5029,6 +5185,104 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.265",
           "url": "https://www.bddm.org/liv/details.php?id=I.265."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-285-1944",
+      "famille": "repression",
+      "numero": "Transport I.285 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-09-05",
+      "dateArrivee": null,
+      "depart": "Belfort",
+      "destinations": [
+        "buchenwald",
+        "ravensbruck"
+      ],
+      "deportes": 181,
+      "survivants": 80,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Belfort",
+          "position": [
+            47.633,
+            6.854
+          ],
+          "date": "1944-09-05",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "La liste nominative distingue les premiers matricules de Buchenwald et de Ravensbrück.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.285",
+          "url": "https://www.bddm.org/liv/details.php?id=I.285."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-289-1944",
+      "famille": "repression",
+      "numero": "Transport I.289 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-10-03",
+      "dateArrivee": null,
+      "depart": "Belfort",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 60,
+      "survivants": 35,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Belfort",
+          "position": [
+            47.633,
+            6.854
+          ],
+          "date": "1944-10-03",
+          "note": "départ"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "arrivée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial identifie ce départ de Belfort séparément de celui du 5 septembre.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.289",
+          "url": "https://www.bddm.org/liv/details.php?id=I.289."
         }
       ]
     }
