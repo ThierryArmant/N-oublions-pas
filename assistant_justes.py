@@ -1080,9 +1080,11 @@ def main():
         html(
             f"""<script>
             const active = {json.dumps(active)};
-            const appOrigin = 'https://thierryarmant.github.io';
+            const originesSite = ['https://cdsg-jean-giono-orange.github.io', 'https://thierryarmant.github.io'];
             function envoyerTaille(height) {{
-                window.top.postMessage({{type: 'memo-affichage', active, height}}, appOrigin);
+                for (const origine of originesSite) {{
+                    window.top.postMessage({{type: 'memo-affichage', active, height}}, origine);
+                }}
             }}
             envoyerTaille(null);
             const bloc = window.parent.document.querySelector('[data-testid="stMainBlockContainer"]');
