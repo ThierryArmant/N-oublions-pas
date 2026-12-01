@@ -40,3 +40,7 @@ article.entre .voix::after,article.entre .recit{animation:recit .55s .65s ease-o
 @media(max-width:520px){.carte{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:'centre centre' 'a b' 'c d' 'e f';gap:.55rem;font-size:.88rem}.voix{grid-template-columns:1fr;gap:.55rem}}
 @media(prefers-reduced-motion:reduce){article.entre .voix p,article.entre .voix::after,article.entre .recit{animation:none!important}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.voix p{transition:transform .2s,box-shadow .2s}.voix p:hover{transform:translateY(-5px);box-shadow:0 10px 18px #242b3033}}
+
+.integre header,.integre h1,.integre .intro,.integre .chapeau{display:none}
+.integre main{padding-block:.65rem}
+.integre .carte{margin-top:0}

@@ -82,3 +82,14 @@ document.querySelector('.carnet').addEventListener('focusin', arreter);
 window.addEventListener('hashchange', lireAncre);
 document.querySelector('.commandes').hidden = false;
 lireAncre();
+
+if (new URLSearchParams(location.search).get('integre') === '1' && window.frameElement) {
+  document.body.classList.add('integre');
+  const cadre = window.frameElement;
+  const contenu = document.querySelector('main');
+  const ajuster = () => {
+    cadre.style.height = Math.ceil(contenu.getBoundingClientRect().height + 2) + 'px';
+  };
+  new ResizeObserver(ajuster).observe(contenu);
+  ajuster();
+}
