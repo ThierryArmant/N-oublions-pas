@@ -51,10 +51,11 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 #panneau .type{display:inline-block;margin:2px 0 6px;padding:2px 8px;border-radius:4px;color:#fff;font-size:.8rem;font-weight:700}
 #panneau dl{margin:6px 0;font-size:.9rem}#panneau dt{font-weight:700;margin-top:6px}#panneau dd{margin:0}
 #panneau .convois button{display:block;width:100%;margin:4px 0;text-align:left}
-.camp-nom{background:#1b1b1bd9;color:#fff;border:0;box-shadow:none;font:600 10px system-ui;padding:2px 5px}
+.camp-nom{background:#fffaf0;color:#342b25;border:1px solid #a79881;box-shadow:none;font:600 10px system-ui;padding:1px 4px}
 .camp-nom:before{display:none}
 .nom-camp-carte{position:absolute;white-space:nowrap;pointer-events:auto;cursor:pointer;border-radius:3px}
 .nom-camp-carte:focus-visible{outline:2px solid #9b422e;outline-offset:2px}
+.vues-carte{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px;background:#fffaf0}.vues-carte button{font:600 .85rem system-ui;cursor:pointer;background:#fffaf0;color:#382d26;border:1px solid #a79881;border-radius:4px;padding:4px 9px}.vues-carte a{font-size:.82rem;color:#694339}
 .depart-marque{background:none;border:0}
 .depart-marque span{display:block;box-sizing:border-box;width:8px;height:8px;margin:3px;border-radius:50%;background:#fff;border:1.5px solid #333}
 .num-etape{background:none;border:0}.num-etape span{display:grid;place-items:center;box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:#fffaf0;border:2px solid var(--c,#333);color:#111;font:700 10px/1 system-ui;box-shadow:0 1px 3px #0006;cursor:pointer}.num-etape.actuelle span{background:var(--c,#333);color:#fff;transform:scale(1.25)}
@@ -179,7 +180,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <section class="train-hero" aria-labelledby="titre-trains">
 <div class="eyebrow">Au départ de France, 1942–1944</div>
 <h1 id="titre-trains">Les trains de la déportation</h1>
-<p class="lead">Les convois partis de France vers les camps, sur une carte de l’Europe de l’époque. Touchez un train pour suivre son trajet : chaque étape connue apparaît sur la carte avec son numéro, et la liste des étapes suit le train. Touchez une étape, dans la liste ou sur la carte, pour y replacer le train. Les chiffres viennent des mémoriaux et des fondations de mémoire cités dans chaque fiche.</p>
+<p class="lead">Les convois partis de France vers les camps, sur une carte de l’Europe avec les zones historiques. Touchez un train pour suivre son trajet : chaque étape connue apparaît sur la carte avec son numéro, et la liste des étapes suit le train. Touchez une étape, dans la liste ou sur la carte, pour y replacer le train. Les chiffres viennent des mémoriaux et des fondations de mémoire cités dans chaque fiche.</p>
 
 </section>
 
@@ -189,6 +190,12 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 <output id="annee-texte" for="annee">Toute la période</output>
 <div class="familles" id="familles" role="group" aria-label="Familles de trains"></div>
 <div><label for="filtre-camp">Camp de destination</label><br><select id="filtre-camp"><option value="">Tous les camps</option></select></div>
+</div>
+<div class="vues-carte" role="group" aria-label="Cadrage de la carte">
+<button id="vue-france" type="button">Vue France</button>
+<button id="vue-europe" type="button">Vue Europe</button>
+<a href="https://eduscol.education.gouv.fr/media/73428/download#page=7" target="_blank" rel="noopener">Europe à l’été 1944 (Éduscol) ↗</a>
+<a href="https://catalogue.bnf.fr/ark:/12148/cb452936927" target="_blank" rel="noopener">Carte d’époque de 1942 (BnF) ↗</a>
 </div>
 <div class="cadre">
 <div id="carte" role="region" aria-label="Carte de l’Europe et trajets des trains"></div>
@@ -201,7 +208,7 @@ footer{text-align:center;color:#59666b;padding:20px;font-size:.85rem}
 </section>
 </div>
 </div>
-<p class="note" style="margin:0;padding:9px 16px 12px"><span id="compte-carte"></span> Frontières de 1942-1944 en tracé simplifié, à valeur indicative. Trait plein : trajet dont les étapes sont attestées par une source. Tirets : seules la gare de départ et l’arrivée sont connues, le tracé entre les deux est approximatif.</p>
+<p class="note" style="margin:0;padding:9px 16px 12px"><span id="compte-carte"></span> Fond géographique actuel en français. Limites des zones de 1942–1944 simplifiées, à valeur indicative. Trait plein : trajet dont les étapes sont attestées par une source. Tirets : seules la gare de départ et l’arrivée sont connues, le tracé entre les deux est approximatif.</p>
 </section>
 
 <div id="bilan" hidden></div>
@@ -291,6 +298,7 @@ function infoConvoi(t){
   texte.append(el('strong',numero),el('span','·'),el('span',effectif));
   return texte;
 }
+let reserverDeparts=()=>{};
 function majTrajets(){
   for(const fiche of conteneur.children) fiche.classList.toggle('active',fiche.id===trainActif?.id);
   groupeTrajets.clearLayers();
@@ -313,14 +321,15 @@ function majTrajets(){
     if(!departs.has(cle)) departs.set(cle,[]);
     departs.get(cle).push(t);
   }
+  reserverDeparts([...departs.values()].map(([t])=>t.etapes[0].position));
   for(const trains of departs.values()){
     const [premier] = trains;
     const marque = L.marker(premier.etapes[0].position,{
       icon:L.divIcon({className:'depart-marque',iconSize:[14,14],html:'<span></span>'}),
-      alt:premier.etapes[0].lieu
+      alt:premier.etapes[0].lieu,zIndexOffset:500
     });
     if(trains.length===1){
-      marque.bindTooltip(()=>infoConvoi(premier),{className:'bulle-convoi'});
+      marque.bindTooltip(()=>{const contenu=el('div');contenu.append(el('strong',premier.etapes[0].lieu),infoConvoi(premier));return contenu;},{className:'bulle-convoi'});
       marque.on('click',()=>animer(premier,false));
     } else {
       marque.bindTooltip(()=>el('div',premier.etapes[0].lieu+' · '+trains.length+' convois'));
@@ -448,30 +457,57 @@ function ficheCamp(c){
   panneau.scrollTop=0;
 }
 function construire(){
-  carte = L.map('carte',{center:[50.5,12],zoom:window.innerWidth<700?3:4,minZoom:3,maxZoom:10,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(carte);
+  carte = L.map('carte',{minZoom:3,maxZoom:10,zoomSnap:.25,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
+  const vueFrance=()=>carte.fitBounds([[42.2,-4.9],[51.1,8.3]],{padding:[20,24],maxZoom:6});
+  const vueEurope=()=>carte.fitBounds(L.latLngBounds([[43.2,-1.7],...donnees.camps.map(c=>c.position)]),{padding:[32,40],maxZoom:5});
+  document.getElementById('vue-france').addEventListener('click',vueFrance);
+  document.getElementById('vue-europe').addEventListener('click',vueEurope);
+  vueFrance();
+  L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',{
+    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>'
+  }).addTo(carte);
   for(const z of zones) L.polygon(z.points,{color:z.couleur,weight:1.5,fillColor:z.couleur,fillOpacity:.22}).bindTooltip(z.nom+' — '+z.info,{sticky:true,className:'bulle-zone'}).addTo(carte);
   const styleType = {'concentration':'background:#1b1b1b;transform:rotate(45deg)','concentration-mise-a-mort':'background:#b3202a;transform:rotate(45deg)','mise-a-mort':'background:#b3202a','prison-execution':'background:#5a4a3a;border-radius:50%'};
   const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=1100;d.innerHTML='<summary>Les camps</summary><div class="legende-lignes">'+Object.entries(donnees.types).map(([k,l])=>'<div><span class="t" style="'+styleType[k]+'"></span>'+l+'</div>').join('')+'</div><p class="legende-note">Zones : Reich, Pologne occupée, pays baltes occupés.</p>';L.DomEvent.disableClickPropagation(d);return d;}});
   new Legende({position:'topright'}).addTo(carte);
+  const panneauNoms = carte.createPane('nomsCamps');
+  panneauNoms.style.zIndex=590;
+  panneauNoms.style.pointerEvents='none';
   const nomsCamps = [];
   for(const c of donnees.camps){
     const m = L.marker(c.position,{icon:L.divIcon({className:'camp-marque camp-'+c.type,iconSize:[16,16],html:'<span></span>'}),alt:c.nom+' — '+donnees.types[c.type],riseOnHover:true,zIndexOffset:300}).addTo(carte);
-    const nom = L.DomUtil.create('button','camp-nom nom-camp-carte',carte.getPane('tooltipPane'));
+    const nom = L.DomUtil.create('button','camp-nom nom-camp-carte',panneauNoms);
     nom.type='button';
     nom.textContent=c.nom;
     L.DomEvent.disableClickPropagation(nom);
     nom.addEventListener('click',()=>ficheCamp(c));
     const trait=L.polyline([],{color:'#524d43',weight:1,opacity:.8,interactive:false}).addTo(carte);
-    nomsCamps.push({camp:c,nom,trait});
+    nomsCamps.push({camp:c,nom,trait,marque:m});
     m.on('click',()=>ficheCamp(c));
   }
 
+  let departsVisibles=[];
+  reserverDeparts=positions=>{departsVisibles=positions;placerNomsCamps();};
   function placerNomsCamps(){
     const taille = carte.getSize();
-    const points = nomsCamps.map(({camp})=>carte.latLngToContainerPoint(camp.position));
+    const campsAffiches = nomsCamps.filter(({camp,nom,trait,marque})=>{
+      const visible = !filtreCamp.value || filtreCamp.value===camp.id;
+      if(visible){
+        marque.addTo(carte);
+      }else{
+        carte.removeLayer(marque);
+        nom.hidden=true;
+        trait.setLatLngs([]);
+      }
+      return visible;
+    });
+    const points = campsAffiches.map(({camp})=>carte.latLngToContainerPoint(camp.position));
     const occupe = points.map(p=>[p.x-9,p.y-9,p.x+9,p.y+9]);
-    for(const [i,{camp,nom,trait}] of nomsCamps.entries()){
+    for(const depart of departsVisibles){
+      const p=carte.latLngToContainerPoint(depart);
+      occupe.push([p.x-12,p.y-12,p.x+12,p.y+12]);
+    }
+    for(const [i,{camp,nom,trait}] of campsAffiches.entries()){
       const p = points[i];
       nom.hidden=p.x<0 || p.y<0 || p.x>taille.x || p.y>taille.y;
       if(nom.hidden){trait.setLatLngs([]);continue;}
