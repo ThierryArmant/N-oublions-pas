@@ -7,8 +7,17 @@ const progression = document.querySelector('#progression');
 const mouvementReduit = matchMedia('(prefers-reduced-motion: reduce)');
 let index = 0;
 let minuterie;
+let lectureActive = false;
+let generation = 0;
+const optionVoix = document.querySelector('#voix-memo');
+const synthese = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window
+  ? window.speechSynthesis : null;
+document.querySelector('#option-voix').hidden = !synthese;
 
 function arreter() {
+  lectureActive = false;
+  generation++;
+  synthese?.cancel();
   clearTimeout(minuterie);
   minuterie = undefined;
   lecture.textContent = index === 0 || index === etapes.length - 1 ? 'Lancer le récit' : 'Reprendre le récit';
@@ -36,16 +45,60 @@ function afficher(position, animer = true) {
 }
 
 function programmer() {
+  lectureActive = true;
   lecture.textContent = 'Mettre en pause';
-  const mots = etapes[index].innerText.trim().split(/\s+/).length;
-  minuterie = setTimeout(() => {
-    if (index === etapes.length - 1) arreter();
-    else {
-      afficher(index + 1);
-      history.replaceState(null, '', '#' + etapes[index].id);
-      programmer();
+  const session = ++generation;
+  const scene = etapes[index];
+  const texte = [scene.querySelector('h2').textContent, scene.querySelector('.recit').textContent].join('. ');
+  const phrases = texte.match(/[^.!?]+[.!?]*/g) || [texte];
+
+  function avancer() {
+    if (session !== generation) return;
+    if (index === etapes.length - 1) {
+      arreter();
+      return;
     }
-  }, Math.max(14000, mots * 350));
+    afficher(index + 1);
+    history.replaceState(null, '', '#' + etapes[index].id);
+    programmer();
+  }
+
+  function attendre() {
+    minuterie = setTimeout(avancer, Math.max(14000, texte.trim().split(/\s+/).length * 350));
+  }
+
+  function prononcer(position) {
+    if (session !== generation) return;
+    if (position === phrases.length) {
+      minuterie = setTimeout(avancer, 1200);
+      return;
+    }
+    const message = new SpeechSynthesisUtterance(phrases[position].trim());
+    message.lang = 'fr-FR';
+    message.rate = 0.9;
+    const voix = synthese.getVoices();
+    const francaise = voix.find(v => v.lang === 'fr-FR' && v.default)
+      || voix.find(v => v.lang === 'fr-FR')
+      || voix.find(v => v.lang.startsWith('fr'));
+    if (francaise) message.voice = francaise;
+    const continuer = (action) => {
+      if (session !== generation) return;
+      clearTimeout(minuterie);
+      action();
+    };
+    message.onend = () => continuer(() => prononcer(position + 1));
+    message.onerror = () => continuer(attendre);
+    minuterie = setTimeout(() => {
+      message.onend = null;
+      message.onerror = null;
+      synthese.cancel();
+      attendre();
+    }, 35000);
+    synthese.speak(message);
+  }
+
+  if (synthese && optionVoix.checked) prononcer(0);
+  else attendre();
 }
 
 function choisir(position) {
@@ -70,7 +123,7 @@ for (const branche of branches) {
 preceder.addEventListener('click', () => choisir(index - 1));
 suivre.addEventListener('click', () => choisir(index + 1));
 lecture.addEventListener('click', () => {
-  if (minuterie) {
+  if (lectureActive) {
     arreter();
     return;
   }
@@ -79,7 +132,13 @@ lecture.addEventListener('click', () => {
   programmer();
 });
 document.querySelector('.carnet').addEventListener('focusin', arreter);
+optionVoix.addEventListener('change', () => {
+  if (!lectureActive) return;
+  arreter();
+  programmer();
+});
 window.addEventListener('hashchange', lireAncre);
+window.addEventListener('pagehide', arreter);
 document.querySelector('.commandes').hidden = false;
 lireAncre();
 
