@@ -262,6 +262,26 @@ const correspond = t => famillesActives.has(t.famille) && (!annee || Number(t.da
 const nomCamp = id => (donnees.camps.find(c=>c.id===id)||{nom:id}).nom;
 const titre = t => t.nom ? t.nom+' · '+t.numero : t.numero;
 
+function sourceNominative(t){
+  const speciales={
+    'train-fantome-1944':['https://www.bddm.org/liv/details.php?id=I.261.','Livre-Mémorial · relevé nominatif I.261.'],
+    'convoi-45000-1942':['https://deportes-politiques-auschwitz.fr/biographies-index-alpha/','Index des « 45 000 » · cliquez sur un nom pour ouvrir sa notice.'],
+    'convoi-31000-1943':['https://tousbanditsdhonneur.vcy.fr/daniellecasanova/le-convoi-des-31000','La Résistance en Corse · relevé nominatif avec matricules.'],
+    'convoi-z-malines-1944':['https://kazernedossin.memorial/transport/transport-z-fr/?lang=fr','Kazerne Dossin · sélection de parcours individuels du transport Z du 15 janvier 1944.'],
+    'transport-x-malines-1942':['https://kazernedossin.memorial/transport/transport-10-fr/?lang=fr','Kazerne Dossin · sélection de parcours individuels du transport X.']
+  };
+  if(speciales[t.id]) return speciales[t.id];
+  const livre=t.sources.find(s=>s.url.startsWith('https://www.bddm.org/liv/details.php?id='));
+  if(livre) return [livre.url,t.id==='train-angouleme-1940'
+    ?'Livre-Mémorial · relevé partiel des arrivées à Mauthausen.'
+    :'Fondation pour la mémoire de la déportation · relevé du transport dans le Livre-Mémorial.'];
+  const numero=t.famille==='juifs' && t.numero.match(/^Convoi n° (\d+)(?: \((\d+)\))?$/);
+  if(!numero) return null;
+  const indication=numero[2]
+    ?'Vérifiez la date de départ ('+dateFr(t.dateDepart)+') pour départager les numéros '+numero[1]+' et '+numero[2]+'.'
+    :'Dans « Numéro de convoi ou de liste », choisissez '+numero[1]+'.';
+  return ['https://stevemorse.org/france/','Mémorial de Serge Klarsfeld et Jean-Pierre Stroweis · '+indication];
+}
 function fiche(t){
   const art = el('article',null,'fiche'); art.id=t.id; art.classList.toggle('active',t===trainActif); art.style.setProperty('--couleur',couleurs[t.famille]);
   art.append(el('h3',titre(t)));
@@ -276,6 +296,13 @@ function fiche(t){
   art.append(el('p',t.recit));
   const b = el('button','▶ Suivre le trajet sur la carte','voir'); b.type='button'; b.onclick=()=>animer(t,true); art.append(b);
   const liens = el('div',null,'liens');
+  const source=sourceNominative(t);
+  if(source){
+    const [url,note]=source;
+    const liste=el('a','Consulter la liste des déportés ↗');
+    liste.href=url; liste.target='_blank'; liste.rel='noopener';
+    liens.append(liste,el('div',note,'note'));
+  }
   for(const id of t.liens||[]){const a=el('a','Fiche liée : '+id.replace(/-/g,' ')+' →');a.href='rafles.html#'+id;liens.append(a);}
   if(t.id==='train-fantome-1944'){const a=el('a','Les femmes et les hommes du Train fantôme →');a.href='index.html#personnes';liens.append(a);}
   if(liens.childNodes.length) art.append(liens);
