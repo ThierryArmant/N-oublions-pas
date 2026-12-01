@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-11-29",
+  "miseAJour": "2026-12-01",
   "familles": {
     "juifs": "Convois de déportation des Juifs",
     "repression": "Transports de la répression (résistants, otages, raflés)",
@@ -3065,6 +3065,54 @@
       ]
     },
     {
+      "id": "transport-i-100-1943",
+      "famille": "repression",
+      "numero": "Transport I.100 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-05-08",
+      "dateArrivee": null,
+      "depart": "Compiègne (camp de Royallieu)",
+      "destinations": [
+        "sachsenhausen"
+      ],
+      "deportes": 960,
+      "survivants": 574,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Compiègne (camp de Royallieu)",
+          "position": [
+            49.418,
+            2.826
+          ],
+          "date": "1943-05-08",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Sachsenhausen",
+          "position": [
+            52.766,
+            13.264
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Sachsenhausen et recense 960 personnes, dont 574 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.100",
+          "url": "https://www.bddm.org/liv/details.php?id=I.100."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=97"
+        }
+      ]
+    },
+    {
       "id": "convoi-55-1943",
       "famille": "juifs",
       "numero": "Convoi n° 55",
@@ -3148,6 +3196,150 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.110",
           "url": "https://www.bddm.org/liv/details.php?id=I.110."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-114-1943",
+      "famille": "repression",
+      "numero": "Transport I.114 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-07-08",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 56,
+      "survivants": 29,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-07-08",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 56 personnes, dont 29 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.114",
+          "url": "https://www.bddm.org/liv/details.php?id=I.114."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-115-1943",
+      "famille": "repression",
+      "numero": "Transport I.115 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-07-11",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 56,
+      "survivants": 25,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-07-11",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 56 personnes, dont 25 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.115",
+          "url": "https://www.bddm.org/liv/details.php?id=I.115."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-116-1943",
+      "famille": "repression",
+      "numero": "Transport I.116 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-07-14",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 57,
+      "survivants": 20,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-07-14",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 57 personnes, dont 20 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.116",
+          "url": "https://www.bddm.org/liv/details.php?id=I.116."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -3547,6 +3739,102 @@
       ]
     },
     {
+      "id": "transport-i-152-1943",
+      "famille": "repression",
+      "numero": "Transport I.152 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-11-11",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 61,
+      "survivants": 21,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-11-11",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 61 personnes, dont 21 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.152",
+          "url": "https://www.bddm.org/liv/details.php?id=I.152."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-153-1943",
+      "famille": "repression",
+      "numero": "Transport I.153 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-11-18",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 62,
+      "survivants": 18,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-11-18",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 62 personnes, dont 18 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.153",
+          "url": "https://www.bddm.org/liv/details.php?id=I.153."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "convoi-62-1943",
       "famille": "juifs",
       "numero": "Convoi n° 62",
@@ -3586,6 +3874,54 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-155-1943",
+      "famille": "repression",
+      "numero": "Transport I.155 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-11-25",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 61,
+      "survivants": 24,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-11-25",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 61 personnes, dont 24 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.155",
+          "url": "https://www.bddm.org/liv/details.php?id=I.155."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -3716,6 +4052,102 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-168-1944",
+      "famille": "repression",
+      "numero": "Transport I.168 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-06",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 59,
+      "survivants": 19,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-01-06",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 59 personnes, dont 19 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.168",
+          "url": "https://www.bddm.org/liv/details.php?id=I.168."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-170-1944",
+      "famille": "repression",
+      "numero": "Transport I.170 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-01-13",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 66,
+      "survivants": 22,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-01-13",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 66 personnes, dont 22 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.170",
+          "url": "https://www.bddm.org/liv/details.php?id=I.170."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -4178,6 +4610,102 @@
       ]
     },
     {
+      "id": "transport-i-179-1944",
+      "famille": "repression",
+      "numero": "Transport I.179 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-02-10",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 52,
+      "survivants": 17,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-02-10",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 52 personnes, dont 17 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.179",
+          "url": "https://www.bddm.org/liv/details.php?id=I.179."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-180-1944",
+      "famille": "repression",
+      "numero": "Transport I.180 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-02-24",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 54,
+      "survivants": 7,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-02-24",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 54 personnes, dont 7 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.180",
+          "url": "https://www.bddm.org/liv/details.php?id=I.180."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "convoi-69-1944",
       "famille": "juifs",
       "numero": "Convoi n° 69",
@@ -4217,6 +4745,54 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-187-1944",
+      "famille": "repression",
+      "numero": "Transport I.187 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-03-09",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 44,
+      "survivants": 16,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-03-09",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 44 personnes, dont 16 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.187",
+          "url": "https://www.bddm.org/liv/details.php?id=I.187."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -4265,6 +4841,54 @@
         {
           "titre": "Monument de Mauthausen — notice du matricule 59691",
           "url": "https://www.monument-mauthausen.org/59691.html?lang=fr"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-192-1944",
+      "famille": "repression",
+      "numero": "Transport I.192 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-03-23",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 67,
+      "survivants": 23,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-03-23",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 67 personnes, dont 23 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.192",
+          "url": "https://www.bddm.org/liv/details.php?id=I.192."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -4360,6 +4984,54 @@
       ]
     },
     {
+      "id": "transport-i-201-1944",
+      "famille": "repression",
+      "numero": "Transport I.201 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-04-06",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 66,
+      "survivants": 17,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-04-06",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 66 personnes, dont 17 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.201",
+          "url": "https://www.bddm.org/liv/details.php?id=I.201."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "convoi-71-1944",
       "famille": "juifs",
       "numero": "Convoi n° 71",
@@ -4414,6 +5086,54 @@
       ]
     },
     {
+      "id": "transport-i-202-1944",
+      "famille": "repression",
+      "numero": "Transport I.202 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-04-13",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 62,
+      "survivants": 26,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-04-13",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 62 personnes, dont 26 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.202",
+          "url": "https://www.bddm.org/liv/details.php?id=I.202."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "transport-i-204-1944",
       "famille": "repression",
       "numero": "Transport I.204 (Livre-Mémorial)",
@@ -4458,6 +5178,54 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Ravensbrück",
           "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=81"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-205-1944",
+      "famille": "repression",
+      "numero": "Transport I.205 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-04-25",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 64,
+      "survivants": 28,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-04-25",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 64 personnes, dont 28 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.205",
+          "url": "https://www.bddm.org/liv/details.php?id=I.205."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -4545,6 +5313,150 @@
         {
           "titre": "Gare de déportation de Bobigny — Tableau des convois d’après Serge Klarsfeld",
           "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        }
+      ]
+    },
+    {
+      "id": "liste-80a-1944",
+      "famille": "juifs",
+      "numero": "Liste 80A",
+      "nom": "",
+      "dateDepart": "1944-05-02",
+      "dateArrivee": null,
+      "depart": "Drancy (camp de transit)",
+      "destinations": [
+        "bergen-belsen"
+      ],
+      "deportes": 73,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Drancy (camp de transit)",
+          "position": [
+            48.922,
+            2.455
+          ],
+          "date": "1944-05-02",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Bergen-Belsen",
+          "position": [
+            52.758,
+            9.907
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Mémorial de la déportation des Juifs de France recense 73 personnes dans la liste 80A, l’un des quatre départs vers Bergen-Belsen concernant des épouses juives de prisonniers de guerre et leurs enfants. Le repère indique le camp de transit de Drancy. La gare et les étapes restent à documenter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 66, les groupes déportés à Bergen-Belsen",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_66_bd.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "liste-80b-1944",
+      "famille": "juifs",
+      "numero": "Liste 80B",
+      "nom": "",
+      "dateDepart": "1944-05-03",
+      "dateArrivee": null,
+      "depart": "Drancy (camp de transit)",
+      "destinations": [
+        "bergen-belsen"
+      ],
+      "deportes": 73,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Drancy (camp de transit)",
+          "position": [
+            48.922,
+            2.455
+          ],
+          "date": "1944-05-03",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Bergen-Belsen",
+          "position": [
+            52.758,
+            9.907
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Mémorial de la déportation des Juifs de France recense 73 personnes dans la liste 80B, l’un des quatre départs vers Bergen-Belsen concernant des épouses juives de prisonniers de guerre et leurs enfants. Le repère indique le camp de transit de Drancy. La gare et les étapes restent à documenter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 66, les groupes déportés à Bergen-Belsen",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_66_bd.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-210-1944",
+      "famille": "repression",
+      "numero": "Transport I.210 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-05-04",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 48,
+      "survivants": 24,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-05-04",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 48 personnes, dont 24 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.210",
+          "url": "https://www.bddm.org/liv/details.php?id=I.210."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -4707,6 +5619,54 @@
       ]
     },
     {
+      "id": "transport-i-213-1944",
+      "famille": "repression",
+      "numero": "Transport I.213 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-05-18",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 40,
+      "survivants": 18,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-05-18",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 40 personnes, dont 18 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.213",
+          "url": "https://www.bddm.org/liv/details.php?id=I.213."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "convoi-74-1944",
       "famille": "juifs",
       "numero": "Convoi n° 74",
@@ -4841,6 +5801,54 @@
       ]
     },
     {
+      "id": "transport-i-222-1944",
+      "famille": "repression",
+      "numero": "Transport I.222 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-01",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 57,
+      "survivants": 21,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-06-01",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 57 personnes, dont 21 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.222",
+          "url": "https://www.bddm.org/liv/details.php?id=I.222."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "transport-i-223-1944",
       "famille": "repression",
       "numero": "Transport I.223 (Livre-Mémorial)",
@@ -4881,6 +5889,54 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.223",
           "url": "https://www.bddm.org/liv/details.php?id=I.223."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-228-1944",
+      "famille": "repression",
+      "numero": "Transport I.228 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-06-15",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 61,
+      "survivants": 20,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-06-15",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 61 personnes, dont 20 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.228",
+          "url": "https://www.bddm.org/liv/details.php?id=I.228."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -5567,6 +6623,102 @@
       ]
     },
     {
+      "id": "transport-i-243-1944",
+      "famille": "repression",
+      "numero": "Transport I.243 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-07",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 61,
+      "survivants": 28,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-07-07",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 61 personnes, dont 28 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.243",
+          "url": "https://www.bddm.org/liv/details.php?id=I.243."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-245-1944",
+      "famille": "repression",
+      "numero": "Transport I.245 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-12",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 53,
+      "survivants": 21,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-07-12",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 53 personnes, dont 21 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.245",
+          "url": "https://www.bddm.org/liv/details.php?id=I.245."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "transport-i-247-1944",
       "famille": "repression",
       "numero": "Transport I.247 (Livre-Mémorial)",
@@ -5607,6 +6759,102 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.247",
           "url": "https://www.bddm.org/liv/details.php?id=I.247."
+        }
+      ]
+    },
+    {
+      "id": "liste-80c-1944",
+      "famille": "juifs",
+      "numero": "Liste 80C",
+      "nom": "",
+      "dateDepart": "1944-07-21",
+      "dateArrivee": null,
+      "depart": "Drancy (camp de transit)",
+      "destinations": [
+        "bergen-belsen"
+      ],
+      "deportes": 49,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Drancy (camp de transit)",
+          "position": [
+            48.922,
+            2.455
+          ],
+          "date": "1944-07-21",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Bergen-Belsen",
+          "position": [
+            52.758,
+            9.907
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Mémorial de la déportation des Juifs de France recense 49 personnes dans la liste 80C, l’un des quatre départs vers Bergen-Belsen concernant des épouses juives de prisonniers de guerre et leurs enfants. Le repère indique le camp de transit de Drancy. La gare et les étapes restent à documenter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 66, les groupes déportés à Bergen-Belsen",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_66_bd.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "liste-80d-1944",
+      "famille": "juifs",
+      "numero": "Liste 80D",
+      "nom": "",
+      "dateDepart": "1944-07-23",
+      "dateArrivee": null,
+      "depart": "Drancy (camp de transit)",
+      "destinations": [
+        "bergen-belsen"
+      ],
+      "deportes": 63,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Drancy (camp de transit)",
+          "position": [
+            48.922,
+            2.455
+          ],
+          "date": "1944-07-23",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Bergen-Belsen",
+          "position": [
+            52.758,
+            9.907
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Mémorial de la déportation des Juifs de France recense 63 personnes dans la liste 80D, l’un des quatre départs vers Bergen-Belsen concernant des épouses juives de prisonniers de guerre et leurs enfants. Le repère indique le camp de transit de Drancy. La gare et les étapes restent à documenter.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Mémoire vivante n° 66, les groupes déportés à Bergen-Belsen",
+          "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/02/mv_66_bd.pdf#page=5"
         }
       ]
     },
@@ -5659,6 +6907,54 @@
       ]
     },
     {
+      "id": "transport-i-251-1944",
+      "famille": "repression",
+      "numero": "Transport I.251 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-28",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 33,
+      "survivants": 15,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-07-28",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 33 personnes, dont 15 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.251",
+          "url": "https://www.bddm.org/liv/details.php?id=I.251."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
       "id": "transport-i-252-1944",
       "famille": "repression",
       "numero": "Transport I.252 (Livre-Mémorial)",
@@ -5703,7 +6999,7 @@
         }
       ],
       "trajet": "indicatif",
-      "recit": "Le train emporte des personnes arrêtées par mesure de répression et de persécution. La fiche nominative de la Fondation date le départ du 30 juillet, tandis que son index et la notice de l’AFMD Allier indiquent le 31 juillet.",
+      "recit": "Le train emporte des personnes arrêtées par mesure de répression et de persécution. La fiche nominative de la Fondation date le départ du 30 juillet, tandis que son index et la notice de l’AFMD Allier indiquent le 31 juillet. Le Mémorial de Klarsfeld recense dans sa liste 81 un groupe de 180 Juifs acheminés de Noé à Toulouse avant la déportation vers Buchenwald et Ravensbrück. Ce groupe est signalé ici avec le transport mixte, sans ajouter ses 180 personnes au décompte.",
       "liens": [],
       "sources": [
         {
@@ -5713,6 +7009,10 @@
         {
           "titre": "AFMD Allier — Parcours de Georges Chabridon",
           "url": "https://www.afmd-allier.com/PBCPPlayer.asp?ID=1080407"
+        },
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
         }
       ]
     },
@@ -5767,6 +7067,54 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Projet européen Convoi 77",
           "url": "https://fondationmemoiredeportation.com/wp-content/uploads/2015/03/presentation-du-projet-europen-fr-def1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-259-1944",
+      "famille": "repression",
+      "numero": "Transport I.259 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-06",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 61,
+      "survivants": 22,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-08-06",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial documente ce départ vers Natzweiler-Struthof et recense 61 personnes, dont 22 rentrées de déportation. Le tracé se limite aux repères de départ et de destination.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.259",
+          "url": "https://www.bddm.org/liv/details.php?id=I.259."
+        },
+        {
+          "titre": "Fondation pour la mémoire de la déportation — index des départs",
+          "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
         }
       ]
     },
@@ -5974,6 +7322,58 @@
       ]
     },
     {
+      "id": "convoi-79-1944",
+      "famille": "juifs",
+      "numero": "Convoi n° 79",
+      "nom": "",
+      "dateDepart": "1944-08-17",
+      "dateArrivee": null,
+      "depart": "Bobigny (camp de Drancy)",
+      "destinations": [
+        "buchenwald"
+      ],
+      "deportes": 51,
+      "survivants": 35,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Bobigny (camp de Drancy)",
+          "position": [
+            48.908,
+            2.44
+          ],
+          "date": "1944-08-17",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Buchenwald",
+          "position": [
+            51.022,
+            11.248
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le 17 août 1944, jour de la libération du camp de Drancy, Aloïs Brunner quitte Bobigny avec 51 internés juifs pris en otage, dont de nombreux résistants. Au moins 21 s’évadent en route selon le Mémorial de la Shoah. La gare de déportation de Bobigny recense 35 survivants. Cette fiche porte sur le groupe de Bobigny ; le départ du même jour depuis Compiègne est référencé I.265 par le Livre-Mémorial.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Mémorial de la Shoah — 17 août 1944, libération du camp de Drancy",
+          "url": "https://www.memorialdelashoah.org/liberation-du-camp-de-drancy.html"
+        },
+        {
+          "titre": "Gare de déportation de Bobigny — tableau des convois",
+          "url": "https://garedeportation.bobigny.fr/fileadmin/garedeportation/MEDIA/01-lieu_histoire/03-departs/02-22500_deportes/liste_des_74_convois.pdf"
+        },
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
+        }
+      ]
+    },
+    {
       "id": "transport-i-267-1944",
       "famille": "repression",
       "numero": "Transport I.267 (Livre-Mémorial)",
@@ -6018,6 +7418,50 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Thésaurus, transports vers Neuengamme",
           "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=75"
+        }
+      ]
+    },
+    {
+      "id": "liste-82-1944",
+      "famille": "juifs",
+      "numero": "Liste 82",
+      "nom": "",
+      "dateDepart": "1944-08-30",
+      "dateArrivee": null,
+      "depart": "Clermont-Ferrand",
+      "destinations": [
+        "dachau"
+      ],
+      "deportes": 29,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Clermont-Ferrand",
+          "position": [
+            45.777,
+            3.087
+          ],
+          "date": "1944-08-30",
+          "note": "départ ou lieu de départ indiqué par la source"
+        },
+        {
+          "lieu": "Dachau",
+          "position": [
+            48.27,
+            11.468
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le guide du Mémorial de la déportation des Juifs de France associe cette liste à 29 personnes déportées de Clermont-Ferrand vers Dachau et indique le 30 août 1944. La gare, la chronologie détaillée et le rattachement éventuel à d’autres transports restent à vérifier.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
+          "url": "https://www.stevemorse.org/france/guidef.html"
         }
       ]
     },
