@@ -1,0 +1,42 @@
+:root{color:#20292d;background:#f4f0e7;font:17px/1.6 system-ui,sans-serif;--bleu:#174766;--brique:#8e352b;--papier:#fffdf6}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0}
+header{background:#20292d;color:white}
+nav,main{max-width:970px;margin:auto;padding:1rem clamp(1rem,4vw,2.7rem)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+a{color:var(--bleu);text-underline-offset:.2em}
+nav a{color:inherit}
+:focus-visible{outline:3px solid #a34a24;outline-offset:3px}
+h1,h2,.centre{font-family:Georgia,serif;line-height:1.13}
+h1{font-size:clamp(2.3rem,7vw,4.1rem);margin:.35rem 0}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin:.3rem 0 1rem}
+.intro,.date{font-size:.83rem;font-weight:700;color:var(--brique);letter-spacing:.045em}
+.chapeau{max-width:64ch}
+.carte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:'a b c' 'd centre e' '. f .';gap:1rem;margin:1.6rem 0;text-align:center;padding:1rem;background:#e8e3d6;border-radius:12px}
+.centre,.branche{display:grid;place-items:center;min-height:3rem;padding:.45rem;border-radius:7px}
+.centre{grid-area:centre;color:white;background:var(--bleu);font-size:1.25rem}
+.branche{background:var(--papier);border:1px solid #b5a990;font-weight:650}
+.branche:nth-of-type(1){grid-area:a}.branche:nth-of-type(2){grid-area:b}.branche:nth-of-type(3){grid-area:c}.branche:nth-of-type(4){grid-area:d}.branche:nth-of-type(5){grid-area:e}.branche:nth-of-type(6){grid-area:f}
+.branche.juliette,.branche[aria-current]{border-color:var(--brique);color:var(--brique)}
+.branche[aria-current]{box-shadow:inset 0 0 0 2px var(--brique)}
+.commandes{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem}
+button{font:inherit;padding:.45rem .7rem;border:1px solid var(--bleu);border-radius:6px;color:var(--bleu);background:var(--papier);cursor:pointer}
+#lecture{background:var(--bleu);color:white}
+button:disabled{opacity:.45;cursor:default}
+article{overflow:hidden;padding:clamp(1rem,4vw,2rem);background:var(--papier);border:1px solid #d5cbb7;border-radius:12px;margin-bottom:1rem;scroll-margin-top:.75rem}
+.voix{display:grid;grid-template-columns:1fr 1fr;gap:1rem;position:relative;padding:.6rem 0 1.65rem;isolation:isolate}
+.voix::after{content:'';position:absolute;z-index:-1;bottom:.5rem;left:25%;right:25%;height:1.2rem;background:linear-gradient(to bottom right,transparent 47%,#86664e 48%,#86664e 52%,transparent 53%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 47%,#86664e 48%,#86664e 52%,transparent 53%) right/50% 100% no-repeat}
+.voix p{margin:0;padding:.85rem 1rem;border:1px solid #b6c5cc;border-top:4px solid var(--bleu);background:#edf3f4;border-radius:7px;box-shadow:0 5px 12px #242b3020}
+.voix p+p{border-color:#d6b3a5;border-top-color:var(--brique);background:#f7ece4}
+.voix strong{display:block}
+article.entre .voix p:first-child{animation:voix-gauche 1s ease-out both}
+article.entre .voix p:last-child{animation:voix-droite 1s ease-out both}
+article.entre .voix::after,article.entre .recit{animation:recit .55s .65s ease-out both}
+@keyframes voix-gauche{from{transform:translate(-12%,-14px) rotate(-3deg);opacity:0}55%{transform:translate(8%,2px) rotate(1deg)}to{transform:none;opacity:1}}
+@keyframes voix-droite{from{transform:translate(12%,-14px) rotate(3deg);opacity:0}55%{transform:translate(-8%,2px) rotate(-1deg)}to{transform:none;opacity:1}}
+@keyframes recit{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.credit{font-size:.85rem}
+@media(max-width:520px){.carte{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:'centre centre' 'a b' 'c d' 'e f';gap:.55rem;font-size:.88rem}.voix{grid-template-columns:1fr;gap:.55rem}}
+@media(prefers-reduced-motion:reduce){article.entre .voix p,article.entre .voix::after,article.entre .recit{animation:none!important}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.voix p{transition:transform .2s,box-shadow .2s}.voix p:hover{transform:translateY(-5px);box-shadow:0 10px 18px #242b3033}}
