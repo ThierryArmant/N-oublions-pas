@@ -275,6 +275,8 @@ function sourceNominative(t){
   if(livre) return [livre.url,t.id==='train-angouleme-1940'
     ?'Livre-Mémorial · relevé partiel des arrivées à Mauthausen.'
     :'Fondation pour la mémoire de la déportation · relevé du transport dans le Livre-Mémorial.'];
+  const liste=t.famille==='juifs' && t.numero.match(/^Liste (80[A-D]|82)$/);
+  if(liste) return ['https://stevemorse.org/france/','Mémorial de Serge Klarsfeld et Jean-Pierre Stroweis · choisissez la liste '+liste[1]+' dans « Numéro de convoi ou de liste ».'];
   const numero=t.famille==='juifs' && t.numero.match(/^Convoi n° (\d+)(?: \((\d+)\))?$/);
   if(!numero) return null;
   const indication=numero[2]
