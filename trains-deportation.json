@@ -4706,6 +4706,59 @@
       ]
     },
     {
+      "id": "transport-i-185-1944",
+      "famille": "repression",
+      "numero": "Transport I.185 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-03-02",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 50,
+      "survivants": 36,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-03-02",
+          "note": "départ ; repère de la ville"
+        },
+        {
+          "lieu": "Aix-la-Chapelle",
+          "position": [
+            50.7753,
+            6.0839
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial recense 50 femmes dans ce transport parti de Paris via Aix-la-Chapelle à destination de Ravensbrück, dont 36 rentrées de déportation. Le tracé relie les repères documentés.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.185",
+          "url": "https://www.bddm.org/liv/details.php?id=I.185."
+        }
+      ]
+    },
+    {
       "id": "convoi-69-1944",
       "famille": "juifs",
       "numero": "Convoi n° 69",
@@ -4793,6 +4846,59 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — index des départs",
           "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-189-1944",
+      "famille": "repression",
+      "numero": "Transport I.189 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-03-16",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 51,
+      "survivants": 47,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-03-16",
+          "note": "départ ; repère de la ville"
+        },
+        {
+          "lieu": "Aix-la-Chapelle",
+          "position": [
+            50.7753,
+            6.0839
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial recense 51 femmes dans ce transport parti de Paris via Aix-la-Chapelle à destination de Ravensbrück, dont 47 rentrées de déportation. Le tracé relie les repères documentés.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.189",
+          "url": "https://www.bddm.org/liv/details.php?id=I.189."
         }
       ]
     },
@@ -4936,6 +5042,59 @@
       ]
     },
     {
+      "id": "transport-i-194-1944",
+      "famille": "repression",
+      "numero": "Transport I.194 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-03-30",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 48,
+      "survivants": 42,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-03-30",
+          "note": "départ ; repère de la ville"
+        },
+        {
+          "lieu": "Aix-la-Chapelle",
+          "position": [
+            50.7753,
+            6.0839
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial recense 48 femmes dans ce transport parti de Paris via Aix-la-Chapelle à destination de Ravensbrück, dont 42 rentrées de déportation. Le tracé relie les repères documentés.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.194",
+          "url": "https://www.bddm.org/liv/details.php?id=I.194."
+        }
+      ]
+    },
+    {
       "id": "transport-i-199-1944",
       "famille": "repression",
       "numero": "Transport I.199 (Livre-Mémorial)",
@@ -5028,6 +5187,59 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — index des départs",
           "url": "https://www.bddm.org/liv/thesaurus/thesaurus.php?id1=1&id2=2&id3=39"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-200-1944",
+      "famille": "repression",
+      "numero": "Transport I.200 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-04-06",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 51,
+      "survivants": 43,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1944-04-06",
+          "note": "départ ; repère de la ville"
+        },
+        {
+          "lieu": "Aix-la-Chapelle",
+          "position": [
+            50.7753,
+            6.0839
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination documentée"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Le Livre-Mémorial recense 51 femmes dans ce transport parti de Paris via Aix-la-Chapelle à destination de Ravensbrück, dont 43 rentrées de déportation. Le tracé relie les repères documentés.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.200",
+          "url": "https://www.bddm.org/liv/details.php?id=I.200."
         }
       ]
     },
