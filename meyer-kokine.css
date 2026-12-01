@@ -44,3 +44,11 @@ article.entre .voix::after,article.entre .recit{animation:recit .55s .65s ease-o
 .integre header,.integre h1,.integre .intro,.integre .chapeau{display:none}
 .integre main{padding-block:.65rem}
 .integre .carte{margin-top:0}
+#voix-en-cours{min-height:1.6em;margin:.4rem 0;color:var(--bleu);font-weight:650}
+.documents{padding-bottom:.65rem}
+.documents::after{display:none}
+.voix [data-en-lecture]{outline:3px solid var(--brique);outline-offset:3px}
+.lectures{margin:1rem 0;padding:.6rem .9rem;border:1px solid #d5cbb7;border-radius:7px}
+.lectures summary{cursor:pointer;color:var(--bleu);font-weight:650}
+.lectures audio{display:block;width:min(100%,36rem)}
+.lectures blockquote{margin:.65rem 0;padding-left:.8rem;border-left:3px solid #d5cbb7}

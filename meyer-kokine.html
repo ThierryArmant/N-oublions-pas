@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meyer Kokine et Juliette Combe · N’oublions pas !</title>
-<link rel="stylesheet" href="meyer-kokine.css">
-<script src="meyer-kokine.js" defer></script>
+<link rel="stylesheet" href="meyer-kokine.css?v=audio-1">
+<script src="meyer-kokine.js?v=audio-1" defer></script>
 </head>
 <body>
 <header><nav><a href="./#home">N’oublions pas !</a><a href="./#temoignages">← Témoignages</a></nav></header>
@@ -23,8 +23,9 @@
   <a class="branche" data-etape="4" href="#retrouvailles">Robert Silve et Charles Teissier</a>
 </div>
 <div class="commandes" aria-label="Lecture du récit" hidden>
-<button type="button" id="precedent">← Précédent</button><button type="button" id="lecture">Lancer le récit</button><button type="button" id="suivant">Suivant →</button><span id="progression" aria-live="polite"></span><label id="option-voix" hidden><input type="checkbox" id="voix-memo" checked> Lecture à voix haute</label>
+<button type="button" id="precedent">← Précédent</button><button type="button" id="lecture">Lancer le récit</button><button type="button" id="suivant">Suivant →</button><span id="progression" aria-live="polite"></span><label><input type="checkbox" id="voix-memo" checked> Lecture à voix haute</label>
 </div>
+<p id="voix-en-cours" aria-live="polite"></p>
 <div class="carnet">
 <article id="toulouse">
 <p class="date">Toulouse · Avant le départ</p>
@@ -53,6 +54,30 @@
 <p><strong>Juliette Combe</strong> Elle décrit trois évadés au grenier et un soldat allemand venu chercher de la paille.</p>
 <p><strong>Meyer Kokine</strong> Dans sa lettre à Robert Silve, il confirme qu’il s’est réfugié « chez Madame Combe ».</p>
 </div>
+<div class="voix documents" aria-label="Les deux témoignages écrits">
+<p data-voix="juliette"><strong>Juliette Combe · Témoignage écrit</strong><q>Il était environ 16 h l’après-midi du 18 août 1944, lorsque je vis arriver dans la cour de la ferme trois hommes un peu affolés.</q></p>
+<p data-voix="meyer"><strong>Meyer Kokine · Lettre à Robert Silve</strong><q>À Sorgues, je me suis évadé et réfugié chez Madame Combe.</q></p>
+</div>
+<details class="lectures">
+<summary>Lire et écouter les témoignages</summary>
+<h3>Juliette Combe · Le grenier</h3>
+<audio controls preload="none" src="assets/kokine/03-juliette.mp3" aria-label="Écouter le témoignage de Juliette Combe"></audio>
+<blockquote><p>Il était environ 16 h l’après-midi du 18 août 1944, lorsque je vis arriver dans la cour de la ferme trois hommes un peu affolés. Ils rentrèrent dans l’écurie et tout aussitôt ils grimpèrent à l’escabeau pour aller se camoufler dans le grenier. Un des déportés descendit du grenier couvert de toiles d’araignées. Il me demanda d’aller porter du lait à sa femme qui était enceinte et qui faisait partie du convoi à la gare de Sorgues.</p><p>Avant d’aller porter le lait, je me suis avancée en direction de la gare. J’ai rencontré au coin de la rue un voisin, M. Cloupet, qui, accompagné d’un soldat allemand, venait chez moi pour solliciter de la paille pour les wagons. Heureusement, je l’ai stoppé en lui disant que je n’avais pas de paille, mais seulement des feuilles de roseaux. Heureusement que j’étais présente sur la rue, car l’Allemand risquait de monter au grenier et de découvrir les trois déportés. De ce fait, je n’ai pas porté le lait.</p><p>J’ai monté au grenier aux trois déportés des fruits, melons, raisins et boissons. Ils ramassaient les graines de melon pour ne pas signaler leur restauration dans le grenier. Vers 11 h du soir, Albert Brunier, chef du maquis à Sorgues, est venu chercher les trois déportés pour les mener en sécurité ailleurs.</p></blockquote>
+<h3>Meyer Kokine · Lettre à Robert Silve</h3>
+<audio controls preload="none" src="assets/kokine/lettre-meyer.mp3" aria-label="Écouter la lettre de Meyer Kokine"></audio>
+<blockquote>
+<p>Ami,</p>
+<p>Je suis Meyer Kokine, dit Jacques Teron dans la Résistance et, comme vous, depuis le 2 juillet 1944, j’ai vécu notre triste odyssée jusqu’au 18 août 1944, où, à Sorgues, je me suis évadé et réfugié chez Madame Combe. Les témoins de Sorgues le racontent dans notre livre, <i>Le Train fantôme</i> (voir pages 87 et 91).</p>
+<p>J’étais détenu depuis plusieurs mois à la prison Saint-Michel à Toulouse, après avoir été arrêté par la Gestapo, ainsi que ma femme Alice Bessou, qui est morte à Ravensbrück.</p>
+<p>Nous appartenions au mouvement Libérer et Fédérer du réseau Buckmaster.</p>
+<p>Nos amis Robert Sylve et Charles Tessier m’ont recherché et trouvé par TF1 en mai 1993, et c’est avec grand regret que je n’ai pu être parmi vous lors de l’inauguration à Sorgues, le 21 septembre 1991, de notre monument.</p>
+<p>Aussi, pour nous réunir et entretenir la mémoire de cette triste période, j’ai émis l’idée, partagée par nos deux amis à tous, Robert Sylve et Charles Tessier, de constituer une amicale spécifique et apolitique, qui se dénommerait « Amicale des évadés, rescapés et familles des disparus du Train fantôme », comprenant également ceux qui nous ont aidés à recouvrer la liberté.</p>
+<p>Cette amicale serait créée selon la loi de 1901 sur les associations. Si vous en êtes d’accord ou si vous avez des commentaires à faire, veuillez me le faire savoir.</p>
+<p>Fraternelles salutations,<br>Meyer Kokine.</p>
+</blockquote>
+<p class="credit">Transcriptions de travail. Les voix entendues sont des lectures de synthèse.</p>
+
+</details>
 <p class="recit">À la ferme, Juliette Combe raconte qu’elle écarte le soldat et ravitaille les hommes cachés. L’un d’eux demande du lait pour son épouse enceinte, restée dans le train. Paul Brunier rapporte lui aussi cette demande. Juliette précise qu’elle n’a pas porté le lait à la gare. Ce détail fait le lien avec le récit de Conchita sur le couple, tandis que la lettre et le récit imprimé de Meyer établissent de sa propre voix où il s’est réfugié.</p>
 <ul><li><a href="https://www.lesdeportesdutrainfantome.org/ville_sorgues.htm">Témoignage de Juliette et récits publiés par l’Amicale</a></li></ul>
 </article>
@@ -60,9 +85,14 @@
 <p class="date">Sorgues · Le relais</p>
 <h2>Du grenier à la Résistance</h2>
 <div class="voix">
-<p><strong>Juliette Combe et Laurence Carail</strong> D’après Juliette, sa voisine abrite un quatrième évadé et le conduit le soir auprès des trois autres.</p>
+<p data-voix="juliette"><strong>Juliette Combe et Laurence Carail</strong> D’après Juliette, sa voisine abrite un quatrième évadé et le conduit le soir auprès des trois autres.</p>
 <p><strong>Paul Brunier et Robert Establet</strong> Brunier évoque quatre hommes. Le récit publié par l’Amicale attribue une étape de l’escorte à Establet.</p>
 </div>
+<details class="lectures">
+<summary>Lire et écouter Juliette Combe sur le quatrième évadé</summary>
+<audio controls preload="none" src="assets/kokine/04-juliette.mp3" aria-label="Écouter le récit du quatrième évadé"></audio>
+<blockquote>Le même soir, le 18 août 1944, ma voisine Madame Carail Laurence, qui demeurait derrière notre maison, vint me voir pour me signaler qu’elle avait recueilli un déporté qui s’était échappé et qu’elle avait en sécurité dans le WC de sa cour. Elle a accompagné le déporté le soir, en passant par une petite porte, et ce dernier est venu rejoindre les trois déportés qui sont repartis avec Albert Brunier.</blockquote>
+</details>
 <p class="recit">Les trois hommes cachés dans le grenier rejoignent le quatrième évadé au cours du récit de Juliette. Paul Brunier parle de quatre évadés réfugiés chez Juliette. Le récit de Juliette précise que trois arrivent d’abord chez elle et que Laurence Carail a recueilli le quatrième. D’après l’Amicale, René Pascal prévient Robert Establet, qui conduit le groupe jusqu’à son lieutenant. Meyer résume la suite par son passage au maquis. Juliette cite aussi un Albert Brunier. L’ordre précis des interventions et l’identité des autres évadés restent à établir.</p>
 <ul><li><a href="https://www.lesdeportesdutrainfantome.org/ville_sorgues.htm">Témoignages et relais à Sorgues, Amicale</a></li></ul>
 </article>

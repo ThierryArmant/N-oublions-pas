@@ -5,22 +5,44 @@ const suivre = document.querySelector('#suivant');
 const lecture = document.querySelector('#lecture');
 const progression = document.querySelector('#progression');
 const mouvementReduit = matchMedia('(prefers-reduced-motion: reduce)');
-let index = 0;
-let minuterie;
-let lectureActive = false;
-let generation = 0;
+const pistes = [
+  [['01-toulouse', 'memo']],
+  [['02-evasion', 'memo']],
+  [['03-juliette', 'juliette'], ['03-meyer', 'meyer'], ['03-memo', 'memo']],
+  [['04-juliette', 'juliette'], ['04-relais', 'memo']],
+  [['05-retrouvailles', 'memo']]
+];
+const noms = {memo: 'Mémo', juliette: 'Juliette Combe · témoignage lu', meyer: 'Meyer Kokine · lettre lue'};
+const voixEnCours = document.querySelector('#voix-en-cours');
 const optionVoix = document.querySelector('#voix-memo');
-const synthese = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window
-  ? window.speechSynthesis : null;
-document.querySelector('#option-voix').hidden = !synthese;
+const audio = new Audio();
+const lecteurs = document.querySelectorAll('.lectures audio');
+let index = 0;
+let piste = 0;
+let lectureActive = false;
+let minuterie;
+let session = 0;
+let termine = false;
 
-function arreter() {
+function marquerVoix(voix) {
+  voixEnCours.textContent = noms[voix] || '';
+  for (const carton of document.querySelectorAll('[data-voix]')) {
+    carton.toggleAttribute('data-en-lecture', !carton.closest('article').hidden && carton.dataset.voix === voix);
+  }
+}
+
+function arreter(reinitialiser = false) {
+  session++;
   lectureActive = false;
-  generation++;
-  synthese?.cancel();
   clearTimeout(minuterie);
-  minuterie = undefined;
-  lecture.textContent = index === 0 || index === etapes.length - 1 ? 'Lancer le récit' : 'Reprendre le récit';
+  audio.pause();
+  marquerVoix();
+  if (reinitialiser) {
+    piste = 0;
+    audio.removeAttribute('src');
+    audio.load();
+  }
+  lecture.textContent = termine ? 'Rejouer le récit' : index || audio.currentTime ? 'Reprendre le récit' : 'Lancer le récit';
 }
 
 function afficher(position, animer = true) {
@@ -44,71 +66,73 @@ function afficher(position, animer = true) {
   progression.textContent = 'Étape ' + (index + 1) + ' sur ' + etapes.length;
 }
 
+function actualiserAncre() {
+  history.replaceState(null, '', '#' + etapes[index].id);
+}
+
+function avancer() {
+  if (index === etapes.length - 1) {
+    termine = true;
+    arreter(true);
+    return;
+  }
+  arreter(true);
+  afficher(index + 1);
+  actualiserAncre();
+  programmer();
+}
+
 function programmer() {
+  for (const lecteur of lecteurs) lecteur.pause();
   lectureActive = true;
   lecture.textContent = 'Mettre en pause';
-  const session = ++generation;
-  const scene = etapes[index];
-  const texte = [scene.querySelector('h2').textContent, scene.querySelector('.recit').textContent].join('. ');
-  const phrases = texte.match(/[^.!?]+[.!?]*/g) || [texte];
+  const tour = ++session;
+  const [fichier, voix] = pistes[index][piste];
 
-  function avancer() {
-    if (session !== generation) return;
-    if (index === etapes.length - 1) {
+  function sansAudio() {
+    if (tour !== session) return;
+    if (optionVoix.checked) {
       arreter();
+      voixEnCours.textContent = 'Audio indisponible. Relance le récit ou utilise le bouton Suivant.';
       return;
     }
-    afficher(index + 1);
-    history.replaceState(null, '', '#' + etapes[index].id);
-    programmer();
+    const mots = etapes[index].innerText.trim().split(/\s+/).length;
+    minuterie = setTimeout(avancer, Math.max(14000, mots * 350));
   }
 
-  function attendre() {
-    minuterie = setTimeout(avancer, Math.max(14000, texte.trim().split(/\s+/).length * 350));
+  if (!optionVoix.checked) {
+    sansAudio();
+    return;
   }
 
-  function prononcer(position) {
-    if (session !== generation) return;
-    if (position === phrases.length) {
-      minuterie = setTimeout(avancer, 1200);
-      return;
+  const source = new URL('assets/kokine/' + fichier + '.mp3', location.href).href;
+  if (audio.src !== source) audio.src = source;
+  marquerVoix(voix);
+  audio.onended = () => {
+    if (tour !== session) return;
+    if (piste + 1 === pistes[index].length) avancer();
+    else {
+      piste++;
+      programmer();
     }
-    const message = new SpeechSynthesisUtterance(phrases[position].trim());
-    message.lang = 'fr-FR';
-    message.rate = 0.9;
-    const voix = synthese.getVoices();
-    const francaise = voix.find(v => v.lang === 'fr-FR' && v.default)
-      || voix.find(v => v.lang === 'fr-FR')
-      || voix.find(v => v.lang.startsWith('fr'));
-    if (francaise) message.voice = francaise;
-    const continuer = (action) => {
-      if (session !== generation) return;
-      clearTimeout(minuterie);
-      action();
-    };
-    message.onend = () => continuer(() => prononcer(position + 1));
-    message.onerror = () => continuer(attendre);
-    minuterie = setTimeout(() => {
-      message.onend = null;
-      message.onerror = null;
-      synthese.cancel();
-      attendre();
-    }, 35000);
-    synthese.speak(message);
-  }
-
-  if (synthese && optionVoix.checked) prononcer(0);
-  else attendre();
+  };
+  audio.onerror = sansAudio;
+  audio.play().catch(sansAudio);
 }
 
 function choisir(position) {
+  termine = false;
+  arreter(true);
+  for (const lecteur of lecteurs) lecteur.pause();
   afficher(position);
-  history.replaceState(null, '', '#' + etapes[index].id);
+  actualiserAncre();
   arreter();
 }
 
 function lireAncre() {
   const position = etapes.findIndex(etape => '#' + etape.id === location.hash);
+  termine = false;
+  arreter(true);
   afficher(Math.max(0, position), false);
   arreter();
 }
@@ -127,18 +151,22 @@ lecture.addEventListener('click', () => {
     arreter();
     return;
   }
-  if (index === etapes.length - 1) choisir(0);
-  else afficher(index);
+  if (termine) choisir(0);
   programmer();
 });
-document.querySelector('.carnet').addEventListener('focusin', arreter);
 optionVoix.addEventListener('change', () => {
   if (!lectureActive) return;
   arreter();
   programmer();
 });
+for (const lecteur of lecteurs) {
+  lecteur.addEventListener('play', () => {
+    arreter();
+    for (const autre of lecteurs) if (autre !== lecteur) autre.pause();
+  });
+}
 window.addEventListener('hashchange', lireAncre);
-window.addEventListener('pagehide', arreter);
+window.addEventListener('pagehide', () => arreter());
 document.querySelector('.commandes').hidden = false;
 lireAncre();
 
