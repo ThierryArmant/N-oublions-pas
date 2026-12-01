@@ -58,6 +58,7 @@ h1{font-size:clamp(34px,5.5vw,58px);margin:8px 0 10px}
 .vues-carte{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px;background:#fffaf0}.vues-carte button{font:600 .85rem system-ui;cursor:pointer;background:#fffaf0;color:#382d26;border:1px solid #a79881;border-radius:4px;padding:4px 9px}.vues-carte a{font-size:.82rem;color:#694339}
 .depart-marque{background:none;border:0}
 .carte-archive{margin:0;padding:8px 16px 10px;background:#fffaf0}.carte-archive summary{cursor:pointer;font-weight:650;color:#382d26}.carte-archive figure{margin:10px 0 0}.carte-archive img{display:block;width:auto;max-width:100%;max-height:70vh;object-fit:contain}.carte-archive figcaption{margin-top:8px;font-size:.86rem}.carte-archive a{color:#694339}
+.toponyme-europe span{display:block;width:max-content;transform:translate(-50%,-50%);white-space:nowrap;color:#51463a;font:650 11px system-ui;text-shadow:0 0 3px #fff,0 0 3px #fff}
 .trace-convoi{filter:drop-shadow(0 0 1px #fff)}
 .depart-marque span{display:block;box-sizing:border-box;width:10px;height:10px;margin:2px;border-radius:50%;background:#fff;border:2px solid #243b49;box-shadow:0 0 0 1px #fff}
 .num-etape{background:none;border:0}.num-etape span{display:grid;place-items:center;box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:#fffaf0;border:2px solid var(--c,#333);color:#111;font:700 10px/1 system-ui;box-shadow:0 1px 3px #0006;cursor:pointer}.num-etape.actuelle span{background:var(--c,#333);color:#fff;transform:scale(1.25)}
@@ -470,14 +471,45 @@ function ficheCamp(c){
 function construire(){
   carte = L.map('carte',{minZoom:3,maxZoom:10,zoomSnap:.25,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
   carte.attributionControl.setPrefix(false);
-  const vueFrance=()=>carte.fitBounds([[42.2,-4.9],[51.1,8.3]],{padding:[20,24],maxZoom:6});
-  const vueEurope=()=>carte.fitBounds(L.latLngBounds([[43.2,-1.7],...donnees.camps.map(c=>c.position)]),{padding:[32,40],maxZoom:5});
+  const creditOSM='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  const fondFrance=L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',{
+    attribution:creditOSM+' · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>'
+  });
+  const fondEurope=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png',{
+    attribution:creditOSM+' · © <a href="https://carto.com/attributions">CARTO</a>'
+  });
+  const paneToponymes=carte.createPane('toponymesEurope');
+  paneToponymes.style.zIndex=350;
+  paneToponymes.style.pointerEvents='none';
+  const toponymes=L.layerGroup([
+    ['Irlande',53.1,-8.1],['Royaume-Uni',54.5,-2.5],['France',46.1,2.4],
+    ['Espagne',40.3,-4.1],['Portugal',39.5,-8.4],['Belgique',50.6,4.7],
+    ['Pays-Bas',52.4,5.4],['Allemagne',51.0,10.5],['Suisse',46.8,8.2],
+    ['Italie',42.6,12.8],['Autriche',47.4,14.4],['Danemark',56.2,9.3],
+    ['Norvège',61,8.4],['Suède',60.1,16.3],['Finlande',62.8,26.8],
+    ['Pologne',52.2,19.1],['Tchéquie',49.7,15.2],['Slovaquie',48.8,19.7],
+    ['Hongrie',47.0,19.3],['Roumanie',45.7,25],['Croatie',45.1,16.1],
+    ['Serbie',44,20.8],['Estonie',58.7,25.9],['Lettonie',56.8,25.0],
+    ['Lituanie',55.4,24.8],['Biélorussie',53.5,28.2],['Ukraine',49.1,31.0]
+  ].map(([nom,lat,lng])=>L.marker([lat,lng],{
+    pane:'toponymesEurope',interactive:false,keyboard:false,
+    icon:L.divIcon({className:'toponyme-europe',iconSize:[0,0],html:el('span',nom)})
+  })));
+  const vueFrance=()=>{
+    carte.removeLayer(fondEurope);
+    carte.removeLayer(toponymes);
+    fondFrance.addTo(carte);
+    carte.fitBounds([[42.2,-4.9],[51.1,8.3]],{padding:[20,24],maxZoom:6});
+  };
+  const vueEurope=()=>{
+    carte.removeLayer(fondFrance);
+    fondEurope.addTo(carte);
+    toponymes.addTo(carte);
+    carte.fitBounds(L.latLngBounds([[43.2,-1.7],...donnees.camps.map(c=>c.position)]),{padding:[32,40],maxZoom:5});
+  };
   document.getElementById('vue-france').addEventListener('click',vueFrance);
   document.getElementById('vue-europe').addEventListener('click',vueEurope);
   vueFrance();
-  L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',{
-    attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · rendu <a href="https://www.openstreetmap.fr/fonds-de-carte/">OSM France</a>'
-  }).addTo(carte);
   for(const z of zones) L.polygon(z.points,{color:z.couleur,weight:1.5,fillColor:z.couleur,fillOpacity:.22}).bindTooltip(z.nom+' — '+z.info,{sticky:true,className:'bulle-zone'}).addTo(carte);
   const styleType = {'concentration':'background:#1b1b1b;transform:rotate(45deg)','concentration-mise-a-mort':'background:#b3202a;transform:rotate(45deg)','mise-a-mort':'background:#b3202a','prison-execution':'background:#5a4a3a;border-radius:50%'};
   const Legende=L.Control.extend({onAdd(){const d=L.DomUtil.create('details','legende');d.open=window.innerWidth>=1100;d.innerHTML='<summary>Les camps</summary><div class="legende-lignes">'+Object.entries(donnees.types).map(([k,l])=>'<div><span class="t" style="'+styleType[k]+'"></span>'+l+'</div>').join('')+'</div><p class="legende-note">Zones : Reich, Pologne occupée, pays baltes occupés.</p>';L.DomEvent.disableClickPropagation(d);return d;}});
