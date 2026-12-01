@@ -2911,6 +2911,165 @@
       ]
     },
     {
+      "id": "transport-i-89-1943-03-25",
+      "famille": "repression",
+      "numero": "Transport I.89 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-03-25",
+      "dateArrivee": "1943-03-27",
+      "depart": "Paris (gare de l’Est)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": null,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris (gare de l’Est)",
+          "position": [
+            48.876,
+            2.359
+          ],
+          "date": "1943-03-25",
+          "note": "départ"
+        },
+        {
+          "lieu": "Trèves",
+          "position": [
+            49.75,
+            6.64
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": "1943-03-27",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce départ, via Trèves, figure dans la liste I.89, commune à trois transports. Les effectifs de la liste complète ne sont pas repris sur cette fiche.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.89",
+          "url": "https://www.bddm.org/liv/details.php?id=I.89."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-89-1943-03-27",
+      "famille": "repression",
+      "numero": "Transport I.89 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-03-27",
+      "dateArrivee": "1943-03-29",
+      "depart": "Paris (gare de l’Est)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": null,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris (gare de l’Est)",
+          "position": [
+            48.876,
+            2.359
+          ],
+          "date": "1943-03-27",
+          "note": "départ"
+        },
+        {
+          "lieu": "Trèves",
+          "position": [
+            49.75,
+            6.64
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": "1943-03-29",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce départ, via Trèves, figure dans la liste I.89, commune à trois transports. Les effectifs de la liste complète ne sont pas repris sur cette fiche.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.89",
+          "url": "https://www.bddm.org/liv/details.php?id=I.89."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-89-1943-04-01",
+      "famille": "repression",
+      "numero": "Transport I.89 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-04-01",
+      "dateArrivee": "1943-04-03",
+      "depart": "Paris (gare de l’Est)",
+      "destinations": [
+        "mauthausen"
+      ],
+      "deportes": null,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris (gare de l’Est)",
+          "position": [
+            48.876,
+            2.359
+          ],
+          "date": "1943-04-01",
+          "note": "départ"
+        },
+        {
+          "lieu": "Trèves",
+          "position": [
+            49.75,
+            6.64
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Mauthausen",
+          "position": [
+            48.257,
+            14.501
+          ],
+          "date": "1943-04-03",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Ce départ, via Trèves, figure dans la liste I.89, commune à trois transports. Les effectifs de la liste complète ne sont pas repris sur cette fiche.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.89",
+          "url": "https://www.bddm.org/liv/details.php?id=I.89."
+        }
+      ]
+    },
+    {
       "id": "transport-i-93-1943",
       "famille": "repression",
       "numero": "Transport I.93 (Livre-Mémorial)",
@@ -3652,6 +3811,59 @@
       ]
     },
     {
+      "id": "transport-i-146-1943-10-21",
+      "famille": "repression",
+      "numero": "Transport I.146 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-10-21",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 22,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-10-21",
+          "note": "départ"
+        },
+        {
+          "lieu": "Aix-la-Chapelle",
+          "position": [
+            50.7753,
+            6.0839
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Premier des deux départs parisiens regroupés dans la liste I.146. Le sous-tableau du 21 octobre comporte 22 noms.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.146",
+          "url": "https://www.bddm.org/liv/details.php?id=I.146."
+        }
+      ]
+    },
+    {
       "id": "convoi-61-1943",
       "famille": "juifs",
       "numero": "Convoi n° 61",
@@ -3735,6 +3947,59 @@
         {
           "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.145",
           "url": "https://www.bddm.org/liv/details.php?id=I.145."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-146-1943-10-28",
+      "famille": "repression",
+      "numero": "Transport I.146 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1943-10-28",
+      "dateArrivee": null,
+      "depart": "Paris",
+      "destinations": [
+        "ravensbruck"
+      ],
+      "deportes": 21,
+      "survivants": null,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Paris",
+          "position": [
+            48.8566,
+            2.3522
+          ],
+          "date": "1943-10-28",
+          "note": "départ"
+        },
+        {
+          "lieu": "Aix-la-Chapelle",
+          "position": [
+            50.7753,
+            6.0839
+          ],
+          "date": null,
+          "note": "passage cité par le Livre-Mémorial"
+        },
+        {
+          "lieu": "Ravensbrück",
+          "position": [
+            53.19,
+            13.169
+          ],
+          "date": null,
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Second des deux départs parisiens regroupés dans la liste I.146. Le sous-tableau du 28 octobre comporte 21 noms.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.146",
+          "url": "https://www.bddm.org/liv/details.php?id=I.146."
         }
       ]
     },
@@ -6975,6 +7240,50 @@
       ]
     },
     {
+      "id": "transport-i-268-1944-07-20",
+      "famille": "repression",
+      "numero": "Transport I.268 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-07-20",
+      "dateArrivee": "1944-08-19",
+      "depart": "Brest (prison de Pontaniou)",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 98,
+      "survivants": 52,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Brest (prison de Pontaniou)",
+          "position": [
+            48.386,
+            -4.498
+          ],
+          "date": "1944-07-20",
+          "note": "départ"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": "1944-08-19",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Départ de Brest le 20 juillet. D’autres détenus sont embarqués à La Roche-sur-Yon, La Rochelle, Poitiers et Dijon. Le Livre-Mémorial recense 98 personnes pour ce transport, dont 52 retours.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.268",
+          "url": "https://www.bddm.org/liv/details.php?id=I.268."
+        }
+      ]
+    },
+    {
       "id": "liste-80c-1944",
       "famille": "juifs",
       "numero": "Liste 80C",
@@ -7582,6 +7891,182 @@
         {
           "titre": "Klarsfeld et Stroweis — Mémorial de la déportation des Juifs de France, guide des listes",
           "url": "https://www.stevemorse.org/france/guidef.html"
+        }
+      ]
+    },
+    {
+      "id": "transport-i-270-1944-08-19",
+      "famille": "repression",
+      "numero": "Transport I.270 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-19",
+      "dateArrivee": "1944-08-19",
+      "depart": "Nancy",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 264,
+      "survivants": 78,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Nancy",
+          "position": [
+            48.69,
+            6.173
+          ],
+          "date": "1944-08-19",
+          "note": "départ"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": "1944-08-19",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Transport d’évacuation de la prison Charles-III. Le Livre-Mémorial cite un arrêt à Lunéville et l’arrivée à Rothau avant le camp.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.270",
+          "url": "https://www.bddm.org/liv/details.php?id=I.270."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-275-1944-08-20",
+      "famille": "repression",
+      "numero": "Transport I.275 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-20",
+      "dateArrivee": "1944-08-30",
+      "depart": "Clermont-Ferrand",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 381,
+      "survivants": 164,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Clermont-Ferrand",
+          "position": [
+            45.777,
+            3.087
+          ],
+          "date": "1944-08-20",
+          "note": "départ"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": "1944-08-30",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Un transport quitte Clermont-Ferrand le 20 août. À Strasbourg, son groupe est rejoint par des détenus provenant de Nancy et d’Épinal. L’effectif de 381 correspond au regroupement recensé à l’arrivée au KL Natzweiler selon le Livre-Mémorial.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.275",
+          "url": "https://www.bddm.org/liv/details.php?id=I.275."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-272-1944-08-24",
+      "famille": "repression",
+      "numero": "Transport I.272 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-24",
+      "dateArrivee": "1944-08-24",
+      "depart": "Châlons-sur-Marne",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 12,
+      "survivants": 2,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Châlons-sur-Marne",
+          "position": [
+            48.956,
+            4.35
+          ],
+          "date": "1944-08-24",
+          "note": "départ"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": "1944-08-24",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Départ de détenus de la prison de Châlons-sur-Marne vers la gare de Rothau puis le KL Natzweiler.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.272",
+          "url": "https://www.bddm.org/liv/details.php?id=I.272."
+        }
+      ]
+    },
+    {
+      "id": "transport-i-274-1944-08-26",
+      "famille": "repression",
+      "numero": "Transport I.274 (Livre-Mémorial)",
+      "nom": "",
+      "dateDepart": "1944-08-26",
+      "dateArrivee": "1944-08-26",
+      "depart": "Dijon",
+      "destinations": [
+        "natzweiler"
+      ],
+      "deportes": 129,
+      "survivants": 52,
+      "enfants": null,
+      "etapes": [
+        {
+          "lieu": "Dijon",
+          "position": [
+            47.323,
+            5.027
+          ],
+          "date": "1944-08-26",
+          "note": "départ"
+        },
+        {
+          "lieu": "Natzweiler-Struthof",
+          "position": [
+            48.454,
+            7.254
+          ],
+          "date": "1944-08-26",
+          "note": "destination"
+        }
+      ],
+      "trajet": "indicatif",
+      "recit": "Les prisonniers de Chalon-sur-Saône, amenés en camion à Dijon, rejoignent ceux de la prison de Dijon. Le départ ferroviaire est placé à Dijon.",
+      "liens": [],
+      "sources": [
+        {
+          "titre": "Fondation pour la mémoire de la déportation — Livre-Mémorial, I.274",
+          "url": "https://www.bddm.org/liv/details.php?id=I.274."
         }
       ]
     },
