@@ -469,6 +469,7 @@ function ficheCamp(c){
 }
 function construire(){
   carte = L.map('carte',{minZoom:3,maxZoom:10,zoomSnap:.25,scrollWheelZoom:false,maxBounds:[[34,-15],[66,45]]});
+  carte.attributionControl.setPrefix(false);
   const vueFrance=()=>carte.fitBounds([[42.2,-4.9],[51.1,8.3]],{padding:[20,24],maxZoom:6});
   const vueEurope=()=>carte.fitBounds(L.latLngBounds([[43.2,-1.7],...donnees.camps.map(c=>c.position)]),{padding:[32,40],maxZoom:5});
   document.getElementById('vue-france').addEventListener('click',vueFrance);
