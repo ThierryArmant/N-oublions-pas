@@ -457,6 +457,11 @@ html:not(.vue-justes) #justes{display:none}
 .justes-zoom-dialog figure{margin:0;padding:12px;text-align:center}
 .justes-zoom-dialog figure img{display:block;width:100%;height:min(62dvh,660px);object-fit:contain}
 .justes-zoom-dialog figcaption{margin-top:8px}
+.portrait-zoom-cadre{max-height:min(65dvh,670px);overflow:auto;background:#ede9e0;overscroll-behavior:contain}
+.portrait-zoom-outils{display:flex;align-items:center;justify-content:center;gap:.65rem;margin-bottom:.6rem}
+.portrait-zoom-outils button{min-width:2.6rem;min-height:2.6rem;font-size:1.15rem;cursor:pointer}
+.portrait-zoom-outils button:disabled{opacity:.5;cursor:default}
+
 .justes-carte-bloc{margin:18px 0 10px;border:1px solid #bdb9a9;border-radius:10px;background:#f7f1e4;overflow:hidden}
 .justes-carte-bloc>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 16px;cursor:pointer;font:700 clamp(18px,2.2vw,23px)/1.25 Georgia,serif;color:#3a2f22;background:linear-gradient(120deg,#efe4cb,#e4dcc6)}
 .justes-carte-bloc>summary small{font:400 .85rem system-ui;color:#5d5444}
@@ -1735,10 +1740,36 @@ function rendrePhotoAgrandissable(image,legende){
   fermer.autofocus=true;
   barre.append(el('span','Photographie'),fermer);
   const figure=el('figure','');
+  const cadre=el('div','');
+  cadre.className='portrait-zoom-cadre';
+  cadre.tabIndex=0;
+  cadre.setAttribute('aria-label','Photographie agrandie, zone défilable');
   const grandePhoto=el('img','');
   grandePhoto.src=image.currentSrc || image.src;
   grandePhoto.alt=legende;
-  figure.append(grandePhoto,el('figcaption',legende));
+  cadre.append(grandePhoto);
+  const moins=el('button','−');
+  const plus=el('button','+');
+  const niveau=el('output','');
+  moins.type=plus.type='button';
+  moins.setAttribute('aria-label','Réduire le zoom');
+  plus.setAttribute('aria-label','Augmenter le zoom');
+  const outils=el('div','');
+  outils.className='portrait-zoom-outils';
+  outils.append(moins,niveau,plus);
+  let facteur=1;
+  function reglerZoom(valeur){
+   facteur=Math.min(3,Math.max(1,valeur));
+   grandePhoto.style.width=(100*facteur)+'%';
+   grandePhoto.style.height=facteur===1?'':'auto';
+   niveau.textContent=Math.round(100*facteur)+' %';
+   moins.disabled=facteur===1;
+   plus.disabled=facteur===3;
+  }
+  moins.onclick=()=>reglerZoom(facteur-0.5);
+  plus.onclick=()=>reglerZoom(facteur+0.5);
+  reglerZoom(1);
+  figure.append(outils,cadre,el('figcaption',legende));
   zoom.append(barre,figure);
   fermer.onclick=()=>zoom.close();
   zoom.addEventListener('click',e=>{if(e.target===zoom)zoom.close()});
@@ -1775,17 +1806,12 @@ function installerLecturePortrait(carte,front,contenu,initialiser){
  const portrait=scene?.querySelector('.portrait-photo');
  if(portrait){
   const miniature=portrait.cloneNode(false);
-  miniature.className='portrait-dossier';
   miniature.loading='lazy';
-  miniature.addEventListener('error',()=>miniature.remove(),{once:true});
-  if(carte.classList.contains('justes-carte')){
-   miniature.className='';
-   const zoom=rendrePhotoAgrandissable(miniature,miniature.alt || titre.textContent);
-   zoom.classList.add('justes-zoom-portrait');
-   contenu.prepend(zoom);
-  } else {
-   contenu.prepend(miniature);
-  }
+  miniature.className='';
+  const zoom=rendrePhotoAgrandissable(miniature,miniature.alt || titre.textContent);
+  zoom.classList.add('justes-zoom-portrait');
+  miniature.addEventListener('error',()=>zoom.remove(),{once:true});
+  contenu.prepend(zoom);
  }
  const source=decorsPortraits[scene?.dataset.decor];
  if(source){
