@@ -5,44 +5,30 @@ const suivre = document.querySelector('#suivant');
 const lecture = document.querySelector('#lecture');
 const progression = document.querySelector('#progression');
 const mouvementReduit = matchMedia('(prefers-reduced-motion: reduce)');
-const pistes = [
-  [['01-toulouse', 'memo']],
-  [['02-evasion', 'memo']],
-  [['03-juliette', 'juliette'], ['03-meyer', 'meyer'], ['03-memo', 'memo']],
-  [['04-juliette', 'juliette'], ['04-relais', 'memo']],
-  [['05-retrouvailles', 'memo']]
-];
-const noms = {memo: 'Mémo', juliette: 'Juliette Combe · témoignage lu', meyer: 'Meyer Kokine · lettre lue'};
+const commentaireUrl = 'assets/kokine/03-memo.mp3';
 const voixEnCours = document.querySelector('#voix-en-cours');
 const optionVoix = document.querySelector('#voix-memo');
 const audio = new Audio();
-const lecteurs = document.querySelectorAll('.lectures audio');
+const documents = document.querySelectorAll('.lectures');
 let index = 0;
-let piste = 0;
+let commentaireEntame = false;
 let lectureActive = false;
 let minuterie;
 let session = 0;
 let termine = false;
-
-function marquerVoix(voix) {
-  voixEnCours.textContent = noms[voix] || '';
-  for (const carton of document.querySelectorAll('[data-voix]')) {
-    carton.toggleAttribute('data-en-lecture', !carton.closest('article').hidden && carton.dataset.voix === voix);
-  }
-}
 
 function arreter(reinitialiser = false) {
   session++;
   lectureActive = false;
   clearTimeout(minuterie);
   audio.pause();
-  marquerVoix();
+  voixEnCours.textContent = '';
   if (reinitialiser) {
-    piste = 0;
+    commentaireEntame = false;
     audio.removeAttribute('src');
     audio.load();
   }
-  lecture.textContent = termine ? 'Rejouer le récit' : index || audio.currentTime ? 'Reprendre le récit' : 'Lancer le récit';
+  lecture.textContent = termine ? 'Rejouer le parcours' : index || audio.currentTime ? 'Reprendre le défilement' : 'Lancer le défilement';
 }
 
 function afficher(position, animer = true) {
@@ -83,47 +69,40 @@ function avancer() {
 }
 
 function programmer() {
-  for (const lecteur of lecteurs) lecteur.pause();
   lectureActive = true;
   lecture.textContent = 'Mettre en pause';
   const tour = ++session;
-  const [fichier, voix] = pistes[index][piste];
+  const scene = etapes[index];
+  const commentaire = scene.id === 'ferme' && optionVoix.checked;
 
-  function sansAudio() {
+  function continuer() {
     if (tour !== session) return;
-    if (optionVoix.checked) {
-      arreter();
-      voixEnCours.textContent = 'Audio indisponible. Relance le récit ou utilise le bouton Suivant.';
-      return;
-    }
-    const mots = etapes[index].innerText.trim().split(/\s+/).length;
-    minuterie = setTimeout(avancer, Math.max(14000, mots * 350));
+    avancer();
   }
 
-  if (!optionVoix.checked) {
-    sansAudio();
+  function expliquer() {
+    if (tour !== session) return;
+    commentaireEntame = true;
+    voixEnCours.textContent = 'Mémo · Ce que le croisement des témoignages nous apprend';
+    const source = new URL(commentaireUrl, location.href).href;
+    if (audio.src !== source) audio.src = source;
+    audio.onended = continuer;
+    audio.onerror = continuer;
+    audio.play().catch(continuer);
+  }
+
+  if (commentaire && commentaireEntame) {
+    expliquer();
     return;
   }
-
-  const source = new URL('assets/kokine/' + fichier + '.mp3', location.href).href;
-  if (audio.src !== source) audio.src = source;
-  marquerVoix(voix);
-  audio.onended = () => {
-    if (tour !== session) return;
-    if (piste + 1 === pistes[index].length) avancer();
-    else {
-      piste++;
-      programmer();
-    }
-  };
-  audio.onerror = sansAudio;
-  audio.play().catch(sansAudio);
+  voixEnCours.textContent = 'Temps de lecture';
+  const mots = scene.innerText.trim().split(/\s+/).length;
+  minuterie = setTimeout(commentaire ? expliquer : continuer, Math.max(16000, mots * 420));
 }
 
 function choisir(position) {
   termine = false;
   arreter(true);
-  for (const lecteur of lecteurs) lecteur.pause();
   afficher(position);
   actualiserAncre();
   arreter();
@@ -159,10 +138,9 @@ optionVoix.addEventListener('change', () => {
   arreter();
   programmer();
 });
-for (const lecteur of lecteurs) {
-  lecteur.addEventListener('play', () => {
-    arreter();
-    for (const autre of lecteurs) if (autre !== lecteur) autre.pause();
+for (const documentSource of documents) {
+  documentSource.addEventListener('toggle', () => {
+    if (documentSource.open && lectureActive) arreter();
   });
 }
 window.addEventListener('hashchange', lireAncre);
