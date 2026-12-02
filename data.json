@@ -30450,6 +30450,12 @@
       "nom": "BOGUS",
       "prenom": "Adam",
       "matricule": "94032",
+      "photo_url": "assets/adam-bogus/portrait.jpg",
+      "photo_alt": "Portrait de face d’Adam Bogus, extrait de son carnet délivré à Rieucros le 14 mars 1939",
+      "photo_source": {
+        "label": "Archives départementales de l’Ariège — carnet d’Adam Bogus, p. 1, publié par le Camp du Vernet",
+        "url": "https://campduvernet.fr/1943"
+      },
       "naissance": "07/12/1896",
       "lieu": "Truskolasy (PL)",
       "parcours": "?",
@@ -30461,6 +30467,10 @@
         {
           "label": "Arolsen Archives — documents de déportation (registres, cartes de détenu)",
           "url": "https://collections.arolsen-archives.org/fr/search?s=BOGUS%20Adam"
+        },
+        {
+          "label": "Voir la page du carnet d’Adam Bogus, délivré à Rieucros le 14 mars 1939 (AD09)",
+          "url": "https://assets.zyrosite.com/m5KwPapBMVh6yvlq/graphiquecollei-5-AGB6KBbE80S0Bly4.jpg"
         }
       ],
       "pays_naissance": {
