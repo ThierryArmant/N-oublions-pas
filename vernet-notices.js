@@ -9,10 +9,20 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 05/09/1942 · Provenance : CAMP DE SAINT SULPICE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3766."
   ],
+  "ALBERICH GINER|Pascual|—": [
+    "03dd7645-7cb4-4350-af31-03d6b6d4b1bf",
+    false,
+    "Prénom inscrit au Vernet : PASCAL. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 03/06/1944 · Provenance : PRISON DE FOIX · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W336 7046."
+  ],
   "ALCAIDE BOROMEO|Manuel|94026": [
     "fe16873a-e6a6-4a89-b785-c5374021ba8e",
     false,
     "Entrée au Vernet : 09/02/1944 · Provenance : GISSAC · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3764."
+  ],
+  "ALDINUCCI|Rafaël|94190": [
+    "8940d5ab-189e-4751-9931-3fb17badebfe",
+    false,
+    "Prénom inscrit au Vernet : RAPHAEL. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 29/03/1940 · Provenance : CAMP DE ROLAND GARROS. Entrée au Vernet : arrivé le 09.06.1941 · Provenance : CAMP DU RÉCÉBÉDOU · Sortie du Vernet : 18/07/1943 · Motif indiqué : Saint Jean de Maurienne. Entrée au Vernet : 27/11/1943 · Provenance : Saint Jean de Maurienne · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3763."
   ],
   "ALIET RUIZ|Jaime|—": [
     "9af5ac81-5c71-493b-917d-58061bee8012",
@@ -29,10 +39,25 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 19/05/1941 · Provenance : HAUTES ALPES · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W282 4253. Documents signalés : visa."
   ],
+  "ALONSO LANCHA|Jacinto|94027": [
+    "1def373e-8251-4dcb-9c9c-51941330aabf",
+    false,
+    "Prénom inscrit au Vernet : JACINTHE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 24/11/1942 · Provenance : MONTAUBAN · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3761."
+  ],
+  "ALVAREZ REQUEJO|Lulo|94192": [
+    "1c76c6ac-66e3-470b-9dfd-ae7dec41b315",
+    false,
+    "Prénom inscrit au Vernet : LUIS. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 17/04/1942 · Provenance : CAMP DU RÉCÉBÉDOU · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3760."
+  ],
   "ANADON CAJAL|Félix|94028": [
     "f5a01bef-efe5-47b5-b2d7-5fbab6d59aaa",
     false,
     "Entrée au Vernet : 11/09/1943 · Provenance : LES CLAVAUX · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3758."
+  ],
+  "ANDRES SANTOS|Alfredo|—": [
+    "5d8f0f50-4bb2-4a19-8270-033e3dfd02d4",
+    false,
+    "Prénom inscrit au Vernet : ALFRED. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 17/03/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3757."
   ],
   "ANTONANA LOPEZ|Simon|94124": [
     "db4beacb-e6c2-419a-9006-3347cd95ce6b",
@@ -43,6 +68,16 @@ const noticesVernet = {
     "7515442c-61ef-41cf-9d09-dd278d26bad5",
     false,
     "Le catalogue l’inscrit sous le prénom Aurélien, avec la même date de naissance, le 20 octobre 1901. Entrée au Vernet : 14/06/1944 · Provenance : PRISON SAINT MICHEL TOULOUSE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W405."
+  ],
+  "ARIAS ALVAREZ|Rodolfo|—": [
+    "f5a837ab-11ea-4493-958b-e785c2a878dd",
+    false,
+    "Prénom inscrit au Vernet : RODOLPHE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 07/06/1943 · Provenance : EYSSES · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3756."
+  ],
+  "ARLOTTO|Giovanni|94332": [
+    "53e7d1f9-1874-406f-9ad8-ace2f1d264d0",
+    false,
+    "Prénom inscrit au Vernet : JEAN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 01/04/1944 · Provenance : ROQUES SUR GARONNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3755."
   ],
   "ARTIME FERNANDEZ|José|94195": [
     "d0669215-4ff5-4880-b538-00928fd2f544",
@@ -58,6 +93,11 @@ const noticesVernet = {
     "c66c6148-f52a-4cc7-9567-d9b13463631c",
     false,
     "Entrée au Vernet : 08/10/1943 · Provenance : AURILLAC · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3753."
+  ],
+  "BAIOCCHI|Ernest|94196": [
+    "53fa922d-b79c-4a0e-9ea8-5517b9b1d15a",
+    false,
+    "Prénom inscrit au Vernet : ERNESTO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 15/09/1943 · Provenance : SAINT ÉTIENNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3751. Documents signalés : bulletin d’identité."
   ],
   "BALABAN|Lazare|94031": [
     "f076a3b1-7795-471a-b9e1-6e0548d20d22",
@@ -83,6 +123,11 @@ const noticesVernet = {
     "99bd05a8-8aa0-4105-b0b3-6ea5eaefb4c3",
     false,
     "Entrée au Vernet : 29/04/1941 · Provenance : MONT-LOUIS (66) / SAINT JEAN DE MAURIENNE · Sortie du Vernet : 18/07/1943 · Motif indiqué : REMIS AUX AUTORITÉS ITALIENNES. Entrée au Vernet : 27/11/1943 · Motif indiqué : 30/06/1944. Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W406. Documents signalés : bulletin d’identité."
+  ],
+  "BENITO CEBRERO|Juan|94130": [
+    "e7040bd9-a09d-4054-80ba-624266f9b815",
+    false,
+    "Prénom inscrit au Vernet : JOAN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W407."
   ],
   "BERGE|Etienne|—": [
     "98ab4a66-325b-400c-92d0-d4bd572d913f",
@@ -139,10 +184,20 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 17/07/1942 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3701."
   ],
+  "CARCELLER GARCIA|José|94205": [
+    "3483a560-320f-4463-8c88-91b026ea2568",
+    false,
+    "Prénom inscrit au Vernet : JOSEPH. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 20/10/1943 · Provenance : ALÈS · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3731."
+  ],
   "CARLI|Anchise|94206": [
     "5aa9e1a1-98ad-4279-970e-f8c5f51e59fa",
     false,
     "Entrée au Vernet : 21/01/1943 · Provenance : SAINT JEAN DE MAURIENNE · Sortie du Vernet : 18/07/1943 · Motif indiqué : REMIS AUX AUTORITÉS ITALIENNES. Entrée au Vernet : 27/11/1943 · Motif indiqué : 30/06/1944. Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W398 ; Archives départementales 09 cote : 5W271 3730 ; LISTE ARCHIVES 09 et registre 5w133. Documents signalés : bulletin d’identité."
+  ],
+  "CARRARA|Jean|94033": [
+    "338e01bb-aad0-4e94-b56c-bb91b9c42933",
+    false,
+    "Prénom inscrit au Vernet : JEAN BAPTISTE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 13/02/1942 · Provenance : EYSSES · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3728. La notice des Résistants d’Eysses précise son numéro d’écrou, 204, et son transfert au Vernet à la levée d’écrou le 12 février 1942. Elle indique sa libération à Dachau le 29 avril 1945 et son rapatriement le 29 mai."
   ],
   "CERVERA SOTO|Antonio|—": [
     "a317d1e9-2ef8-4d2e-8a92-138e1a342ed1",
@@ -168,6 +223,11 @@ const noticesVernet = {
     "78f23a64-99d3-44b7-a878-15cc65d1bf43",
     false,
     "Entrée au Vernet : 23/06/1944 · Provenance : PERPIGNAN · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W410."
+  ],
+  "CRISTOBAL LOPEZ|Fermin|94139": [
+    "f1951104-a152-4b26-8cba-a71302b98d48",
+    false,
+    "Prénom inscrit au Vernet : FIRMIN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W411."
   ],
   "CRUSAT CENTELLES|Victor|94212": [
     "95423a9d-2f66-4fe0-bbe8-71381260bb26",
@@ -224,6 +284,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 10/09/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3708."
   ],
+  "DIEZ ALARIO|Donaciano|94143": [
+    "268a054f-7893-4612-a258-b54a03214fff",
+    false,
+    "Prénom inscrit au Vernet : DONATIO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W412."
+  ],
   "DIMITRIADES|Evangelos|94214": [
     "49177772-03cc-4b6c-8c3c-500786fa326c",
     false,
@@ -239,6 +304,16 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 24/03/1944 · Provenance : ANNECY · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3704."
   ],
+  "DUCH ROQUER|Joaquin|—": [
+    "7e056833-b4ee-4dd6-8e06-ee604269e75f",
+    false,
+    "Prénom inscrit au Vernet : JOACHIM. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 09/11/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3703."
+  ],
+  "DURRO AURI|Francisco|94103": [
+    "3f61b726-7cb0-4afd-8ff2-5c31031b0366",
+    false,
+    "Prénom inscrit au Vernet : FRANCOIS. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 20/12/1943 · Provenance : CARCASSONNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W271 3702."
+  ],
   "EDELSTEIN *|Michel|94215": [
     "b97fc7e9-8feb-4bbe-8a2b-2159f05dd25d",
     false,
@@ -249,6 +324,11 @@ const noticesVernet = {
     false,
     "Le catalogue l’inscrit sous le prénom Justine et situe sa naissance à Anzanogo (Anzánigo). Transférée du camp de Noé au Vernet le 10 juin 1944, elle est remise aux autorités allemandes le 30 juin. Le catalogue donne le 26 novembre 1894 comme date de naissance, le relevé du convoi le 26 septembre 1894. Archives départementales de l’Ariège, cote 5 W 413."
   ],
+  "FERNANDEZ MOLINA|Issac|94041": [
+    "1738b953-4470-44f8-a00d-329dd5d3baff",
+    false,
+    "Prénom inscrit au Vernet : ISAAC. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 16/03/1944 · Provenance : JUZET D’IZAUT (31) · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W413 ; Archives départementales 09 cote : 5W270."
+  ],
   "FERRARI|Raoul|94373": [
     "4b796b48-36fa-4dac-a7f7-cc8d3fed1c02",
     false,
@@ -258,6 +338,11 @@ const noticesVernet = {
     "95607a56-4cc5-49d1-a20d-11efcaea3623",
     false,
     "Entrée au Vernet : 27/10/1943 · Provenance : MAUZAC · Sortie du Vernet : 30/06/1944. Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3794."
+  ],
+  "FERRI|Frédéric|94217": [
+    "b5214201-2b70-4cb2-885f-d6830e94fe6b",
+    false,
+    "Prénom inscrit au Vernet : FREDERICO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 06/12/1942 · Sortie du Vernet : 18/07/1943 · Motif indiqué : REMIS AUX AUTORITÉS ITALIENNES. Entrée au Vernet : 27/11/1943 · Provenance : SAINT JEAN DE MAURIENNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W398 ; Archives départementales 09 cote : 5W270 3676 ; LISTE ARCHIVES 09 et registre 5w133. Documents signalés : bulletin d’identité."
   ],
   "FILARDI|Marius|94218": [
     "3e58bef5-2bdb-462e-9f85-69ed9eb0cb05",
@@ -289,6 +374,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 10/07/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3784."
   ],
+  "GARZENA|Joseph|94044": [
+    "ffc62ba0-22fc-4c29-aa79-e4a93f73637c",
+    false,
+    "Prénom inscrit au Vernet : JOSEH. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 24/03/1944 · Provenance : VILLEURBANNE · Sortie du Vernet : 30/06/1944. Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3782."
+  ],
   "GASPICH|Pierre|94045": [
     "0092950f-40a2-45ae-a665-cf4f58116d65",
     false,
@@ -313,6 +403,11 @@ const noticesVernet = {
     "42a0c999-2453-491d-b584-37546ed252ac",
     false,
     "Provenance : LISTE ARCHIVES 09 · Sortie du Vernet : 30/06/1944. Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : AD09."
+  ],
+  "GIROD|Pierre|94105": [
+    "e09d7a3c-0ece-4335-9382-46ab4f4f4886",
+    false,
+    "Prénom inscrit au Vernet : PIETRO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 11/12/1943 · Provenance : MARSEILLE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3777."
   ],
   "GISBERT ANDRES|Salvador|—": [
     "42e06843-d7a4-4022-9051-2a10335ff2ed",
@@ -349,10 +444,20 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 11/11/1943 · Provenance : NICE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3699."
   ],
+  "HERNANDEZ GUZMAN|Christobal|94224": [
+    "22aeed6e-e057-44cc-b45a-9ed9576951b3",
+    false,
+    "Prénom inscrit au Vernet : CRISTOBAL. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 09/11/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3696."
+  ],
   "HYLA|Vincent|—": [
     "ae2d4c68-0947-4417-a4f1-543208b38a14",
     false,
     "Le registre le donne polonais et le situe au Vernet du 24 juillet 1942 au 30 juin 1944. La date d’entrée au camp précise celle de son arrestation, indiquée séparément dans son parcours."
+  ],
+  "ILLIN|Torenty|94151": [
+    "739250ff-741d-4442-ab57-90150631af6f",
+    false,
+    "Prénom inscrit au Vernet : TERENTY. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 05/07/1941 · Provenance : PUY DE DÔME · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3691."
   ],
   "IRIMIA BALAGUER|Vicente|—": [
     "7297fe02-9df6-44c8-b0aa-5c127f09d9f7",
@@ -363,6 +468,16 @@ const noticesVernet = {
     "80e7cf30-6820-424b-86a3-0edc083c05b0",
     false,
     "Entrée au Vernet : 22/09/1941 · Provenance : CAMP DE SEPTFONDS · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3689."
+  ],
+  "JENDRZEJEWSKI|Piotr|—": [
+    "768fe1f2-b57f-4238-be9f-14d7a5a0b4d7",
+    false,
+    "Prénom inscrit au Vernet : PIERRE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 28/03/1941 · Provenance : CAMP D’ARGELÈS · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3686."
+  ],
+  "JIMENA TELLIO|Rafael|—": [
+    "87e67e90-d6d9-47eb-955c-d84bda2bf491",
+    false,
+    "Prénom inscrit au Vernet : RAPHAËL. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 14/06/1944 · Provenance : PRISON SAINT MICHEL TOULOUSE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W417."
   ],
   "JUNY RIPOLL|Martin|94054": [
     "46ee8e3d-c8cc-405a-a408-14e5eb723c1c",
@@ -444,6 +559,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 26/05/1943 · Provenance : ISÈRE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5w269 3642."
   ],
+  "MARCOS ROJO|Louis|94156": [
+    "63a8e371-5294-4fbc-a05a-489df9c25482",
+    false,
+    "Prénom inscrit au Vernet : LUIS. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 26/04/1941 · Provenance : CAMP DU RÉCÉBÉDOU · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W420."
+  ],
   "MARCOUYRE|Adrien|94157": [
     "04ecfc87-5ff4-4ba9-b6b6-a0de2a686ba2",
     false,
@@ -454,10 +574,35 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W420."
   ],
+  "MARIN MASDEMONT|Teodoro|94238": [
+    "fc262686-9630-4f1c-9206-97424d7d75b5",
+    false,
+    "Prénom inscrit au Vernet : THEODORE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 29/01/1944 · Provenance : PERPIGNAN · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5w269 3644."
+  ],
   "MARTINEZ FERNANDEZ|David|—": [
     "ffab9de4-cd2d-486e-b875-611eadbf49df",
     false,
     "Entrée au Vernet : 04/01/1944 · Provenance : GTE SAINT JEAN DE VERGES · Sortie du Vernet : 05/01/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Provenance : LISTE ARCHIVES 09 · Sortie du Vernet : 30/06/1944 · Motif indiqué : ORGANISATION TODT. Sources du catalogue : Archives départementales 09 cote : 17W519."
+  ],
+  "MARTINEZ MARTINEZ|Basilio|94239": [
+    "19017e7f-6898-4e91-b7d5-0a2cb160f497",
+    false,
+    "Prénom inscrit au Vernet : BASILE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 11/08/1943 · Provenance : INDRE ET LOIRE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5w269 3647."
+  ],
+  "MARTINEZ MARTINEZ|Eugènio|94240": [
+    "1d33c51c-552a-4f0e-b171-4910d3ec184a",
+    false,
+    "Prénom inscrit au Vernet : EUGENE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 11/08/1943 · Provenance : INDRE ET LOIRE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5w269 3646."
+  ],
+  "MARTINEZ MARTINEZ|Juan|—": [
+    "dd2593b7-e1b0-4593-bcf5-6125bad23a88",
+    false,
+    "Prénom inscrit au Vernet : JEAN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 14/01/1943 · Provenance : HAUTE SAVOIE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5w269 3648."
+  ],
+  "MARTINEZ SOLER|Francisco|—": [
+    "d65e7a8a-9867-4be8-a232-faa7c8bf7790",
+    false,
+    "Prénom inscrit au Vernet : FRANÇOIS. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 26/05/1943 · Provenance : ISÈRE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5w269 3649."
   ],
   "MARTINEZ TRUEBA|Rogelio|94112": [
     "29cc70ec-e001-4fa9-a28d-fe1a383df708",
@@ -484,6 +629,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 19/08/1943 · Provenance : registre d’entrée du camp (5W133). Entrée au Vernet : 22/06/1944 · Provenance : CAMP DE SAINT SULPICE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W422."
   ],
+  "MIRON MORENO|Séveriano|—": [
+    "e9af0c4d-09a7-4b47-b03c-39a02b815dee",
+    false,
+    "Prénom inscrit au Vernet : SEBERIANO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 27/08/1942 · Provenance : CAUSSADE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3658."
+  ],
   "MONTERDE BADIOLA|Pedro|94163": [
     "10c5cfee-4a58-43f8-aadd-d342b5924f0a",
     false,
@@ -504,6 +654,16 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 14/04/1944 · Provenance : MAUZAC · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3662."
   ],
+  "MOSSOLIN|Jean|94247": [
+    "d0aee3ac-15a9-4bd6-8879-f17e1623205a",
+    false,
+    "Prénom inscrit au Vernet : GIOVANNI. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 15/06/1943 · Provenance : LAVELANET DE COMMINGES · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3664."
+  ],
+  "MROZ|Jan|94068": [
+    "247aa87e-4c13-4da7-8b88-b7358b423f1b",
+    false,
+    "Prénom inscrit au Vernet : JEAN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 29/01/1943 · Provenance : AGEN · Sortie du Vernet : 27/01/1944 · Motif indiqué : GTE FLEURANCE (32). Entrée au Vernet : 29/02/1944 · Provenance : GTE FLEURANCE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3665."
+  ],
   "MUNOZ MARTOS|Miguel|94248": [
     "e7777ad8-3186-4611-b9f1-1df1c71649ed",
     false,
@@ -523,6 +683,16 @@ const noticesVernet = {
     "391aa27c-eda6-452c-b481-b75e297e3bc0",
     false,
     "Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W423."
+  ],
+  "NERCESSIAN|Kourkev|—": [
+    "eccc8add-ebbd-4814-8d7a-ff8826ae5bdf",
+    false,
+    "Prénom inscrit au Vernet : KOURKEU. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 08/04/1944 · Provenance : LYON · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3670."
+  ],
+  "NEVES|Joseph|94250": [
+    "8f686072-b3a7-4f8c-acc0-819e829cbfdf",
+    false,
+    "Prénom inscrit au Vernet : JOSE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 31/05/1940 · Provenance : SEINE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W270 3671."
   ],
   "NICOLAS MIRURI|Jésus|94167": [
     "83f0f76b-6abc-4b9b-9b69-caae15afa9c4",
@@ -554,6 +724,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 15/04/1944 · Provenance : LYON · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W293 4848."
   ],
+  "ORTEGA SANCHEZ|Augusto|94170": [
+    "0c13f9d2-fd48-4bdc-b2a7-6b5073bb7c6e",
+    false,
+    "Prénom inscrit au Vernet : AUGUSTE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W424."
+  ],
   "ORTIZ AUSTRICH|José|94171": [
     "4e1adbf5-0d21-498f-8bb0-ba7e3314a5f4",
     false,
@@ -579,6 +754,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 17/03/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4855."
   ],
+  "PATALACCI|Amilcaro|94260": [
+    "1e2e55a3-56d0-48a5-93be-7166a109b7e5",
+    false,
+    "Prénom inscrit au Vernet : AMILCAR. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 26/11/1939 · Provenance : NICE · Sortie du Vernet : 18/07/1943 · Motif indiqué : REMIS AUX AUTORITÉS ITALIENNES. Entrée au Vernet : 27/11/1943 · Provenance : SAINT JEAN DE MAURIENNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W398 ; Archives départementales 09 cote : 5W294 4856. Documents signalés : bulletin d’identité."
+  ],
   "PEDRINI|Adelmo|94261": [
     "42a1bd5d-eb9f-4ad2-93dc-fd8589b406e9",
     true,
@@ -589,10 +769,20 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 05/10/1942 · Provenance : CATUS · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4861."
   ],
+  "PEREZ ORDUNA|Eustasio|94264": [
+    "839957be-2ad9-44f8-bdb5-7877a73c313e",
+    false,
+    "Prénom inscrit au Vernet : EUSTACIO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/09/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4862."
+  ],
   "PETRUSCHKIN|Peter|94064": [
     "1c73a31c-ac9f-493d-86db-83d96f413595",
     false,
     "Entrée au Vernet : 05/06/1940 · Provenance : CAMP DE GURS · Sortie du Vernet : 04/10/1940 · Motif indiqué : BREBANT MARSEILLE. Entrée au Vernet : 07/07/1941 · Provenance : CAMP DES MILLES · Sortie du Vernet : 30/06/1944 · Motif indiqué : DISSOLUTION DU CAMP / REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W338 ; Archives départementales 09 cote : 5W294 4864. Documents signalés : bulletin d’identité."
+  ],
+  "PIERRACINI|Ugolino|94266": [
+    "68d9f182-3728-4685-82c7-e69297a583a2",
+    false,
+    "Prénom inscrit au Vernet : UGOLINI. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 09/06/1942 · Provenance : LUNEL · Sortie du Vernet : 18/07/1943 · Motif indiqué : REMIS AUX AUTORITÉS ITALIENNES. Entrée au Vernet : 27/11/1943 · Provenance : SAINT JEAN DE MAURIENNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W425."
   ],
   "PIJUAN BENET|Jean|—": [
     "dbc8a537-ca40-419b-a1f8-3afe7bf37325",
@@ -644,10 +834,30 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 10/07/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4873."
   ],
+  "PUGIN|Maurice|—": [
+    "59f50cb4-b40c-4480-bac4-586486795dc8",
+    false,
+    "Prénom inscrit au Vernet : MAURICE, PAUL. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 27/01/1944 · Provenance : CAMP DE SAINT SULPICE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4874."
+  ],
+  "RAMOS FERNANDEZ|Augustin|94175": [
+    "2b9433cc-bed0-440a-bbea-2afafcada06a",
+    false,
+    "Prénom inscrit au Vernet : AGUSTIN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W425."
+  ],
+  "REDONDO FLORES|Carlos|94269": [
+    "a6817854-9f42-422e-8fbd-6ea9345217df",
+    false,
+    "Prénom inscrit au Vernet : CHARLES. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 29/01/1944 · Provenance : PERPIGNAN · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4878. La base Republicanos Deportados documente également son passage par les camps d’Arles et d’Argelès, puis par la caserne Caffarelli à Toulouse avant sa déportation. Arrivé à Dachau le 28 août 1944 sous le matricule 94269, il y meurt le 9 mars 1945."
+  ],
   "REDONDO VASQUEZ|Antonio|—": [
     "32f14d63-4993-4d0c-9506-a02b98afbe38",
     false,
     "Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W425."
+  ],
+  "REY ORIOL|José|94271": [
+    "a76e3768-aff6-4a13-90ba-f8e2e384a2b8",
+    false,
+    "Prénom inscrit au Vernet : JOSEPH. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 06/02/1943 · Provenance : HAUTE VIENNE · Sortie du Vernet : 11/03/1944 · Motif indiqué : ORGANISATION TODT. Entrée au Vernet : 27/04/1944 · Provenance : LA ROCHELLE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W200 182 ; Archives départementales 09 cote : 5W425."
   ],
   "ROBERT|Albert|—": [
     "256250d7-288a-4a79-b206-175a0e45532c",
@@ -663,6 +873,11 @@ const noticesVernet = {
     "4ea78304-38b0-48b8-9b56-1c9d990be8b3",
     false,
     "Entrée au Vernet : 12/06/1940 · Provenance : DOUBS · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4881. Documents signalés : visa."
+  ],
+  "RODRIGUEZ MARTINEZ|Francisco|94077": [
+    "3eadc50e-6f45-4ec0-9988-7594420302ff",
+    false,
+    "Prénom inscrit au Vernet : FRANCOIS. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 11/12/1942 · Provenance : LYON · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W294 4882."
   ],
   "RODRIGUEZ PEREZ|Nicolas|94272": [
     "10eb857f-480d-4dc2-a345-91fd94e35205",
@@ -774,6 +989,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : FEVRIER 1939. Sortie du Vernet : 20/09/1939 · Motif indiqué : FOIX. Sources du catalogue : AD09 5M162."
   ],
+  "SOLER CORTES|Fermin|—": [
+    "6cb5dfc3-90c5-45c0-b9e5-dd01d4448d85",
+    false,
+    "Prénom inscrit au Vernet : FIRMIN. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/07/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W306 5477."
+  ],
   "SOLER PENELA|Jesus|94284": [
     "95ae6f6f-d477-450b-acd9-d34181b7e05e",
     false,
@@ -798,6 +1018,11 @@ const noticesVernet = {
     "a9d367b4-27f2-409a-a6ed-309d02081a93",
     false,
     "Entrée au Vernet : 25/04/1944 · Provenance : TULLE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W309 5612."
+  ],
+  "SUAREZ CUETO|Louis|94286": [
+    "a569930b-5848-43c7-8450-d7ef19367c05",
+    false,
+    "Prénom inscrit au Vernet : LUIS. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 19/04/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W309 5611."
   ],
   "SUAREZ MATAS|Adrian|94316": [
     "cb475d71-b004-4667-b57e-28a627e06111",
@@ -834,6 +1059,16 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 11/06/1944 · Provenance : LISTE ARCHIVES 09 et registre 5w133 · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : AD09."
   ],
+  "TRINCO|Louis|94088": [
+    "8aa60f1e-83bc-42d7-bec8-02ac4cf384b0",
+    false,
+    "Prénom inscrit au Vernet : LUIGI. La date de naissance concorde avec le relevé du convoi. Provenance : LISTE ARCHIVES 09 · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : AD09."
+  ],
+  "UDAVE MORENO|Ernesto|94322": [
+    "ac9f55e4-4c24-4dea-84d6-a7fb4299f17b",
+    false,
+    "Prénom inscrit au Vernet : ERNEST. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 19/04/1943 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W308 5599."
+  ],
   "UGOLINI|Albert|94323": [
     "2c95c220-3a33-4dbe-bd7c-b33325c47842",
     false,
@@ -843,6 +1078,16 @@ const noticesVernet = {
     "3d2d40cd-3b49-40e9-8930-2d7fbbf6c3cb",
     false,
     "Entrée au Vernet : 02/03/1944 · Provenance : GTE  82. Entrée au Vernet : 08/05/1944 · Provenance : PRISON DE FOIX · Sortie du Vernet : 08/06/1944. Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W337 7095 ; Archives départementales 09 cote : AD09 ; 5W 351 «sortant de la M.A. de Foix le 8/5/1944."
+  ],
+  "VALERO RICO|Felipe|94338": [
+    "f2c5530f-223f-4eb0-a256-690f6cd19eec",
+    false,
+    "Prénom inscrit au Vernet : PHILIPPE. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 10/03/1944 · Provenance : LAVELANET 09 · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W336 7027 ; 5W 351 rapport de gendarmerie."
+  ],
+  "VALERSTEINAS|Joseph|94089": [
+    "d1fda536-7436-4dec-8e8d-af0cf10ecb54",
+    false,
+    "Prénom inscrit au Vernet : JOSELIO. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 22/04/1944 · Provenance : LYON · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W308 5596."
   ],
   "VALLES GARCIA|Antonio|94119": [
     "6d56d93a-8313-499d-bde1-6f2adfd01e17",
@@ -879,6 +1124,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 26/05/1943 · Provenance : ISÈRE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W306 5468."
   ],
+  "VILAR GIL|José|94290": [
+    "dc74fac0-d9fa-4bcf-b5ea-e36dab2704fe",
+    false,
+    "Prénom inscrit au Vernet : JOSEPH. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 27/06/1944 · Provenance : NARBONNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W308 5589."
+  ],
   "VILLA URGELLES|Manuel|—": [
     "055d6f2a-81bf-45c2-8759-8a9f2d6716ed",
     false,
@@ -889,10 +1139,30 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 10/06/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W337 7078."
   ],
+  "VINA MESEGUE|Ramon|—": [
+    "5832b778-f620-4c2c-a2f2-69166f20ea79",
+    false,
+    "Prénom inscrit au Vernet : RAYMOND. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 14/06/1944 · Provenance : PRISON SAINT MICHEL TOULOUSE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W335 6932."
+  ],
+  "VITALIS|Louis|94121": [
+    "f9d18485-6c68-4b15-bd5d-e9ee0e791f93",
+    false,
+    "Prénom inscrit au Vernet : LUIGI. La date de naissance concorde avec le relevé du convoi. Provenance : LISTE ARCHIVES 09 · Sortie du Vernet : 18/07/1943 · Motif indiqué : REMIS AUX AUTORITÉS ITALIENNES. Entrée au Vernet : 27/11/1943 · Provenance : SAINT JEAN DE MAURIENNE · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W398 ; Archives départementales 09 cote : 5W308 5587."
+  ],
   "VOLONTE|Joseph|94094": [
     "451a3ce8-b0d4-4bd2-8170-aa566e293d72",
     false,
     "Entrée au Vernet : 11/03/1944 · Provenance : CAMP DE NOÉ · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W308 5586."
+  ],
+  "WASILEWSKI|Pawel|94095": [
+    "302ad638-9b7b-467f-9e1d-f5ffef2a5057",
+    false,
+    "Prénom inscrit au Vernet : PAVEL. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 03/08/1943 · Provenance : GARD. Entrée au Vernet : 30/01/1942 · Provenance : ALÈS · Sortie du Vernet : 18/08/1942 · Motif indiqué : ALÈS (30). Sortie du Vernet : 30/06/1944 · Motif indiqué : DISSOLUTION DU CAMP / REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W308 ; Archives départementales 09 cote : 5W308 5585."
+  ],
+  "ZAK|Casimir|—": [
+    "c79d2590-2094-4cde-9d04-54aa716607b5",
+    false,
+    "Prénom inscrit au Vernet : KASIMIR. La date de naissance concorde avec le relevé du convoi. Entrée au Vernet : 19/05/1940 · Provenance : CAMP DE GURS · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W308 5581. Documents signalés : bulletin d’identité, visa."
   ],
   "ZANONI|Arthur|94098": [
     "5a8b0cee-efb1-41f7-93d3-1227b8520cf3",
