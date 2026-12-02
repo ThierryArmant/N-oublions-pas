@@ -2064,7 +2064,7 @@ if(vernet){
  lien.target='_blank';
  lien.rel='noopener';
  back.append(lien);
- if(photo)back.append(el('p','Une photographie est signalée dans la notice du Vernet.'));
+ if(photo)back.append(el('p','L’Amicale répertorie une photographie pour cette personne. Sa disponibilité est indiquée dans la notice.'));
 }
 if(p.reference_archives)back.append(el('p',p.reference_archives));if(p.photo_source){const credit=el('a',(p.photo_source.label||'Photographie d’archive — source et crédit')+' ↗');credit.href=p.photo_source.url;credit.target='_blank';credit.rel='noopener';back.append(credit)}if(p.photo_archive){const archive=el('a','Voir la photographie / les documents sur le site des archives ↗');archive.href=p.photo_archive.url;archive.target='_blank';archive.rel='noopener';back.append(archive,el('p',p.photo_archive.label+'. Reproduction sur ce site non autorisée sans vérification des droits.'))}if(p.parcours&&p.parcours!=='—')back.append(el('p','Parcours indiqué dans le document : '+p.parcours));if(p.situation&&p.situation!=='—')back.append(el('p','Situation indiquée : '+p.situation));if(p.date_sortie&&p.date_sortie!=='?'&&!/^DCD(?:\s|$)/i.test(p.situation||''))back.append(el('p','Date indiquée : '+p.date_sortie+(p.lieu_sortie&&p.lieu_sortie!=='?'?' · '+p.lieu_sortie:'')));if(p.observations&&p.observations!=='—')back.append(el('p',p.observations));if(p.sources?.length)back.append(el('h3','Sources'));(p.sources||[]).forEach(x=>{let a=el('a',x.label+' ↗');a.href=x.url;a.target='_blank';a.rel='noopener';back.append(a)});installerLecturePortrait(c,front,back);hresults.append(c)
  });}
