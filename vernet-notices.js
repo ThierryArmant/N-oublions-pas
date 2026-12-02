@@ -244,6 +244,11 @@ const noticesVernet = {
     false,
     "Entrée au Vernet : 05/04/1943 · Provenance : ALBI · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W272 3799."
   ],
+  "FAU|Justina|93884": [
+    "eb2af727-7254-4d3c-9f7e-62524626cbe5",
+    false,
+    "Le catalogue l’inscrit sous le prénom Justine et situe sa naissance à Anzanogo (Anzánigo). Transférée du camp de Noé au Vernet le 10 juin 1944, elle est remise aux autorités allemandes le 30 juin. Le catalogue donne le 26 novembre 1894 comme date de naissance, le relevé du convoi le 26 septembre 1894. Archives départementales de l’Ariège, cote 5 W 413."
+  ],
   "FERRARI|Raoul|94373": [
     "4b796b48-36fa-4dac-a7f7-cc8d3fed1c02",
     false,
@@ -703,6 +708,11 @@ const noticesVernet = {
     "c9e2e853-f3ae-434d-b303-27db3b16e32b",
     false,
     "Entrée au Vernet : 20/10/1943 · Provenance : GARD · Sortie du Vernet : 30/06/1944 · Motif indiqué : REMIS AUX AUTORITÉS ALLEMANDES. Sources du catalogue : Archives départementales 09 cote : 5W306 5491."
+  ],
+  "SANTOS GISBERT|Maria|93891": [
+    "80f8f392-9569-421a-bea8-e2b2092d9220",
+    false,
+    "Née à Madrid, María Santos Gisbert arrive du camp de Noé le 10 juin 1944. Elle est remise aux autorités allemandes le 30 juin. Le catalogue donne le 17 mars 1903 comme date de naissance, le relevé du convoi le 17 septembre 1903. Archives départementales de l’Ariège, cote 5 W 426."
   ],
   "SARROCA LLAQUET|Martin|94081": [
     "0052bea6-4f69-4e47-81eb-2b07617604ad",
