@@ -482,7 +482,7 @@ const noticesVernet = {
   "NITTI|Francesco|—": [
     "25d62ab2-ddd8-4fdc-8ab9-34fc778c2239",
     true,
-    "Venu de Saint-Sulpice, il est inscrit au Vernet le 2 juillet 1943. Le registre indique sa remise aux autorités allemandes le 30 juin 1944. Cote aux Archives départementales de l’Ariège : 5 W 270, dossier 3674."
+    "La notice du Vernet le présente comme journaliste et renvoie à la liste des brigadistes internationaux de SIDBRINT. Venu du camp de Saint-Sulpice, il est inscrit au Vernet le 2 juillet 1943. Le registre indique sa remise aux autorités allemandes le 30 juin 1944. Cote aux Archives départementales de l’Ariège : 5 W 270, dossier 3674."
   ],
   "OLIVA CASTILLO|Victor|94169": [
     "a6a41ba3-e5d4-4e0c-b34f-f942a3ccaaad",
@@ -507,7 +507,7 @@ const noticesVernet = {
   "PEDRINI|Adelmo|94261": [
     "42a1bd5d-eb9f-4ad2-93dc-fd8589b406e9",
     true,
-    "Le registre indique une arrivée de Béziers le 10 janvier 1941 et une remise aux autorités allemandes le 30 juin 1944. Cote : 5 W 294, dossier 4857. La mention de nationalité au registre diverge de la notice biographique qui le dit devenu français en 1939."
+    "Le registre indique une arrivée de Béziers le 10 janvier 1941 et une remise aux autorités allemandes le 30 juin 1944. La notice du Vernet indique Pérouse comme lieu de naissance et le donne italien. La biographie de la Biblioteca Borghi indique une naissance à Minerbio et une naturalisation française en 1939. Elle situe son arrestation par la Gestapo en novembre 1942, après la date d’entrée indiquée au Vernet. Ces écarts restent à éclaircir. Cote aux Archives départementales de l’Ariège : 5 W 294, dossier 4857."
   ],
   "PETRUSCHKIN|Peter|94064": [
     "1c73a31c-ac9f-493d-86db-83d96f413595",
@@ -697,7 +697,7 @@ const noticesVernet = {
   "TESTA|Giovanni|94087": [
     "8a70eb7d-399e-42cb-a4ce-775c8a0de93f",
     true,
-    "Plusieurs inscriptions au Vernet sont recensées. La dernière indique sa remise aux autorités allemandes le 30 juin 1944. Cote : 5 W 308, dossier 5600."
+    "La notice du Vernet signale son affectation au groupement de travailleurs étrangers 721 à Saint-Jean-de-Verges en 1942. Elle indique une remise aux autorités italiennes le 18 juillet 1943, une nouvelle entrée au Vernet le 27 novembre 1943 (5 W 133), puis une sortie vers Muret le 14 janvier 1944. Le registre consigne sa remise aux autorités allemandes le 30 juin 1944. Le lieu de naissance diffère selon les sources : Castelvetro Piacentino pour le Vernet, Castelvetro (Modène) pour le mémorial de Dachau. Cote aux Archives départementales de l’Ariège : 5 W 308, dossier 5600."
   ],
   "TONOLI|Pierre|94320": [
     "86148ab7-6c51-41ff-9695-2449a07e8902",
@@ -777,7 +777,7 @@ const noticesVernet = {
   "ZANONI|Arthur|94098": [
     "5a8b0cee-efb1-41f7-93d3-1227b8520cf3",
     true,
-    "Transféré du camp de Noé le 17 mars 1943, il est remis aux autorités allemandes le 30 juin 1944. Cote : 5 W 308, dossier 5580."
+    "La notice du Vernet documente son transfert depuis le camp de Noé le 17 mars 1943 et sa remise aux autorités allemandes le 30 juin 1944. Elle renvoie à la liste des brigadistes internationaux de SIDBRINT. Le lieu de naissance reste à vérifier : la notice du Vernet indique « Morone », tandis que notre fiche indique Vérone. Cote aux Archives départementales de l’Ariège : 5 W 308, dossier 5580."
   ],
   "ZUAZO DEL PUERTO|Ramon|—": [
     "1407026c-1233-46d6-ad73-df75a3d69245",
