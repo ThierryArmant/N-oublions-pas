@@ -1915,10 +1915,25 @@ const recitsEvasion = {
  'NARDONNE|Damien': ['L’Homme-d’Armes, près de Montélimar (Drôme), le 20 août 1944.', 'Il s’évade par le plancher du wagon, démonté avec l’aide de Damien Macone et d’autres détenus.'],
  'LEVY|Raymond': ['Lecourt, près de Montigny-le-Roi (Haute-Marne), dans la nuit du 24 au 25 août 1944. L’Amicale retient le 25 août.', 'Selon le récit transmis par son fils, Raymond saute avant Claude. Inquiet de ne pas l’entendre, il revient le chercher le long de la voie et le retrouve dans un buisson d’épines.'],
  'LEVY|Claude': ['Lecourt, près de Montigny-le-Roi (Haute-Marne), dans la nuit du 24 au 25 août 1944. L’Amicale retient le 25 août.', 'Il saute après son frère Raymond, qui le retrouve ensuite dans un buisson d’épines, d’après le témoignage familial.'],
- 'NITTI|Francesco': ['Lecourt (Haute-Marne), dans la nuit du 24 au 25 août 1944. L’Amicale retient le 25 août.'],
+ 'NITTI|Francesco': ['Lecourt (Haute-Marne), dans la nuit du 24 au 25 août 1944. L’Amicale retient le 25 août.', 'Dans son récit publié par l’Amicale sur la page de Merrey, Nitti raconte que deux camarades le soutiennent pour descendre par l’ouverture du plancher. Il se retrouve allongé entre les rails et attend que le dernier wagon soit passé.'],
+ 'GEZZI|Walter': ['Gare de Montauban (Tarn-et-Garonne), le 10 août 1944.', 'Walter Gezzi raconte avoir sauté, roulé sur la double voie et trouvé refuge dans un fossé. Il nomme Jacques Zavan et Jean Barel parmi ceux qui ont emprunté le même passage.'],
+ 'ZAVAN|Jacques': ['Montauban (Tarn-et-Garonne), le 10 août 1944.', 'D’après Walter Gezzi, Jacques Zavan suit son exemple en sautant du train.'],
+ 'BAREL|Jean': ['Gare de Montauban (Tarn-et-Garonne), le 10 août 1944.', 'Walter Gezzi rapporte que Jean Barel saute à son tour, tandis que son père et ses frères restent dans le wagon.'],
+ 'QUESNEL|Robert': ['L’Homme-d’Armes, près de Montélimar (Drôme), le 20 août 1944.', 'Dans son témoignage, Damien Macone rapporte que Robert Quesnel demande d’attendre le passage des aiguillages avant de sortir par l’ouverture dans le plancher.'],
  'KOKINE|Meyer': ['Sorgues (Vaucluse), le 18 août 1944 selon l’Amicale.', 'Il franchit le cordon des gardes. Il raconte avoir trouvé refuge chez Juliette Combe.'],
  'CAUBET|Madeleine': ['Le 18 août 1944. L’Amicale situe son évasion à Châteauneuf-du-Pape. Le tableau des femmes indique Sorgues.'],
  'BRAFMANN|Marc': ['En Haute-Marne, dans la nuit du 24 au 25 août 1944.', 'Il raconte avoir sauté du wagon avant d’être repris par les gardes. Il est ensuite déporté à Dachau.']
+};
+const pagesEvasions = {
+ 'NITTI|Francesco': 'ville_merrey.htm',
+ 'LEVY|Claude': 'ville_merrey.htm',
+ 'LEVY|Raymond': 'ville_merrey.htm',
+ 'GEZZI|Walter': 'historique.htm',
+ 'ZAVAN|Jacques': 'historique.htm',
+ 'BAREL|Jean': 'historique.htm',
+ 'QUESNEL|Robert': 'ville_strambert.htm',
+ 'MACONE|Damien': 'ville_strambert.htm',
+ 'KOKINE|Meyer': 'ville_sorgues.htm'
 };
 function releveEvasion(p, femmes=false){
  if(!femmes)return p;
@@ -1941,6 +1956,11 @@ function afficherEvasion(back,p,femmes=false){
   if(lieuDate)back.append(el('p',lieuDate));
   if(tentative&&r?.observations)back.append(el('p',r.observations));
   else back.append(el('p','Le relevé signale une évasion pendant le transport. Les circonstances précises restent à documenter.'));
+ }
+ if(pagesEvasions[cle]){
+  const etape=el('a','Page de l’étape et témoignages de l’Amicale ↗');
+  etape.href=new URL(pagesEvasions[cle],sourceEvasions).href;
+  etape.target='_blank';etape.rel='noopener';back.append(etape);
  }
  if(cle!=='BRAFMANN|Marc'){
   const lien=el('a','Liste des évasions de l’Amicale ↗');
