@@ -21,7 +21,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 LOGGER = logging.getLogger(__name__)
 
 HERE = Path(__file__).resolve().parent
-SITE = "https://thierryarmant.github.io/N-oublions-pas/"
+SITE = "https://cdsg-jean-giono-orange.github.io/N-oublions-pas/"
 API = "https://albert.api.etalab.gouv.fr/v1/chat/completions"
 STOP = set("un une le la les des du de d et en a au aux est etait sont qui quel quelle quels quelles dans pour que qu je cherche trouve juste justes parmi nations y il til t moi parle sur peux tu me fiche savoir concernant les".split())
 
@@ -467,9 +467,50 @@ def enrichir_sources(question, results):
 
 
 @lru_cache(maxsize=1)
+def catalogue_justes():
+    return json.loads((HERE / "justes-france.json").read_text(encoding="utf-8"))["personnes"]
+
+
+@lru_cache(maxsize=1)
+def index_geographique_justes():
+    zones = {}
+    for slug, nom, prenom, _, dossier, commune, departement, _, _, _, annee, *_ in catalogue_justes():
+        if not annee:
+            continue
+        fiche = dict(
+            label=f"{prenom} {nom}".strip(), place=", ".join(filter(None, (commune, departement))),
+            rubrique="Justes parmi les Nations", reconnu=True, surname=nom, terms="",
+            facts=f"Reconnaissance par Yad Vashem en {annee}.", source=dossier_url(dossier),
+        )
+        fiche["link"] = SITE + "?" + urlencode({
+            "vue": "justes", "sauvetage": fiche["label"], "ouvrir": 1,
+        }) + "#justes"
+        for lieu, filtre in ((departement, "departement"), (commune, "sauvetage")):
+            if lieu:
+                zones.setdefault(frozenset(tokens(lieu)), (lieu, filtre, {}))[2][slug] = fiche
+        if departement == "Vaucluse":
+            zones[frozenset({"84"})] = zones[frozenset(tokens(departement))]
+    return zones
+
+
+def justes_par_lieu(question):
+    if not re.search(r"\bjustes?\b", question, re.IGNORECASE):
+        return None
+    lieu = frozenset(tokens(question) - RECHERCHE_STOP - {
+        "fiches", "departement", "departements", "commune", "ville", "avec", "connait",
+        "connais", "connaissez", "connus", "reconnus", "reconnues", "recensees",
+    })
+    resultat = index_geographique_justes().get(lieu)
+    if resultat:
+        nom, filtre, fiches = resultat
+        return nom, filtre, sorted(fiches.values(), key=lambda fiche: fiche["surname"].casefold())
+    return None
+
+
+@lru_cache(maxsize=1)
 def notices():
     page = (HERE / "index.html").read_text(encoding="utf-8")
-    national = json.loads((HERE / "justes-france.json").read_text(encoding="utf-8"))["personnes"]
+    national = catalogue_justes()
     regional = {}
     for match in re.finditer(r"(?:const dossiers(?:Vaucluse|BouchesDuRhone|Paca|France) = |Object\.assign\(dossiers(?:Vaucluse|BouchesDuRhone|Paca|France), )(\{[^\n]+\})[);]", page):
         regional.update(json.loads(match[1]))
@@ -683,6 +724,9 @@ def patronyme_demande(question):
 
 
 def rechercher(question, limit=6):
+    geographie = justes_par_lieu(question)
+    if geographie:
+        return geographie[2][:limit]
     temoignage_demande = bool(tokens(question) & {"temoignage", "temoignages"})
     query = concepts(tokens(question) - RECHERCHE_STOP - {"france", "temoignage", "temoignages"})
     if not query:
@@ -915,6 +959,19 @@ def question_de_suivi(question, historique):
 
 
 def repondre(question, question_initiale, emettre, st, setting):
+    geographie = justes_par_lieu(question)
+    if geographie:
+        lieu, filtre, fiches = geographie
+        emettre("write", f"Pour **{lieu}**, notre catalogue contient "
+                f"**{len(fiches)}** {'fiches' if len(fiches) > 1 else 'fiche'} "
+                "de personnes reconnues Justes parmi les Nations par Yad Vashem.")
+        if not tokens(question) & {"combien", "nombre", "total", "effectif", "effectifs"}:
+            for fiche in fiches[:6]:
+                emettre("link_button", f"{fiche['label']} — {fiche['place']}", fiche["link"])
+        recherche = {"departement": "84"} if filtre == "departement" and lieu == "Vaucluse" else {"sauvetage": lieu}
+        lien = SITE + "?" + urlencode({"vue": "justes", **recherche}) + "#justes"
+        emettre("link_button", f"Voir les fiches dans le catalogue — {lieu}", lien)
+        return
     bilan = (repere_direct(question) or convois_enfants_vel_dhiv(question) or bilan_depart_convois(question) or bilan_rafles(question) or bilan_catalogue(question)) if question == question_initiale else []
     if bilan:
         for phrase, libelle, lien in bilan:
